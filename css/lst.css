@@ -4585,3 +4585,24 @@ form textarea::placeholder {
 }
 /* The footer email ran 10px off a 820px screen in the four-column footer. */
 footer a[href^="mailto:"] { overflow-wrap: anywhere; }
+
+/* THE HEADER AT 1200px AND UP (10 Dec 2026). Robin: "the website header is
+   looking ugly. what happened??"
+
+   Two things were added and nothing was taken away. Boats joined the nav on
+   27 November, and the PT link became a language menu reading EN with an
+   arrow. The container is capped at 1280px, so the row had 1200px to work
+   with and wanted 1192 of it before a single gap - which is why the brand
+   broke onto two lines, Plan your journey wrapped inside its own border, and
+   the whole thing read as a pile-up rather than a header.
+
+   Widening the container would change the page; this buys the room back from
+   the letter-spacing instead, where 0.28em on eight nav items was spending
+   about 90px on air. Nothing may wrap: a two-line brand or a two-line button
+   is the symptom, so they are told not to. */
+@media (min-width: 1200px) {
+  header > div > a:first-child div { white-space: nowrap; }
+  header > div > nav { gap: 1.15rem; }
+  header > div > nav a { letter-spacing: 0.16em; }
+  header > div > a:last-of-type { white-space: nowrap; padding: 0.7rem 1.1rem; letter-spacing: 0.16em; }
+}
