@@ -4606,3 +4606,26 @@ footer a[href^="mailto:"] { overflow-wrap: anywhere; }
   header > div > nav a { letter-spacing: 0.16em; }
   header > div > a:last-of-type { white-space: nowrap; padding: 0.7rem 1.1rem; letter-spacing: 0.16em; }
 }
+
+/* ONE FRAMED THING IN THE ROW.
+   Robin, 10 December 2026: "we can't have it be this ugly, no sir". Fitting
+   on one line was only half of it. The right-hand end carried two outlined
+   boxes side by side - the language switch and Plan your journey - and two
+   frames in a row read as a toolbar, not as a header on a photograph.
+
+   The language switch goes quiet: it is a thing you touch once, if ever. The
+   button keeps its border, since the whole header exists to point at it, and
+   it is now the only framed element in the row. */
+header > div > a:not([class]),
+header > div > span > button {
+  border: 0 !important;
+  border-radius: 0 !important;
+  padding: 0.2rem 0.35rem !important;
+  color: rgba(245, 240, 232, 0.72) !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.14em !important;
+  font-size: 0.68rem !important;
+}
+header > div > a:not([class]):hover,
+header > div > span > button:hover { color: var(--color-gold) !important; }
+header > div > a:last-of-type { white-space: nowrap; letter-spacing: 0.16em; }
