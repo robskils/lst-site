@@ -55,6 +55,7 @@ textarea.lst-input{resize:vertical}
 .bk-agerow span { font-size:0.82rem; color:oklch(0.55 0.02 170); width:92px; flex-shrink:0; }
 .bk-agerow input { width:84px; padding:6px 9px; border:1.5px solid oklch(0.90 0.008 85); border-radius:4px;
   font-family:var(--font-sans); font-size:0.9rem; }
+.bk-prow-wide { grid-column:1 / -1; }
 .bk-agelabel { font-size:0.78rem; color:oklch(0.55 0.02 170); margin:12px 0 6px; }
 /* What that age needs in the vehicle, beside the box it was typed in. */
 .bk-seat { font-style:normal; font-size:0.8rem; letter-spacing:0.02em; color:oklch(0.52 0.09 70); }
@@ -111,9 +112,8 @@ textarea.lst-input{resize:vertical}
       <span class="lst-field-hint">Las edades nos dicen qué sillitas debemos llevar.</span>
       <div class="bk-party">
         <div class="bk-prow"><span><b>Adultos</b><i>18&ndash;64</i></span><input type="number" min="0" max="60" placeholder="0" id="p-adults"></div>
-        <div class="bk-prow"><span><b>Jóvenes</b><i>6&ndash;17</i></span><input type="number" min="0" max="60" placeholder="0" id="p-youth"></div>
         <div class="bk-prow"><span><b>Mayores</b><i>65 o más</i></span><input type="number" min="0" max="60" placeholder="0" id="p-seniors"></div>
-        <div class="bk-prow"><span><b>Niños</b><i>menores de 6 años</i></span><input type="number" min="0" max="20" placeholder="0" id="p-children"></div>
+        <div class="bk-prow bk-prow-wide"><span><b>Niños</b><i>menores de 18 años</i></span><input type="number" min="0" max="20" placeholder="0" id="p-children"></div>
       </div>
       <div id="bk-ages"></div>
       <div class="bk-extras" id="bk-extras"><div class="bk-extras-h">¿Quiere añadir algo?</div><label class="bk-extra"><input type="checkbox" data-extra="winery"><span><b>Visita a una bodega</b><i>Una cata, normalmente la tarde de un día en Sintra</i></span></label><label class="bk-extra"><input type="checkbox" data-extra="photographer"><span><b>Fotógrafo</b><i>Alguien para fotografiar el día</i></span></label></div>
@@ -186,6 +186,9 @@ window.BK_T = {
   senior: " mayor",
   youthLabel: "Joven",
   childLabel: "Ni\u00f1o",
+  childOne: " ni\u00f1o",
+  childrenWord: " ni\u00f1os",
+  agedWord: "de",
   seatBaby: "silla de beb\u00e9",
   seatChild: "silla infantil",
   seatBooster: "asiento elevador",
@@ -207,6 +210,6 @@ window.BK_T = {
   steps: ['Su viaje', 'Cómo funciona el día', 'Sus datos']
 };
 </script>
-<script src="/js/lst-book.js?v=9" defer></script>
+<script src="/js/lst-book.js?v=10" defer></script>
 <script src="/js/lst-v10.js" defer></script>
 </body></html>

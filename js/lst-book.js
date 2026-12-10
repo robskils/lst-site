@@ -14,10 +14,27 @@ var T = window.BK_T || {};
   function $(id) { return document.getElementById(id); }
   function n(id) { var v = parseInt(($(id) || {}).value, 10); return isNaN(v) || v < 0 ? 0 : v; }
 
+  /* ONE COUNT OF CHILDREN, THEN A REAL AGE FOR EACH. Robin, 10 December 2026:
+     "children under 6 is too vague - we need actual ages cos we need to know
+     the type of car seat needed". The form used to ask for a Youth 6-17 count
+     and a Children under 6 count, which made the client sort their own party
+     into our bands - and a six-year-old in a booster landed in Youth, where
+     nothing asked what they needed. Now they say how many children, and each
+     one gets an age. The bands are worked out afterwards, from the ages. */
   function party() {
-    var c = { adults: n('p-adults'), youth: n('p-youth'), seniors: n('p-seniors'), children: n('p-children') };
-    c.total = c.adults + c.youth + c.seniors + c.children;
+    var c = { adults: n('p-adults'), seniors: n('p-seniors'), children: n('p-children') };
+    c.total = c.adults + c.seniors + c.children;
     return c;
+  }
+
+  // The ages typed in, as numbers; blanks dropped.
+  function childAges() {
+    var c = party(), out = [];
+    for (var i = 1; i <= c.children; i++) {
+      var v = parseInt((($('age-child-' + i) || {}).value || '').trim(), 10);
+      if (!isNaN(v)) out.push(v);
+    }
+    return out;
   }
 
   /* WHICH SEAT THAT AGE NEEDS, said as the age is typed. Robin, 10 December
@@ -62,13 +79,11 @@ var T = window.BK_T || {};
 
   function recompute() {
     var c = party();
-    ages('youth', c.youth, T.youthLabel, 6, 17);
-    ages('child', c.children, T.childLabel, 0, 5);
+    ages('child', c.children, T.childLabel, 0, 17);
     var bits = [];
     if (c.adults)   bits.push(c.adults + (c.adults === 1 ? T.adult : T.adults));
-    if (c.youth)    bits.push(c.youth + T.youth);
     if (c.seniors)  bits.push(c.seniors + (c.seniors === 1 ? T.senior : T.seniors));
-    if (c.children) bits.push(c.children + T.under6);
+    if (c.children) bits.push(c.children + (c.children === 1 ? (T.childOne || ' child') : (T.childrenWord || ' children')));
     $('bk-total').innerHTML = c.total
       ? '<b>' + c.total + (c.total === 1 ? T.guest : T.guests) + '</b> — ' + bits.join(', ')
       : T.noGuests;
@@ -83,7 +98,6 @@ var T = window.BK_T || {};
 
   function collectAges() {
     var c = party(), out = [];
-    for (var i = 1; i <= c.youth; i++)    out.push(($('age-youth-' + i) || {}).value || '?');
     for (var j = 1; j <= c.children; j++) out.push(($('age-child-' + j) || {}).value || '?');
     return out.length ? out.join(', ') : null;
   }
@@ -140,9 +154,12 @@ var T = window.BK_T || {};
   function summary() {
     var c = party(), bits = [];
     if (c.adults)   bits.push(c.adults + (c.adults === 1 ? T.adult : T.adults));
-    if (c.youth)    bits.push(c.youth + T.youth617);
     if (c.seniors)  bits.push(c.seniors + (c.seniors === 1 ? T.senior : T.seniors) + ' (65+)');
-    if (c.children) bits.push(c.children + T.under6);
+    if (c.children) {
+      var aa = collectAges();
+      bits.push(c.children + (c.children === 1 ? (T.childOne || ' child') : (T.childrenWord || ' children'))
+        + (aa ? ' (' + (T.agedWord || 'aged') + ' ' + aa + ')' : ''));
+    }
     var d = $('f-dates').value, rows = [];
     if (chosen.length) rows.push([T.sumTours, chosen.join(', ')]);
     if (d) rows.push([T.sumDate, new Date(d + 'T12:00:00').toLocaleDateString(T.locale, { day:'numeric', month:'long', year:'numeric' })]);
@@ -400,17 +417,18 @@ var T = window.BK_T || {};
       b.addEventListener('change', function () { summary(); });
     });
 
-    ['p-adults', 'p-youth', 'p-seniors', 'p-children'].forEach(function (id) {
+    ['p-adults', 'p-seniors', 'p-children'].forEach(function (id) {
       var el = $(id); if (el) el.addEventListener('input', recompute);
     });
-    $('bk-ages').addEventListener('input', function () {});
+    // An age typed into a child's box changes the summary's "aged 2, 5, 11".
+    $('bk-ages').addEventListener('input', function () { summary(); });
     wireTours();
     recompute();
     // No steps to move between, so the summary keeps itself current.
     ['f-dates'].forEach(function (id) {
       var el = $(id); if (el) el.addEventListener('change', function () { summary(); echoDate(); });
     });
-    ['p-adults', 'p-youth', 'p-seniors', 'p-children'].forEach(function (id) {
+    ['p-adults', 'p-seniors', 'p-children'].forEach(function (id) {
       var el = $(id); if (!el) return;
       el.addEventListener('input', summary);
 
@@ -458,9 +476,13 @@ var T = window.BK_T || {};
         date:           $('f-dates').value || null,
         groupSize:      c.total || null,
         adultsCount:    c.adults,
-        youthCount:     c.youth,
+        /* The admin keeps a youth and an infant count. They are worked out
+           here from the ages rather than asked for: the ages are the answer,
+           the bands are a summary of it. An age left blank falls in neither,
+           and shows as ? in childrenAges. */
+        youthCount:     childAges().filter(function (a) { return a >= 6 && a < 18; }).length,
         seniorsCount:   c.seniors,
-        infantsCount:   c.children,
+        infantsCount:   childAges().filter(function (a) { return a < 6; }).length,
         /* Add-ons, ticked on the form. Sent by key rather than by label so the
            four language versions all arrive as the same three words. */
         extras:         chosenExtras(),
