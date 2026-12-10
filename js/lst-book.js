@@ -20,6 +20,22 @@ var T = window.BK_T || {};
     return c;
   }
 
+  /* WHICH SEAT THAT AGE NEEDS, said as the age is typed. Robin, 10 December
+     2026: "Because we need to know what type of car seat they need. This is
+     why." An age box with no reason beside it gets skipped or guessed at;
+     one that answers back is worth filling in. Portuguese law goes by height
+     - a restraint until 135cm - and age is the thing a parent can answer on
+     a form, so the under-12s are read as needing something and the tall
+     eleven-year-old is settled with Vitor rather than with a form. */
+  function seatFor(age) {
+    var a = parseInt(age, 10);
+    if (isNaN(a)) return '';
+    if (a < 1)  return T.seatBaby    || 'baby seat';
+    if (a < 4)  return T.seatChild   || 'child seat';
+    if (a < 12) return T.seatBooster || 'booster seat';
+    return T.seatNone || 'no seat needed';
+  }
+
   // Age boxes appear as the counts change and keep whatever was typed.
   function ages(kind, count, label, min, max) {
     var wrap = $('bk-ages'), box = $('ages-' + kind);
@@ -34,7 +50,13 @@ var T = window.BK_T || {};
       var inp = document.createElement('input');
       inp.type = 'number'; inp.min = min; inp.max = max; inp.placeholder = 'age';
       inp.id = 'age-' + kind + '-' + i; inp.value = had[i - 1] || '';
-      row.appendChild(inp); box.appendChild(row);
+      var seat = document.createElement('em');
+      seat.className = 'bk-seat';
+      seat.textContent = seatFor(inp.value);
+      inp.addEventListener('input', function (s2) {
+        return function () { s2.textContent = seatFor(this.value); };
+      }(seat));
+      row.appendChild(inp); row.appendChild(seat); box.appendChild(row);
     }
   }
 

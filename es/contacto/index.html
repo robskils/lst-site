@@ -56,6 +56,8 @@ textarea.lst-input{resize:vertical}
 .bk-agerow input { width:84px; padding:6px 9px; border:1.5px solid oklch(0.90 0.008 85); border-radius:4px;
   font-family:var(--font-sans); font-size:0.9rem; }
 .bk-agelabel { font-size:0.78rem; color:oklch(0.55 0.02 170); margin:12px 0 6px; }
+/* What that age needs in the vehicle, beside the box it was typed in. */
+.bk-seat { font-style:normal; font-size:0.8rem; letter-spacing:0.02em; color:oklch(0.52 0.09 70); }
 
 .bk-note { border-left:2px solid var(--color-gold); padding:14px 18px; background:oklch(0.975 0.004 85); }
 .bk-note b { display:block; font-size:0.95rem; color:oklch(0.28 0.03 170); margin-bottom:6px; font-weight:500; }
@@ -184,6 +186,10 @@ window.BK_T = {
   senior: " mayor",
   youthLabel: "Joven",
   childLabel: "Ni\u00f1o",
+  seatBaby: "silla de beb\u00e9",
+  seatChild: "silla infantil",
+  seatBooster: "asiento elevador",
+  seatNone: "sin silla",
   agesWord: " - edades",
   youth617: " j\u00f3venes (6-17)",
   plus65: " (65+)",
@@ -201,6 +207,6 @@ window.BK_T = {
   steps: ['Su viaje', 'Cómo funciona el día', 'Sus datos']
 };
 </script>
-<script src="/js/lst-book.js?v=8" defer></script>
+<script src="/js/lst-book.js?v=9" defer></script>
 <script src="/js/lst-v10.js" defer></script>
 </body></html>
