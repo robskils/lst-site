@@ -4629,3 +4629,11 @@ header > div > span > button {
 header > div > a:not([class]):hover,
 header > div > span > button:hover { color: var(--color-gold) !important; }
 header > div > a:last-of-type { white-space: nowrap; letter-spacing: 0.16em; }
+
+/* Links out to official sources (_build/outlinks.py) on the pages whose text is
+   not .lst-prose: same look as a link in an article, or nobody sees it. */
+main p a[target="_blank"], main li a[target="_blank"] {
+  text-decoration: underline; text-decoration-color: var(--color-gold);
+  text-underline-offset: 4px; text-decoration-thickness: 1px;
+}
+main p a[target="_blank"]:hover, main li a[target="_blank"]:hover { color: var(--color-gold); }

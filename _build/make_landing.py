@@ -32,6 +32,8 @@ Use classes that already appear elsewhere on the site, or inline the style.
 
 import os, re, sys, json
 
+import outlinks
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # The blog post, because it is the only page carrying every head tag a new
 # page needs - canonical, the Open Graph set, the alternates and a block of
@@ -330,6 +332,7 @@ def main():
         html = build(skeleton, page)
         with open(os.path.join(folder, "index.html"), "w", encoding="utf-8") as f:
             f.write(html)
+        outlinks.do_file(os.path.join(page["slug"], "index.html"))
         print(f"  {page['slug']}/  {len(html):,} bytes")
     print(f"{len(PAGES)} pages")
     return 0

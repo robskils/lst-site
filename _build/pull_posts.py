@@ -37,6 +37,8 @@ import sys
 import urllib.request
 from datetime import datetime, timezone
 
+import outlinks
+
 # Overridable so the generator can be exercised against a fixture before it
 # is ever let loose on the live queue.
 FEED = os.environ.get("BLOG_FEED", "https://lst-pp-admin.rls-6d4.workers.dev/api/blog-feed")
@@ -249,6 +251,8 @@ def main() -> int:
         os.makedirs(folder, exist_ok=True)
         with open(page, "w", encoding="utf-8") as f:
             f.write(build_page(skeleton, post))
+        # Links out to the official source for the places it names.
+        outlinks.do_file(os.path.relpath(page, ROOT))
         index_html = add_to_index(index_html, post)
         added.append(slug)
         print(f"  + blog/{slug}/")
