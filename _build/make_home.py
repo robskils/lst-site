@@ -104,7 +104,7 @@ def main():
 </div></div>
 <div class="principles">{cards}</div>
 </div></section>
-<figure class="bleed bleed-short">{img('/images/coaches-belem.jpg', 'Coaches waiting at Bel&#233;m', 1920, 1279, '50% 70%')}
+<figure class="bleed bleed-short">{img('/images/coaches-belem.jpg', 'Coaches waiting at Bel&#233;m', 1920, 1279, '50% 100%')}
 <figcaption class="wrap plate"><span>Bel&#233;m</span><span>A guide in every vehicle, however many it takes</span></figcaption></figure>""")
 
     # three journeys
