@@ -541,3 +541,17 @@ a[href^="mailto:"] { overflow-wrap: anywhere; }
 /* The form at the foot of the homepage sits in a narrow column of its own,
    so the questions keep the measure they have on /contact/. */
 #plan .enquiry { max-width: 760px; }
+
+/* ----------------------------------------------------- the band's double rule
+   Robin, 28 December 2026: "not totes sure about the line here, I don't mean
+   just get rid of it and do nothing, it adds sth, but in its current form it
+   looks just a little whack."
+
+   It does, and the line itself was not the fault. It sat under 150px of empty
+   green and 64px above the heading, dividing nothing from nothing - and two
+   hairlines of equal weight 5px apart read as a printing slip rather than as
+   the device it is. A stationery double rule is a heavy line with a light one
+   under it, and it belongs close enough to the words to be their rule. */
+.band.sect { padding-top: clamp(52px, 5.5vw, 84px); }
+.band .double { height: 7px; border-top-width: 2px; border-bottom-width: 1px;
+  border-color: var(--brass-light); margin-bottom: clamp(26px, 2.8vw, 40px); }
