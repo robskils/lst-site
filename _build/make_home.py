@@ -184,7 +184,12 @@ def main():
     # They replace an unattributed line from a Helena and James of London.
     # Two testimonies in a row is one too many, and of the two these are the
     # ones a reader can go and check.
-    out.append(f"""<section class="sect stone"><div class="wrap">
+    # Paper, not stone: the experience pair above it is stone, and two stone
+    # sections running together is one field with a heading halfway down it.
+    # Robin, 28 December 2026: "these two sections next to each other probs
+    # shouldn't have same colour background, no?" The page alternates the
+    # whole way down, and this is the one that broke it.
+    out.append(f"""<section class="sect"><div class="wrap">
 <div class="sect-head"><h2>What our guests say.</h2></div>
 <div class="rating">
 <p class="rating-n"><span class="num">4.7</span> out of 5</p>
