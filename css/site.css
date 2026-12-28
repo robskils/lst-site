@@ -436,3 +436,90 @@ a[href^="mailto:"] { overflow-wrap: anywhere; }
    reads as a mistake next to the brass numeral above it. */
 .principle h3 a { text-decoration: none; }
 .principle h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+
+/* ---------------------------------------------------------- the enquiry form
+   Robin, 28 December 2026: "let's revisit the form though and make it more
+   like the one on PTA in terms of style."
+
+   Most of it is already here - .enquiry, .choices, .choice, .fields, .field,
+   .hint, .form-foot came over with the sheet. What follows is only the part
+   LST's form has and the other two do not: three age counts rather than one
+   number, an age and a car seat for each child, a day-tours/multi-day switch,
+   and a Monday-first date picker that js/lst-book.js builds at runtime. */
+
+/* The picker reads --color-gold, which belonged to the old sheet. Give it the
+   group's brass rather than let it fall back to its own hard-coded yellow. */
+:root { --color-gold: #8a6d1f; }
+
+/* The add-on tiles carry <b>/<i> where PTA's carry <small>: lst-book.js reads
+   the <b> to name the add-on in the summary, so that markup is its, not ours. */
+.choice b { display: block; font-weight: 500; }
+.choice i { display: block; font-style: normal; color: var(--ink-2); font-size: 15.5px; margin-top: 3px; }
+
+/* WHO IS COMING - three counts, because the bands decide both the ticket
+   prices and the child seats that have to be in the vehicle. */
+.party { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; clear: both; }
+.prow { display: flex; align-items: center; justify-content: space-between; gap: 14px;
+  padding: 14px 18px; border: 1px solid var(--rule); background: var(--card); }
+.prow b { display: block; font-weight: 500; font-size: 17.5px; }
+.prow i { display: block; font-style: normal; color: var(--ink-2); font-size: 15.5px; margin-top: 2px; }
+.prow input { width: 74px; flex: none; text-align: center; font: 400 18px/1 var(--sans);
+  color: var(--ink); background: #fff; border: 1px solid #a99e8c; border-radius: 0;
+  padding: 13px 6px; appearance: textfield; }
+.prow input::-webkit-outer-spin-button, .prow input::-webkit-inner-spin-button { appearance: none; margin: 0; }
+.prow input:focus { outline: 0; border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+
+/* An age for each child, and the seat that age needs said back as it is typed. */
+.bk-agelabel { font-size: 15.5px; color: var(--ink-2); margin: 22px 0 6px; }
+.bk-agerow { display: flex; align-items: center; gap: 14px; padding: 6px 0; }
+.bk-agerow span { min-width: 92px; font-size: 17px; }
+.bk-agerow input { width: 86px; font: 400 17px/1 var(--sans); color: var(--ink); background: #fff;
+  border: 1px solid #a99e8c; border-radius: 0; padding: 11px 6px; text-align: center; appearance: textfield; }
+.bk-agerow input::-webkit-outer-spin-button, .bk-agerow input::-webkit-inner-spin-button { appearance: none; margin: 0; }
+.bk-agerow input:focus { outline: 0; border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.bk-seat { font-style: normal; font-size: 15.5px; color: var(--brass); }
+
+.bk-total { margin-top: 20px; font-size: 17px; color: var(--ink-2); }
+.bk-total b { color: var(--ink); font-weight: 500; }
+.bk-datesaid { margin-top: 10px; font-size: 16px; color: var(--brass); min-height: 1.2em; }
+
+/* Errors say nothing until the form has something to say. */
+.bk-err { display: none; margin-top: 10px; font-size: 16px; color: var(--forest); }
+.bk-err.is-on { display: block; }
+
+/* Day tours or several days - the second is a hand-off, see
+   project notes: multi-day belongs to Portugal Travel Agency. */
+.tour-type-toggle { display: inline-flex; border: 1px solid var(--rule); background: var(--card); margin-bottom: 16px; }
+.tour-type-tab { appearance: none; border: 0; background: none; cursor: pointer;
+  font: 500 16px/1 var(--sans); padding: 14px 20px; color: var(--ink-2); }
+.tour-type-tab.is-active { background: var(--ink); color: var(--paper); }
+
+/* The tours are buttons rather than checkboxes because lst-book.js keeps its
+   own ordered list of what was chosen, in the order it was chosen. */
+.choices.pills { display: flex; flex-wrap: wrap; gap: 12px; grid-template-columns: none; }
+.tour-pill-btn { appearance: none; cursor: pointer; border: 1px solid var(--rule); background: var(--card);
+  color: var(--ink); font: 400 17.5px/1 var(--sans); padding: 17px 20px; border-radius: 0;
+  transition: border-color .15s, background .15s, color .15s; }
+.tour-pill-btn:hover { border-color: var(--ink-2); }
+.tour-pill-btn.is-active { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+
+.field .tick { display: inline-flex; align-items: center; gap: 10px; margin-top: 12px; font-weight: 400; cursor: pointer; }
+.field .tick input { width: 20px; height: 20px; min-height: 0; flex: none; padding: 0; appearance: none;
+  border: 1px solid var(--ink); background: var(--card); display: grid; place-items: center; }
+.field .tick input::after { content: ''; width: 10px; height: 10px; background: var(--forest); transform: scale(0); transition: transform .12s; }
+.field .tick input:checked::after { transform: scale(1); }
+
+/* What the form has so far, kept under the eye on the way down. */
+.bk-summary:not(:empty) { margin-top: 40px; padding: 22px 26px; background: var(--paper-2); }
+.bk-summary div { display: flex; justify-content: space-between; gap: 20px; padding: 7px 0; font-size: 17px; }
+.bk-summary div + div { border-top: 1px solid var(--rule); }
+.bk-summary span:first-child { color: var(--ink-2); }
+
+/* The picker builds .lst-input and styles itself from js/lst-book.js, which is
+   loaded after this sheet - so these squared-off rules carry a class more. */
+.lst-input { width: 100%; font: 400 18px/1.4 var(--sans); color: var(--ink); background: var(--card);
+  border: 1px solid #a99e8c; border-radius: 0; padding: 15px 16px; min-height: 56px; }
+.lst-input:focus { outline: 0; border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.enquiry .dp-pop { border-radius: 0; border-color: var(--rule); box-shadow: 0 14px 40px rgba(28, 25, 21, .16); }
+.enquiry .dp-nav, .enquiry .dp-day { border-radius: 0; }
+.enquiry .dp-day.is-on { background: var(--forest); }
