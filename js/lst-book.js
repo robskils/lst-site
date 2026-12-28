@@ -153,6 +153,10 @@ var T = window.BK_T || {};
 
   function summary() {
     var c = party(), bits = [];
+    /* Only parties of six or fewer are passed to a partner guide (the limit in
+       the admin, Settings > Small enquiries), so only they are told about it. */
+    var pn = $('bk-partner-note');
+    if (pn) pn.style.display = (c.total >= 1 && c.total <= 6) ? '' : 'none';
     if (c.adults)   bits.push(c.adults + (c.adults === 1 ? T.adult : T.adults));
     if (c.seniors)  bits.push(c.seniors + (c.seniors === 1 ? T.senior : T.seniors) + ' (65+)');
     if (c.children) {
