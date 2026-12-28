@@ -4637,3 +4637,14 @@ main p a[target="_blank"], main li a[target="_blank"] {
   text-underline-offset: 4px; text-decoration-thickness: 1px;
 }
 main p a[target="_blank"]:hover, main li a[target="_blank"]:hover { color: var(--color-gold); }
+
+/* A LONG TITLE MUST NOT SLIDE UNDER THE HEADER.
+   The hero was a fixed 68vh with its text pinned to the bottom, so on a phone
+   a long title or summary grew upwards, under the fixed header. Now the hero
+   is at least that tall and grows with its text. Where the text already fits,
+   nothing moves. */
+section[class*="h-[68vh]"] { height: auto; min-height: max(68vh, 480px); }
+section[class*="h-[68vh]"] > .container-page { height: auto; min-height: inherit; padding-top: 7rem; }
+
+/* A bare web address in an article wraps instead of widening the page. */
+.lst-prose { overflow-wrap: anywhere; }

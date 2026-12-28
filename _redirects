@@ -121,3 +121,21 @@
 /es/about/  /es/sobre-nosotros/  301
 /fr/about/  /fr/a-propos/  301
 /fr/tours/  /fr/excursions/  301
+
+# Addresses from the old site that other pages still linked to.
+/romanticist-sintra-tour  /tours/romanticist-sintra/  301
+/romanticist-sintra-tour/  /tours/romanticist-sintra/  301
+/royal-sintra-tour  /tours/royal-sintra/  301
+/royal-sintra-tour/  /tours/royal-sintra/  301
+/portuguese-riviera-tour  /tours/portuguese-riviera/  301
+/portuguese-riviera-tour/  /tours/portuguese-riviera/  301
+/portugal-tours  /tours/  301
+/portugal-tours/  /tours/  301
+/enquiry-form  /contact/  301
+/enquiry-form/  /contact/  301
+/the-best-hotels-in-sintra  /blog/the-best-hotels-in-sintra/  301
+/the-best-hotels-in-sintra/  /blog/the-best-hotels-in-sintra/  301
+/the-castles-and-palaces-of-sintra  /destinations/the-castles-and-palaces-of-sintra/  301
+/the-castles-and-palaces-of-sintra/  /destinations/the-castles-and-palaces-of-sintra/  301
+/the-portuguese-riviera  /destinations/the-portuguese-riviera/  301
+/the-portuguese-riviera/  /destinations/the-portuguese-riviera/  301
