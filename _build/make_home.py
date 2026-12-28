@@ -91,7 +91,6 @@ def main():
     out.append("""<section class="sect"><div class="wrap statement"><div>
 <p class="big">Lisbon Sintra Tours is a Lisbon-based agency built around one thing: private days out for groups &#8212; from a family of eight to eighty delegates, wedding guests or a whole conference, across Portugal.</p>
 <p style="margin-top:28px">Our guides are local storytellers and there is one in every vehicle. Larger parties are what we plan for, not what we squeeze in: the tickets, the coaches, the lunch that can actually seat everyone, and an hour-by-hour plan before you arrive.</p>
-<p class="sign">Lisbon Sintra Tours</p>
 </div></div></section>""")
 
     # the four group pages
