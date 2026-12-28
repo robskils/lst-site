@@ -129,7 +129,19 @@ PAGES = [
                   "to brief us on.", "/corporate-day-trips-lisbon/"),
                  ("Wedding guest transport",
                   "Getting sixty guests to a Sintra quinta and home again, on time and in one "
-                  "piece.", "/wedding-guest-transport-lisbon-sintra/")]},
+                  "piece.", "/wedding-guest-transport-lisbon-sintra/"),
+                 ("Tours over several days",
+                  "Two to seven days: Porto, the Douro, the Alentejo and the Algarve.",
+                  "/multi-day-group-tours-portugal/"),
+                 ("Shore excursions",
+                  "Lisbon or Sintra for a cruise group, and back before the ship.",
+                  "/lisbon-shore-excursions-groups/"),
+                 ("Jewish heritage tours",
+                  "Lisbon, Tomar and Belmonte, for congregations and societies.",
+                  "/jewish-heritage-group-tours-portugal/"),
+                 ("Questions groups ask us",
+                  "Deposits, final numbers, cancellations and the day itself.",
+                  "/group-tour-questions/")]},
         ],
         "faq": [
             ("How many people can you take on a private tour?",
@@ -600,6 +612,357 @@ PAGES = [
              "Yes, and it is often the best part of the day: a sunset sail from Belém after "
              "a morning in Sintra, or an afternoon off Cascais after a Lisbon morning. We plan "
              "both together."),
+        ],
+    },
+
+    # ── 28 December 2026. Robin: look through a competitor's site "and see if
+    # there's any content opportunities we're missing out on ... and do it!"
+    # Four subjects groups search for that this site said nothing about. The
+    # words are ours, the facts come from the official sites linked in the
+    # text, and the answers on the questions page are the booking terms
+    # (make_terms.py) put plainly: change one, change the other.
+    # ──────────────────────────────────────────────────────────────────────
+    {
+        "slug": "multi-day-group-tours-portugal",
+        "title": "Multi-Day Group Tours of Portugal | 2 to 7 Days",
+        "desc": ("Private group tours of Portugal over two to seven days, from Lisbon to Porto, "
+                 "the Douro, the Alentejo and the Algarve. Sample routes, how the hotels work, "
+                 "and what to settle first."),
+        "service": "Private multi-day group tours",
+        "eyebrow": "Groups of 7 and up",
+        "h1": "Portugal with your whole group, over several days.",
+        "stand": ("One day shows a group Sintra. A week shows them a country. The same people "
+                  "look after you from the first morning to the last, and nobody has to work "
+                  "out a train."),
+        "hero": "/images/douro-valley.jpg",
+        "hero_alt": "The Douro river between terraced vineyards at sunrise",
+        "cta": "Tell us how many days you have.",
+        "cta_sub": ("The number of people, the dates, and the two or three places that matter "
+                    "most. We will come back with a route and a price."),
+        "sections": [
+            {"kind": "prose", "eyebrow": "The idea",
+             "title": "Two bases beat five hotels.",
+             "paras": [
+                 "The commonest mistake in a group itinerary is a new hotel every night. "
+                 "For two people that is an adventure. For forty it is forty suitcases in a "
+                 "lobby at eight in the morning, forty keys, and an hour gone from every day.",
+                 "So we plan around as few beds as the route allows. Lisbon is the natural "
+                 "first base: Sintra, &#201;vora, &#211;bidos and Tomar can all be reached and "
+                 "returned from in a day. Porto is the second, with the Douro behind it. "
+                 "One move north, and the stops along the way become part of the trip.",
+                 "Each day has one main visit in the morning and one in the afternoon, with a "
+                 "proper lunch between them. People remember those days. They do not remember "
+                 "the ones with five stops."]},
+            {"kind": "table", "eyebrow": "How long",
+             "title": "What fits into the days you have.",
+             "lede": "Starting points, not packages. Every one of them bends around your group.",
+             "head": ["Days", "Route", "Suits"],
+             "rows": [
+                 ["Two", "Porto and Aveiro, with a night in Porto", "Groups already in Lisbon who want the north"],
+                 ["Three", "Lisbon and Bel&#233;m, Sintra and Cascais, then F&#225;tima and &#211;bidos", "A first visit, from one hotel"],
+                 ["Three", "The Algarve: the coast, Sagres and the Ria Formosa", "Groups who have earned a rest"],
+                 ["Five", "Lisbon, Sintra, &#201;vora and the Alentejo, then Tomar", "History and wine, still from one hotel"],
+                 ["Seven", "Lisbon to Porto and the Douro, day by day below", "The whole country, with one change of base"]],
+             "foot": ("The drive from Lisbon to Porto is about 315 kilometres: around three hours "
+                      "in a car and longer in a coach, before any stops.")},
+            {"kind": "list", "eyebrow": "A week, day by day",
+             "title": "Seven days from Lisbon to the Douro.",
+             "items": [
+                 ("Day one, Lisbon.", "The Jer&#243;nimos Monastery and Bel&#233;m in the morning, the old streets of Alfama in the afternoon."),
+                 ("Day two, Sintra.", "Pena Palace early, lunch in the town, Quinta da Regaleira afterwards. Cascais on the way back if there is an appetite for it."),
+                 ("Day three, \u00c9vora.", "The Roman temple and the cathedral, then lunch and a tasting at an Alentejo winery."),
+                 ("Day four, the coast north.", "&#211;bidos inside its walls in the morning, Nazar&#233; and the Atlantic in the afternoon. Back to Lisbon for the last night there."),
+                 ("Day five, the move.", "Tomar and the Convent of Christ in the morning, Coimbra and its university in the afternoon, and on to Porto for the evening."),
+                 ("Day six, Porto.", "The Ribeira and S&#227;o Bento station, then across the river to the port lodges of Gaia."),
+                 ("Day seven, the Douro.", "Up the valley to the terraces, lunch at a wine estate, and Porto again for the last dinner.")]},
+            {"kind": "list", "eyebrow": "Before you fix the dates",
+             "title": "Four things that shape a longer trip.",
+             "items": [
+                 ("The weekday you start on.",
+                  "The Jer&#243;nimos Monastery closes on Mondays, and so do many museums. Starting on a "
+                  "Tuesday rather than a Monday can rescue a whole day."),
+                 ("The hotels.",
+                  "They are separate from our price. We send you options with their prices for a "
+                  "group of your size, and you choose. In season the good ones that can take "
+                  "forty people go first, so this is the part to start early."),
+                 ("The luggage.",
+                  "A vehicle with every seat taken has less room for cases. Tell us roughly "
+                  "what people will bring and we plan the vehicle for the move day as well as "
+                  "the sightseeing."),
+                 ("The driver's hours.",
+                  "European rules set how long a coach driver may drive and how much rest "
+                  "they must have each night. A plan that ignores them is a plan that gets "
+                  "changed on the day. Ours are drawn up inside them.")]},
+            {"kind": "links", "eyebrow": "More",
+             "title": "To help you plan.",
+             "items": [
+                 ("Jewish heritage tours", "Lisbon, Tomar and Belmonte, for congregations and societies.",
+                  "/jewish-heritage-group-tours-portugal/"),
+                 ("What a group day costs", "How the price is built, and where it steps.", "/group-tour-prices/"),
+                 ("Questions groups ask us", "Deposits, numbers, cancellations and the day itself.",
+                  "/group-tour-questions/")]},
+        ],
+        "faq": [
+            ("Do you arrange tours of Portugal lasting several days?",
+             "Yes. We plan private group tours of two to seven days, and longer ones on request, "
+             "with the same team looking after the group throughout."),
+            ("Are hotels included in a multi-day group tour?",
+             "Hotels are separate. We send options with prices for a group of your size and you "
+             "choose the one you want."),
+            ("How long is the drive from Lisbon to Porto?",
+             "About 315 kilometres: around three hours by car and longer by coach, before stops. "
+             "Tomar and Coimbra both make good stops on the way."),
+        ],
+    },
+    # ──────────────────────────────────────────────────────────────────────
+    {
+        "slug": "lisbon-shore-excursions-groups",
+        "title": "Lisbon Shore Excursions for Groups | Private Tours",
+        "desc": ("Private shore excursions from Lisbon cruise port for groups of seven to eighty: "
+                 "what fits between docking and all aboard, for Lisbon, Bel\u00e9m and Sintra."),
+        "service": "Private group shore excursions",
+        "eyebrow": "For cruise groups",
+        "h1": "Ashore in Lisbon, and back before the ship.",
+        "stand": ("A day in port has one time that cannot move. We start from it and plan "
+                  "backwards, so your group sees Lisbon or Sintra without watching the clock."),
+        "hero": "/images/lisbon-sailing-cruise.jpg",
+        "hero_alt": "Lisbon seen from the Tagus, with a yacht under sail",
+        "hero_pos": "center 45%",
+        "hero_wash_left": True,
+        "cta": "Send us the ship and the date.",
+        "cta_sub": ("The name of the ship, the day it calls, the all-aboard time and how many of "
+                    "you there are. That is enough for a plan and a price."),
+        "sections": [
+            {"kind": "prose", "eyebrow": "Where you dock",
+             "title": "The city starts at the gangway.",
+             "paras": [
+                 "Lisbon's passenger terminals, Santa Apol&#243;nia and Jardim do Tabaco, are on "
+                 "the river at the foot of Alfama, the oldest part of the city. "
+                 "<a href=\"https://lisboncruiseport.pt/\" target=\"_blank\" rel=\"noopener\">Lisbon Cruise Port</a> "
+                 "publishes the calls by date, so you can check your ship before you write to us.",
+                 "That is a great piece of luck for a group. In many ports the first hour goes "
+                 "on reaching the place you came to see. Here, you can be in it within "
+                 "minutes, and Sintra is about 30 kilometres away.",
+                 "We agree the meeting point with you before the ship arrives, and your guide "
+                 "is there when the first of you comes out."]},
+            {"kind": "table", "eyebrow": "How long you have",
+             "title": "Choose by the hours ashore.",
+             "lede": ("Count from when the whole group is off the ship to the all-aboard time, "
+                      "not from docking to sailing. The difference can easily be an hour or two."),
+             "head": ["Hours ashore", "What fits", "What to leave out"],
+             "rows": [
+                 ["Four to five", "Bel&#233;m and the Jer&#243;nimos Monastery, then Alfama", "Sintra. The road would take half of it"],
+                 ["Six to seven", "Sintra: one palace, lunch in the town, and home", "A second palace"],
+                 ["Eight or more", "Sintra: Pena in the morning, Regaleira in the afternoon, and time for lunch", "Lisbon the same day. Save it for another call"]],
+             "foot": ("We allow a full hour each way between Lisbon and Sintra. It can be quicker. "
+                      "With a ship waiting, we do not plan on it.")},
+            {"kind": "list", "eyebrow": "How we keep it safe",
+             "title": "The ship will not wait, so we do not cut it fine.",
+             "items": [
+                 ("The far point comes first.",
+                  "We drive to the furthest place while the day is young and work back towards "
+                  "the port, so any delay happens close to home."),
+                 ("Time in hand.",
+                  "We agree with you how early you want to be back at the terminal, and plan the "
+                  "day to that time rather than to all aboard."),
+                 ("Tickets bought ahead.",
+                  "Pena Palace sells timed entry, and a group arriving off a ship cannot join a queue "
+                  "and hope. We buy for the whole group against your ship's schedule."),
+                 ("A guide in every vehicle.",
+                  "A larger party travels in more than one, and each has its own guide who knows "
+                  "the time you must be back.")]},
+            {"kind": "prose", "eyebrow": "Starting or ending in Lisbon",
+             "title": "If the cruise begins or finishes here.",
+             "paras": [
+                 "Groups who join or leave a ship in Lisbon often have most of a day between "
+                 "the cabin and the flight. A tour can start at the terminal and finish at the "
+                 "hotel or the airport, or the other way round.",
+                 "Tell us about the luggage at the start. Forty people with cases need a "
+                 "different vehicle from forty people with cameras.",
+                 "With a night or two to spare, it is worth going further. &#201;vora, "
+                 "&#211;bidos and Porto are all within reach."]},
+            {"kind": "links", "eyebrow": "More",
+             "title": "To help you plan.",
+             "items": [
+                 ("Large group tours", "The vehicles, the guides and the road up to Pena.", "/large-group-tours-lisbon/"),
+                 ("Tours over several days", "For groups who arrive early or stay on.", "/multi-day-group-tours-portugal/"),
+                 ("Questions groups ask us", "Deposits, numbers, cancellations and the day itself.", "/group-tour-questions/")]},
+        ],
+        "faq": [
+            ("Where do cruise ships dock in Lisbon?",
+             "At the Santa Apol\u00f3nia and Jardim do Tabaco passenger terminals, on the river beside "
+             "the Alfama district."),
+            ("Can a cruise group visit Sintra from Lisbon port?",
+             "Yes, with at least six hours ashore. Sintra is about 30 kilometres from the "
+             "terminals and we allow a full hour each way."),
+            ("How early will we be back at the ship?",
+             "We agree a return time with you before the day, comfortably ahead of all aboard, and "
+             "plan backwards from it."),
+        ],
+    },
+    # ──────────────────────────────────────────────────────────────────────
+    {
+        "slug": "jewish-heritage-group-tours-portugal",
+        "title": "Jewish Heritage Group Tours in Portugal",
+        "desc": ("Private Jewish heritage tours of Portugal for congregations, schools and "
+                 "societies: Lisbon, the medieval synagogue in Tomar, and Belmonte. What to "
+                 "see and what to book ahead."),
+        "service": "Private Jewish heritage group tours",
+        "eyebrow": "For congregations and societies",
+        "h1": "Jewish Portugal, from Lisbon to Belmonte.",
+        "stand": ("A synagogue that survived as a prison and a hay store. A community that kept "
+                  "its faith in secret for centuries. It is one of the great stories of this "
+                  "country, and most visitors go home without hearing it."),
+        "hero": "/images/tomar.jpg",
+        "hero_alt": "A Renaissance cloister at the Convent of Christ in Tomar",
+        "hero_pos": "center 42%",
+        "hero_wash_left": True,
+        "cta": "Tell us about your group.",
+        "cta_sub": ("Who you are, how many, how many days, and what you hope they will take home. "
+                    "If you travel with a rabbi or a teacher, we plan around them."),
+        "sections": [
+            {"kind": "prose", "eyebrow": "The story",
+             "title": "1496, and what came after.",
+             "paras": [
+                 "In 1496 King Manuel I ordered Portugal's Jews to leave or convert. Many were "
+                 "baptised by force and became known as New Christians. In April 1506 a mob in "
+                 "Lisbon turned on them, and the killing lasted for days. The Inquisition "
+                 "followed.",
+                 "And yet some families went on, behind closed doors, for generation after "
+                 "generation. In Belmonte, in the hills of the interior, a community held on to its "
+                 "faith into the twentieth century.",
+                 "It is a hard history and it deserves time. We plan these days with fewer "
+                 "stops and room to sit down and talk."]},
+            {"kind": "list", "eyebrow": "The places",
+             "title": "Where the story can still be seen.",
+             "items": [
+                 ("Lisbon, Largo de S\u00e3o Domingos.",
+                  "The memorial to the victims of 1506 stands outside the church where the "
+                  "violence began. It is a small stone in a busy square, and easy to walk past "
+                  "without a guide."),
+                 ("Lisbon, the Shaar\u00e9 Tikv\u00e1 synagogue.",
+                  "Opened in 1904, and still the home of the city's community. Visits are guided and "
+                  "must be booked with the "
+                  "<a href=\"https://www.cilisboa.org/home/synagogue/?lang=en\" target=\"_blank\" rel=\"noopener\">Jewish Community of Lisbon</a>. "
+                  "There are none from Friday to Sunday or on Jewish holidays."),
+                 ("Tomar, the medieval synagogue.",
+                  "Built between 1430 and 1460 and used for only a few decades. Four columns hold "
+                  "up the vault, for the four Matriarchs. "
+                  "<a href=\"https://turismo.cm-tomar.pt/en/poi/synagogue-of-tomar\" target=\"_blank\" rel=\"noopener\">The synagogue</a> "
+                  "was later a prison, a chapel and a hay store, until the engineer Samuel Schwarz "
+                  "bought it in 1923 and gave it to the nation."),
+                 ("Belmonte.",
+                  "The town where the faith survived in secret. The "
+                  "<a href=\"https://centerofportugal.com/entity/belmonte-jewish-museum\" target=\"_blank\" rel=\"noopener\">Jewish Museum</a>, "
+                  "the first in Portugal, tells the story through the objects people "
+                  "used and hid. It closes on Mondays.")]},
+            {"kind": "table", "eyebrow": "How long",
+             "title": "A day, two days or three.",
+             "lede": "Belmonte is about 290 kilometres from Lisbon. It is worth a night away.",
+             "head": ["Days", "Route", "Good to know"],
+             "rows": [
+                 ["One", "Lisbon: the synagogue, S&#227;o Domingos and Alfama", "Monday to Thursday, for the synagogue"],
+                 ["One", "Tomar: the synagogue in the morning, the Convent of Christ after lunch", "About 140 kilometres each way. Not on a Monday"],
+                 ["Three", "Lisbon, then Tomar, then a night near Belmonte and home", "Hotels are separate; we send you options"]],
+             "foot": ("Opening days are from each site's own page, December 2026. We check them "
+                      "again for your dates before anything is booked.")},
+            {"kind": "list", "eyebrow": "Planning it well",
+             "title": "Tell us these early.",
+             "items": [
+                 ("Shabbat.",
+                  "If your group keeps it, we build the week around it: a hotel within walking "
+                  "distance of where you want to be, and nothing planned until it is over."),
+                 ("Food.",
+                  "Kosher meals for a group have to be arranged well ahead, and the choice is "
+                  "small once you leave the big cities. Tell us the standard you keep and we will be "
+                  "honest about what is possible."),
+                 ("Names and identification.",
+                  "The Lisbon synagogue may ask for identification, and it does not allow "
+                  "suitcases or shopping bags inside. We collect what they need beforehand."),
+                 ("The guide.",
+                  "This subject needs somebody who knows it. The more notice we have, the "
+                  "better we can match the guide to your group.")]},
+            {"kind": "links", "eyebrow": "More",
+             "title": "To help you plan.",
+             "items": [
+                 ("Tours over several days", "Routes, hotels and how a longer trip is built.", "/multi-day-group-tours-portugal/"),
+                 ("Tomar and the Templars", "The other half of a day in Tomar.", "/destinations/tomar-and-the-knights-templar/"),
+                 ("Questions groups ask us", "Deposits, numbers, cancellations and the day itself.", "/group-tour-questions/")]},
+        ],
+        "faq": [
+            ("Can a group visit the synagogue in Lisbon?",
+             "Yes. Visits to Shaar\u00e9 Tikv\u00e1 are guided and must be booked ahead with the Jewish "
+             "Community of Lisbon. There are no visits on Fridays, Saturdays, Sundays, Jewish "
+             "holidays or public holidays."),
+            ("Can you visit Belmonte in a day from Lisbon?",
+             "It is about 290 kilometres each way, so we recommend a night in the area rather than "
+             "a day trip."),
+            ("What is the synagogue in Tomar?",
+             "A medieval synagogue built between 1430 and 1460, now a museum named after Abraham "
+             "Zacuto. It was closed when Portugal's Jews were expelled in 1496."),
+        ],
+    },
+    # ──────────────────────────────────────────────────────────────────────
+    {
+        "slug": "group-tour-questions",
+        "title": "Group Tour Questions | Lisbon Sintra Tours",
+        "desc": ("Straight answers for anybody organising a private group tour in Portugal: "
+                 "deposits, final numbers, cancellations, tickets, lunch, coaches and tipping."),
+        "service": "Private group tours",
+        "eyebrow": "For the person organising it",
+        "h1": "The questions every organiser asks.",
+        "stand": ("You are the one answering to forty people. Here is what you need to be able to "
+                  "tell them, in plain words."),
+        "hero": "/images/coaches-belem.jpg",
+        "hero_alt": "Two coaches in front of the Bel\u00e9m Tower in Lisbon",
+        "hero_pos": "center 80%",
+        "cta": "Something we have not answered?",
+        "cta_sub": "Ask us. If it matters to your group, it probably belongs on this page.",
+        "cta_button": "Ask a question",
+        "sections": [
+            {"kind": "list", "eyebrow": "Booking and paying",
+             "title": "Holding the date.",
+             "items": [
+                 ("How do we confirm?", "With a deposit of 30%. The date is yours once it arrives, and not before."),
+                 ("When is the rest due?", "Fourteen days before the tour. If you book later than that, the full amount is due when you book."),
+                 ("How do we pay?", "By bank transfer. We have accounts in euros, US dollars, pounds and Australian dollars, so most groups can pay in their own currency. We do not take cards. Your quote shows any booking fee as its own line."),
+                 ("When do you need final numbers?", "Twenty-one days before. That is when we commit to vehicles, guides and timed tickets."),
+                 ("What makes the price go up?", "A new vehicle. The price moves in steps, not per person, and we tell you where the next step is before you commit. <a href=\"/group-tour-prices/\">See how it works</a>.")]},
+            {"kind": "list", "eyebrow": "If plans change",
+             "title": "Moving, adding and cancelling.",
+             "items": [
+                 ("Can we change the date?", "Yes, at no extra charge, as long as the new date is free."),
+                 ("Can we add people late?", "Yes, if there is a seat, a guide and a ticket for the same entry time. If it takes us into another vehicle, we tell you the new price first."),
+                 ("What if some drop out?", "Before the twenty-one day mark, tell us and we adjust. After it, the price cannot fall below what we have already booked for you."),
+                 ("What if we cancel?", "At 45 days or more you get everything back. Between 45 and 14 days, half. Inside 14 days there is no refund. Tickets already bought, and most hotels, cannot be refunded."),
+                 ("What if you cancel?", "It is rare, and only for safety or something outside our control. You choose: another date, or every euro back.")]},
+            {"kind": "list", "eyebrow": "On the day",
+             "title": "What it is like.",
+             "items": [
+                 ("Where do you collect us?", "From any hotel in Lisbon, Sintra or Cascais, at no charge. Some streets in Lisbon are closed to large vehicles, and then we agree the nearest good meeting point."),
+                 ("Does the guide come inside with us?", "Yes. And a group in more than one vehicle has a guide in each."),
+                 ("How long is a day?", "Eight hours for a full day, four for a half. For Sintra, two of the eight are the road."),
+                 ("Can a coach reach Pena Palace?", "Not a full-size one. Vehicles of about twenty-two seats go up to the gate. Larger groups change to a shuttle in the town, which takes about forty minutes out of the day."),
+                 ("Are tickets included?", "They are listed separately on your quote, and we buy them for you. The palaces sell out, so this is done early."),
+                 ("And lunch?", "Not included unless your quote says so, but we will gladly arrange it. For a large group a set menu agreed ahead works best."),
+                 ("Should we tip?", "Only if you were happy. As a guide, we suggest &#8364;50 for each guide and &#8364;30 for each driver, from the whole group.")]},
+            {"kind": "links", "eyebrow": "More",
+             "title": "Find your kind of trip.",
+             "items": [
+                 ("Tours over several days", "Two to seven days, with sample routes.", "/multi-day-group-tours-portugal/"),
+                 ("Shore excursions", "For groups arriving by ship.", "/lisbon-shore-excursions-groups/"),
+                 ("Corporate days out", "Conference groups, incentives and team days.", "/corporate-day-trips-lisbon/")]},
+        ],
+        "faq": [
+            ("How much is the deposit for a private group tour?",
+             "30% confirms the booking and holds the date. The balance is due 14 days before the tour."),
+            ("What is the cancellation policy?",
+             "A full refund at 45 days or more before the trip, 50% between 45 and 14 days, and no "
+             "refund inside 14 days. Tickets already bought cannot be refunded."),
+            ("When do you need the final number of people?",
+             "21 days before the tour. Guests can be added later if there is a seat, a guide and a ticket."),
+            ("Does the guide come into the monuments with the group?",
+             "Yes. A group travelling in more than one vehicle has a guide in each."),
         ],
     },
 ]
