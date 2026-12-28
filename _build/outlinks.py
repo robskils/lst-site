@@ -83,7 +83,7 @@ PLACES = [
      mm("batalha-monastery", "mosteiro-da-batalha")),
     ("tomar", r"Convent of Christ|Convento de Cristo|[Cc]ouvent du Christ", mm("convent-of-christ", "convento-de-cristo")),
     ("sagres", r"Sagres Fortress|Fortress of Sagres|Fortaleza de Sagres|[Ff]orteresse de Sagres", mm("sagres-fortress", "fortaleza-de-sagres")),
-    ("fatima", r"(?:Sanctuary|Shrine) (?:of|at) (?:Our Lady of )?F[áa]tima|F[áa]tima (?:Sanctuary|Shrine)|Santu[áa]rio de F[áa]tima|[Ss]anctuaire de F[áa]tima",
+    ("fatima", r"(?:Sanctuary|Shrine) (?:of|at) (?:Our Lady of )?F[áa]tima|F[áa]tima (?:Sanctuary|Shrine)|Santu[áa]rio de (?:Nossa Senhora de |Nuestra Señora de )?F[áa]tima|[Ss]anctuaire (?:de )?(?:Notre-Dame de )?F[áa]tima",
      {"en": "https://www.fatima.pt/en", "pt": "https://www.fatima.pt/pt", "es": "https://www.fatima.pt/es", "fr": "https://www.fatima.pt/fr"}),
     ("ossos", r"Chapel of Bones|Capela dos Ossos|Capilla de los Huesos|[Cc]hapelle des Os", {"en": "https://igrejadesaofrancisco.pt/"}),
     ("sintra-park", r"(?:Sintra[- ](?:and )?Cascais) (?:Natural|Nature) Park|Parque Natural (?:de )?Sintra[- ]Cascais|[Pp]arc naturel (?:de )?Sintra[- ]Cascais",
