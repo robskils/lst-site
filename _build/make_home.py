@@ -11,6 +11,7 @@ something the Terms say we do not include.
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import shell
+import form
 
 def img(src, alt, w, h, pos='50% 50%', eager=False):
     load = 'eager" decoding="async" fetchpriority="high' if eager else 'lazy" decoding="async'
@@ -67,6 +68,26 @@ EXPERIENCE_TICKS = [
     'Lunch arranged for the whole group at once',
     'Itineraries refined entirely around you',
 ]
+
+
+GOOGLE = ('https://www.google.com/maps/search/?api=1&amp;query=Lisbon+Sintra+Tours'
+          '&amp;query_place_id=ChIJQVpa9vUGgaYRzfKqtEdd23c')
+
+# Their words, not ours. Written on Google under this company's name.
+REVIEWS = [
+    ('Our day tour of Lisbon was absolutely magical.', 'Domi'),
+    ('His deep knowledge of Portugal, warm personality, and total professionalism '
+     'made my day unforgettable.', 'Amanda Rinc&#243;n Benitez'),
+    ('... there was not a dull moment.', 'Anne Beutel'),
+]
+
+
+def reviews():
+    return ''.join(
+        f'<figure class="review"><blockquote><p>&#8220;{q}&#8221;</p></blockquote>'
+        f'<figcaption>{who}, on Google</figcaption></figure>'
+        for q, who in REVIEWS)
+
 
 def main():
     out = [shell.head(
@@ -154,22 +175,45 @@ def main():
 <div class="actions" style="margin-top:28px"><a class="btn btn-line" href="/transport-services/">Transport services</a></div>
 </div></div></section>""")
 
-    # guest letter
-    out.append("""<section class="sect"><div class="wrap statement"><div>
-<p class="big">&#8220;Our day in Sintra felt like a private chapter from a novel. We&#x27;ve travelled everywhere &#8212; and we&#x27;ve never been so quietly looked after.&#8221;</p>
-<p class="sign">Helena &amp; James &#183; London</p>
-</div></div></section>""")
+    # WHAT OUR GUESTS SAY. Robin, 28 December 2026: "Google reviews also real
+    # good on homepage." These three are real, lifted off our own Google
+    # profile and already published on lisbontourguide.com, which reviews
+    # under this company's name. The rating and the count are the same ones
+    # that site and Portugal Travel Agency publish, so the three agree.
+    #
+    # They replace an unattributed line from a Helena and James of London.
+    # Two testimonies in a row is one too many, and of the two these are the
+    # ones a reader can go and check.
+    out.append(f"""<section class="sect stone"><div class="wrap">
+<div class="sect-head"><h2>What our guests say.</h2></div>
+<div class="rating">
+<p class="rating-n"><span class="num">4.7</span> out of 5</p>
+<div class="rating-body"><p>The average of 31 Google reviews, December 2026.</p>
+<p><a href="{GOOGLE}" target="_blank" rel="noopener">Read them on Google</a></p></div>
+</div>
+<div class="reviews">{reviews()}</div>
+</div></section>""")
 
     # the band
     out.append("""<section class="band sect"><div class="wrap"><hr class="double">
 <div class="band-grid"><h2>Tell us your Portugal &#8212; we&#x27;ll compose the journey.</h2>
 <div class="band-body">
 <p>How many of you, when, and what you would like the day to hold. We write back with an outline and a price.</p>
-<div class="actions"><a class="btn btn-light" href="/contact/">Start the conversation</a><a href="mailto:contact@lisbonsintratours.com">contact@lisbonsintratours.com</a></div>
+<div class="actions"><a class="btn btn-light" href="#plan">Start the conversation</a><a href="mailto:contact@lisbonsintratours.com">contact@lisbonsintratours.com</a></div>
 </div></div></div></section>""")
 
+    # THE FORM ITSELF, at the foot of the page, as PTA's is. Robin: "we can
+    # have a form at the bottom of homepage like on pta." The band above is
+    # the invitation and this is the thing itself, so nobody has to go and
+    # find a contact page to say how many of them there are. Same form, same
+    # markup, one module - _build/form.py - because two copies would drift.
+    out.append(f"""<section class="sect" id="plan"><div class="wrap narrow">
+<div class="sect-head"><h2>Start planning.</h2></div>
+{form.FORM}
+</div></section>""")
+
     out.append('</main>')
-    out.append(shell.footer())
+    out.append(shell.footer().replace('</body>', form.SCRIPTS + '</body>'))
 
     html = '\n'.join(out)
     with open('index.html', 'w', encoding='utf-8') as f:

@@ -20,7 +20,7 @@ Tailwind set, for a different reason. Check the sheet before inventing a class.
 """
 
 SITE = 'https://lisbonsintratours.com'
-CSS_V = '2'
+CSS_V = '3'
 
 # The three sites differ by one token. Ours is the forest green LST already wore.
 FOREST = '#182f20'
