@@ -65,7 +65,10 @@ def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=()):
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{PAPER}">
-<link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=5" sizes="48x48">
+<link rel="icon" href="/favicon.svg?v=5" type="image/svg+xml">
+<link rel="icon" href="/favicon-192.png?v=5" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/favicon-180.png?v=5">
 <link rel="preload" href="/fonts/BodoniModa.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Jost.woff2" as="font" type="font/woff2" crossorigin>
 {pre}<link rel="stylesheet" href="/css/site.css?v={CSS_V}">
