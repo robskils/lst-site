@@ -199,13 +199,26 @@ def main():
 <div class="reviews">{reviews()}</div>
 </div></section>""")
 
-    # the band
-    out.append("""<section class="band sect"><div class="wrap"><hr class="double">
-<div class="band-grid"><h2>Tell us your Portugal &#8212; we&#x27;ll compose the journey.</h2>
+    # THE BRASS, AS A FRAME RATHER THAN A STRIPE. Robin, 29 December 2026:
+    # "Not sure about just having this gold line here. Can we rethink it? I'm
+    # not saying get rid of the bronze completely, just make it better!"
+    #
+    # The rule is inherited from LTG, where it works because the band there
+    # follows a photograph and the rule divides that photograph's caption
+    # from the invitation. LST's band follows the reviews with nothing above
+    # it, so the same line divides nothing from nothing - which is what it
+    # looked like.
+    #
+    # The brass stays, as the device it already is everywhere else on this
+    # site: the seal in the header is a forest square with a brass hairline
+    # set inside it. This is that, at the size of a page. It encloses the
+    # invitation instead of floating above it, and it needs no new words.
+    out.append("""<section class="band sect"><div class="wrap"><div class="plate">
+<div class="band-grid"><h2>Tell us your Portugal - we&#x27;ll compose the journey.</h2>
 <div class="band-body">
 <p>How many of you, when, and what you would like the day to hold. We write back with an outline and a price.</p>
 <div class="actions"><a class="btn btn-light" href="#plan">Start the conversation</a><a href="mailto:contact@lisbonsintratours.com">contact@lisbonsintratours.com</a></div>
-</div></div></div></section>""")
+</div></div></div></div></section>""")
 
     # THE FORM ITSELF, at the foot of the page, as PTA's is. Robin: "we can
     # have a form at the bottom of homepage like on pta." The band above is

@@ -552,6 +552,11 @@ a[href^="mailto:"] { overflow-wrap: anywhere; }
    hairlines of equal weight 5px apart read as a printing slip rather than as
    the device it is. A stationery double rule is a heavy line with a light one
    under it, and it belongs close enough to the words to be their rule. */
-.band.sect { padding-top: clamp(52px, 5.5vw, 84px); }
-.band .double { height: 7px; border-top-width: 2px; border-bottom-width: 1px;
-  border-color: var(--brass-light); margin-bottom: clamp(26px, 2.8vw, 40px); }
+/* The brass encloses the invitation rather than floating above it: the
+   header's seal is a forest square with a brass hairline set inside it, and
+   this is the same device at the size of a page. A hairline, not a stripe -
+   the weight was the other half of what made the old rule shout. */
+.band.sect { padding: clamp(60px, 6.5vw, 100px) 0; }
+.band .plate { border: 1px solid var(--brass-light);
+  padding: clamp(40px, 4.6vw, 68px) clamp(32px, 4vw, 60px); }
+.band .plate .band-grid { margin: 0; }
