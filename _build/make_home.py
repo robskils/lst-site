@@ -31,10 +31,10 @@ GROUPS = [
 
 TOURS = [
     ('01', '/tours/romanticist-sintra/', 'Romanticist Sintra',
-     'Pena Palace, Quinta da Regaleira and the cliffs of Cabo da Roca &#8212; a single, elegant day in Sintra&#x27;s storybook landscape.',
+     'Pena Palace, Quinta da Regaleira and the cliffs of Cabo da Roca - a single, elegant day in Sintra&#x27;s storybook landscape.',
      'Sintra', 'Full day', '/images/sintra-quinta-regaleira.jpg', 1400, 942, '50% 45%'),
     ('02', '/tours/lisbon-and-belem/', 'Lisbon &amp; Bel&#233;m',
-     'From Alfama&#x27;s alleys to the Tower of Bel&#233;m &#8212; the capital&#x27;s seven hills and the warmest pastel de nata in the city.',
+     'From Alfama&#x27;s alleys to the Tower of Bel&#233;m - the capital&#x27;s seven hills and the warmest pastel de nata in the city.',
      'Lisbon', 'Full day', '/images/lisbon-rua-augusta.jpg', 1920, 1278, '50% 50%'),
     ('03', '/tours/fatima-central-portugal/', 'F&#225;tima &amp; Central Portugal',
      'The Sanctuary of F&#225;tima, medieval &#211;bidos and the gothic monasteries of Batalha and Alcoba&#231;a.',
@@ -102,7 +102,7 @@ def main():
     out.append(f"""<section class="hero"><div class="wrap hero-grid">
 <h1>Portugal, at the pace of wonder.</h1>
 <div class="hero-aside">
-<p>Private tours and considered itineraries through Lisbon, Sintra, the Douro and beyond &#8212; handcrafted by guides who know every cobblestone.</p>
+<p>Private tours and considered itineraries through Lisbon, Sintra, the Douro and beyond - handcrafted by guides who know every cobblestone.</p>
 <div class="actions"><a class="btn" href="/contact/">Plan a private journey</a><a class="btn btn-line" href="/tours/">Discover tours</a></div>
 </div></div></section>
 <figure class="bleed">{img('/images/hero-sintra.jpg', 'The palace-topped hills of Sintra', 1920, 1080, '50% 45%', eager=True)}
@@ -110,7 +110,7 @@ def main():
 
     # welcome
     out.append("""<section class="sect"><div class="wrap statement"><div>
-<p class="big">Lisbon Sintra Tours is a Lisbon-based agency built around one thing: private days out for groups &#8212; from a family of eight to eighty delegates, wedding guests or a whole conference, across Portugal.</p>
+<p class="big">Lisbon Sintra Tours is a Lisbon-based agency built around one thing: private days out for groups - from a family of eight to eighty delegates, wedding guests or a whole conference, across Portugal.</p>
 <p style="margin-top:28px">Our guides are local storytellers and there is one in every vehicle. Larger parties are what we plan for, not what we squeeze in: the tickets, the coaches, the lunch that can actually seat everyone, and an hour-by-hour plan before you arrive.</p>
 </div></div></section>""")
 
@@ -121,7 +121,7 @@ def main():
         for n, title, href, body in GROUPS)
     out.append(f"""<section class="sect stone"><div class="wrap">
 <div class="sect-head"><h2>Big parties are the whole job.</h2><div class="sect-intro">
-<p>Twenty people is not two groups of ten. Past the size of a single vehicle a private day becomes a different exercise &#8212; more vehicles, a guide in each, and a plan that has to be made before anybody arrives. These four pages say exactly how it works, including the parts other companies leave until it is too late to change them.</p>
+<p>Twenty people is not two groups of ten. Past the size of a single vehicle a private day becomes a different exercise - more vehicles, a guide in each, and a plan that has to be made before anybody arrives. These four pages say exactly how it works, including the parts other companies leave until it is too late to change them.</p>
 </div></div>
 <div class="principles">{cards}</div>
 </div></section>
