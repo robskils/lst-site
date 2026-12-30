@@ -600,3 +600,30 @@ a[href^="mailto:"] { overflow-wrap: anywhere; }
   .tbl td:first-child { font-family: var(--serif); font-size: 24px; margin-bottom: 6px; }
   .tbl td:first-child::before { display: none; }
 }
+
+/* ------------------------------------------------------------ tour cards
+   The Tours index, 30 December 2026: twelve journeys, each with its length,
+   its sentence and the four places it is remembered for. The .mini card was
+   already here, ported from lisbontourguide.com and unused until now; these
+   three rules are the parts a tour card needs and a journal card does not. */
+.cards { row-gap: clamp(44px, 4.4vw, 64px); }
+/* The cards are columns so that Enquire sits on the same line across the row
+   whatever length each tour's sentence runs to. */
+.cards .mini { display: flex; flex-direction: column; height: 100%; }
+/* The small line above a card's name: how long a tour runs, or what a place
+   is known for. One class, because it is one thing. */
+.lbl { display: block; margin-top: 20px; font-size: 14.5px; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--ink-2); }
+.occ .lbl { margin-top: 22px; }
+.occ .lbl + h3 { margin-top: 8px; }
+.mini h3 { margin-top: 8px; }
+/* The places are a list, and the sentence above is prose. Set at the same
+   size and colour, directly under it, the two ran together and the card read
+   as one paragraph that repeated itself. */
+.mini-hl { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--rule);
+  font-size: 15.5px; line-height: 1.5; color: var(--ink-2); }
+.mini-act { margin: 20px 0 0; padding-top: 4px; }
+.cards .mini-act { margin-top: auto; padding-top: 20px; }
+.mini-act a { font-size: 16px; letter-spacing: .06em; text-transform: uppercase;
+  text-decoration: none; border-bottom: 1px solid var(--brass); padding-bottom: 3px; }
+.mini-act a:hover { border-bottom-color: var(--ink); }
