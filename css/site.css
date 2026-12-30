@@ -560,3 +560,43 @@ a[href^="mailto:"] { overflow-wrap: anywhere; }
 .band .plate { border: 1px solid var(--brass-light);
   padding: clamp(40px, 4.6vw, 68px) clamp(32px, 4vw, 60px); }
 .band .plate .band-grid { margin: 0; }
+
+/* ------------------------------------------------- tables and drawings
+   The nine large-group landing pages came across from the Tailwind export on
+   30 December 2026. Two things they use had no home on this sheet: a table of
+   prices, and the inline drawings that stand in for the photographs of a
+   fifty-person group that do not exist.
+
+   The table is stationery, not a grid: no vertical rules, no zebra, a brass
+   hairline under the head and a light one between rows. Prices line up
+   because the figures are tabular. */
+.tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 17.5px; }
+.tbl th { text-align: left; font-family: var(--sans); font-weight: 500; font-size: 15px;
+  letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2);
+  padding: 0 28px 14px 0; border-bottom: 1px solid var(--brass); white-space: nowrap; }
+.tbl td { padding: 16px 28px 16px 0; border-bottom: 1px solid var(--rule);
+  vertical-align: top; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.tbl td:first-child { color: var(--ink); }
+.tbl tr:last-child td { border-bottom: 0; }
+.tbl-foot { margin: 28px 0 0; max-width: 760px; font-size: 16px; color: var(--ink-2); }
+
+/* A drawing is wider than the reading column and narrower than the page. */
+.figure-wide { margin: 0; max-width: 900px; color: var(--ink); }
+.figure-wide svg { width: 100%; height: auto; }
+
+/* A table of four columns of prices does not fit across a phone, and one you
+   drag sideways is one nobody reads. Below 700px the rows stack and each
+   figure is introduced by its own column's name. */
+@media (max-width: 700px) {
+  .tbl, .tbl tbody, .tbl tr, .tbl td { display: block; width: 100%; }
+  .tbl thead { display: none; }
+  .tbl tr { padding: 20px 0; border-bottom: 1px solid var(--rule); }
+  .tbl tr:last-child { border-bottom: 0; }
+  .tbl td { border: 0; padding: 0 0 10px; }
+  .tbl td:last-child { padding-bottom: 0; }
+  .tbl td::before { content: attr(data-label); display: block; font-size: 13.5px;
+    letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 2px; }
+  .tbl td:first-child { font-family: var(--serif); font-size: 24px; margin-bottom: 6px; }
+  .tbl td:first-child::before { display: none; }
+}

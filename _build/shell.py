@@ -20,7 +20,7 @@ Tailwind set, for a different reason. Check the sheet before inventing a class.
 """
 
 SITE = 'https://lisbonsintratours.com'
-CSS_V = '5'
+CSS_V = '6'
 
 # The three sites differ by one token. Ours is the forest green LST already wore.
 FOREST = '#182f20'
@@ -57,7 +57,13 @@ ALTS_HOME = {'pt': '/pt/', 'es': '/es/', 'fr': '/fr/'}
 def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=(),
          alts=None):
     url = SITE + path
-    alt = alts or ALTS_HOME
+    # alts=None means the three locale homepages; a dict names this page's own
+    # twins; an EMPTY dict means the page has none, which the English-only
+    # landing pages pass. `alts or ALTS_HOME` would have quietly turned that
+    # last case back into the homepages.
+    alt = ALTS_HOME if alts is None else alts
+    alines = ''.join(f'\n<link rel="alternate" hreflang="{k}" href="{SITE}{v}">'
+                     for k, v in alt.items())
     pre = ''.join(f'<link rel="preload" as="image" href="{p}">' for p in preload)
     return f"""<!doctype html>
 <html lang="en-GB">
@@ -85,10 +91,7 @@ def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=(),
 <link rel="preload" href="/fonts/BodoniModa.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Jost.woff2" as="font" type="font/woff2" crossorigin>
 {pre}<link rel="stylesheet" href="/css/site.css?v={CSS_V}">
-<link rel="alternate" hreflang="en" href="{SITE}{path}">
-<link rel="alternate" hreflang="pt" href="{SITE}{alt['pt']}">
-<link rel="alternate" hreflang="es" href="{SITE}{alt['es']}">
-<link rel="alternate" hreflang="fr" href="{SITE}{alt['fr']}">
+<link rel="alternate" hreflang="en" href="{SITE}{path}">{alines}
 <link rel="alternate" hreflang="x-default" href="{SITE}{path}">
 {GA}
 </head>
