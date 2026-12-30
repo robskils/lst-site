@@ -19,8 +19,14 @@ lisbontourguide.com. A class that is not in it does nothing - the same trap
 Tailwind set, for a different reason. Check the sheet before inventing a class.
 """
 
+import os
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import locales
+
 SITE = 'https://lisbonsintratours.com'
-CSS_V = '6'
+EMAIL = 'contact@lisbonsintratours.com'
+CSS_V = '7'
 
 # The three sites differ by one token. Ours is the forest green LST already wore.
 FOREST = '#182f20'
@@ -55,21 +61,29 @@ ALTS_HOME = {'pt': '/pt/', 'es': '/es/', 'fr': '/fr/'}
 
 
 def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=(),
-         alts=None, og_type='website', noindex=False):
+         alts=None, og_type='website', noindex=False, loc=''):
+    t = locales.of(loc)
     url = SITE + path
     # alts=None means the three locale homepages; a dict names this page's own
     # twins; an EMPTY dict means the page has none, which the English-only
     # landing pages pass. `alts or ALTS_HOME` would have quietly turned that
     # last case back into the homepages.
-    alt = ALTS_HOME if alts is None else alts
+    alt = dict(ALTS_HOME if alts is None else alts)
+    # A page is its own language's version of itself, and x-default is the
+    # English one. Written out rather than assumed, because on a translated
+    # page they are not the same URL: hreflang="en" on /pt/sobre-nos/ has to
+    # point at /about/, and before the shell knew about languages there was
+    # no way for it to say so.
+    alt[loc or 'en'] = path
     alines = ''.join(f'\n<link rel="alternate" hreflang="{k}" href="{SITE}{v}">'
-                     for k, v in alt.items())
+                     for k, v in sorted(alt.items()))
+    xdefault = alt.get('en', path)
     pre = ''.join(f'<link rel="preload" as="image" href="{p}">' for p in preload)
     # The thank-you page, the counting switch and the 404 are for people who
     # are already here. None of them should be a search result.
     robots = '<meta name="robots" content="noindex">' if noindex else ''
     return f"""<!doctype html>
-<html lang="en-GB">
+<html lang="{t['lang']}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -84,7 +98,7 @@ def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=(),
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}{og_image}">
-<meta property="og:locale" content="en_GB">
+<meta property="og:locale" content="{t['lang'].replace('-', '_')}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{PAPER}">{robots}
 <link rel="icon" href="/favicon.ico?v=5" sizes="48x48">
@@ -94,79 +108,94 @@ def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=(),
 <link rel="preload" href="/fonts/BodoniModa.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Jost.woff2" as="font" type="font/woff2" crossorigin>
 {pre}<link rel="stylesheet" href="/css/site.css?v={CSS_V}">
-<link rel="alternate" hreflang="en" href="{SITE}{path}">{alines}
-<link rel="alternate" hreflang="x-default" href="{SITE}{path}">
+{alines}
+<link rel="alternate" hreflang="x-default" href="{SITE}{xdefault}">
 {GA}
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>"""
+<a class="skip" href="#main">{t['skip']}</a>"""
 
-BRAND = ('<a class="brand" href="/" aria-label="Lisbon Sintra Tours, home">'
-         '<img class="monogram" src="/images/monogram.svg" alt="" width="100" height="100">'
-         '<span class="brand-name">Lisbon Sintra Tours</span></a>')
+def brand(loc=''):
+    t = locales.of(loc)
+    return (f'<a class="brand" href="{t["home"]}" aria-label="{t["brand_aria"]}">'
+            '<img class="monogram" src="/images/monogram.svg" alt="" width="100" height="100">'
+            '<span class="brand-name">Lisbon Sintra Tours</span></a>')
 
-def header(here=''):
-    def a(href, label):
+
+BRAND = brand()
+
+
+def header(here='', loc=''):
+    """The same header in four languages. A menu only ever names pages that
+    exist in the language it is written in - the group pages are English
+    only, which is why they are not in the Portuguese one - and a translated
+    header carries EN, the way the old ones did."""
+    t = locales.of(loc)
+
+    def a(href, label, cls=''):
         cur = ' aria-current="page"' if href == here else ''
-        return f'<li><a href="{href}"{cur}>{label}</a></li>'
+        c = f' class="{cls}"' if cls else ''
+        return f'<li><a{c} href="{href}"{cur}>{label}</a></li>'
+
+    left = ''.join(a(h, l) for h, l in t['nav_l'])
+    right = ''.join(a(h, l) for h, l in t['nav_r'])
+    if t['switch']:
+        right += a(t['switch'][0], t['switch'][1], 'lang-switch')
+    right += f'<li><a class="btn btn-small" href="{t["cta"][0]}">{t["cta"][1]}</a></li>'
+    menu = ''.join(a(h, l) for h, l in t['m_nav'])
     return f"""<header class="site-head">
   <div class="wrap head-inner">
-    <nav class="site-nav" aria-label="Main"><ul class="nav-l">{a('/large-group-tours-lisbon/','Group tours')}{a('/tours/','Tours')}{a('/destinations/','Destinations')}</ul></nav>
-    {BRAND}
-    <nav class="site-nav" aria-label="More"><ul class="nav-r">{a('/about/','About')}<li><a class="btn btn-small" href="/contact/">Plan a day</a></li></ul></nav>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="m-nav">Menu</button>
+    <nav class="site-nav" aria-label="Main"><ul class="nav-l">{left}</ul></nav>
+    {brand(loc)}
+    <nav class="site-nav" aria-label="More"><ul class="nav-r">{right}</ul></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="m-nav">{t['menu']}</button>
   </div>
-  <nav id="m-nav" class="m-nav" aria-label="Menu"><ul>{a('/','Home')}{a('/large-group-tours-lisbon/','Group tours')}{a('/group-tour-prices/','Group prices')}{a('/tours/','Tours')}{a('/destinations/','Destinations')}{a('/private-boat-trips-lisbon/','Boat trips')}{a('/about/','About')}{a('/contact/','Contact')}</ul><p class="muted">Write to us at <a href="mailto:contact@lisbonsintratours.com">contact@lisbonsintratours.com</a></p></nav>
+  <nav id="m-nav" class="m-nav" aria-label="Menu"><ul>{menu}</ul><p class="muted">{t['m_write']} <a href="mailto:{EMAIL}">{EMAIL}</a></p></nav>
 </header>"""
 
-FOOT_TOURS = [
-    ('/tours/romanticist-sintra/', 'Romanticist Sintra'),
-    ('/tours/royal-sintra/', 'Royal Sintra'),
-    ('/tours/lisbon-and-belem/', 'Lisbon and Belém'),
-    ('/tours/fatima-central-portugal/', 'Fátima and Central Portugal'),
-    ('/tours/evora-and-alentejo/', 'Évora and the Alentejo'),
-    ('/tours/templar-portugal/', 'Templar Portugal'),
-    ('/tours/portuguese-riviera/', 'The Portuguese Riviera'),
-    ('/tours/porto-and-aveiro/', 'Porto and Aveiro'),
-    ('/tours/lisbon-sunset-cruise/', 'Sunset on the Tagus'),
-]
-FOOT_PAGES = [
-    ('/large-group-tours-lisbon/', 'Large group tours'),
-    ('/group-tour-prices/', 'What a group day costs'),
-    ('/corporate-day-trips-lisbon/', 'Corporate day trips'),
-    ('/wedding-guest-transport-lisbon-sintra/', 'Wedding guest transport'),
-    ('/transport-services/', 'Transport services'),
-    ('/private-boat-trips-lisbon/', 'Boat trips'),
-    ('/destinations/', 'Destinations'),
-    ('/blog/', 'Journal'),
-    ('/about/', 'About'),
-    ('/contact/', 'Plan a day'),
-    ('/privacy-policy/', 'Privacy'),
-]
 
-def footer():
-    tours = ''.join(f'<li><a href="{h}">{t}</a></li>' for h, t in FOOT_TOURS)
-    pages = ''.join(f'<li><a href="{h}">{t}</a></li>' for h, t in FOOT_PAGES)
+def band(loc='', second=None):
+    """The closing invitation. Each language's own, taken from the line that
+    closed its home page; the English one also carries the sentence under it,
+    because the translated pages never had one and inventing four of them is
+    not this file's job."""
+    t = locales.of(loc)
+    href, label = t['band_cta']
+    extra = f'<a href="{second[1]}">{second[0]}</a>' if second else ''
+    p = f'<p>{t["band_p"]}</p>' if t['band_p'] else ''
+    return ('<section class="band sect"><div class="wrap"><div class="plate">'
+            f'<div class="band-grid"><h2>{t["band_h"]}</h2>'
+            f'<div class="band-body">{p}'
+            f'<div class="actions"><a class="btn btn-light" href="{href}">{label}</a>'
+            f'{extra}</div></div></div></div></div></section>')
+
+
+def footer(loc=''):
+    t = locales.of(loc)
+    tours = ''.join(f'<li><a href="{h}">{l}</a></li>' for h, l in t['tours'])
+    pages = ''.join(f'<li><a href="{h}">{l}</a></li>' for h, l in t['pages'])
+    th, ph, wh = t['foot_h']
     return f"""<footer class="site-foot">
   <div class="wrap">
     <div class="foot-top">
-      {BRAND}
-      <p class="foot-line">Private days out for groups, in Lisbon, Sintra and across Portugal.</p>
+      {brand(loc)}
+      <p class="foot-line">{t['strap']}</p>
     </div>
     <div class="foot-grid">
-      <div><h2 class="foot-h">Tours</h2><ul class="foot-links foot-j">{tours}</ul></div>
-      <div><h2 class="foot-h">Pages</h2><ul class="foot-links">{pages}</ul></div>
-      <div><h2 class="foot-h">Write to us</h2>
-        <p><a href="mailto:contact@lisbonsintratours.com">contact@lisbonsintratours.com</a></p>
-        <p class="muted">Lisbon, Portugal. We reply personally, usually the same day.</p>
+      <div><h2 class="foot-h">{th}</h2><ul class="foot-links foot-j">{tours}</ul></div>
+      <div><h2 class="foot-h">{ph}</h2><ul class="foot-links">{pages}</ul></div>
+      <div><h2 class="foot-h">{wh}</h2>
+        <p><a href="mailto:{EMAIL}">{EMAIL}</a></p>
+        <p class="muted">{t['place']}</p>
       </div>
     </div>
     <div class="foot-small">
-      <span>© Lisbon Sintra Tours 2026</span>
-      <span><a href="/privacy-policy/">Privacy</a> · <a href="https://incremento.eu/" rel="noopener">Website by Incremento</a></span>
+      <span>{t['rights']}</span>
+      <span><a href="{t['privacy'][0]}">{t['privacy'][1]}</a> · <a href="https://incremento.eu/" rel="noopener">{t['by']}</a></span>
     </div>
   </div>
 </footer>
 <script src="/js/site.js?v=1" defer></script>
 </body>
 </html>"""
+

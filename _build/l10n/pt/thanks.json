@@ -1,0 +1,18 @@
+{
+  "path": "/pt/obrigado/",
+  "title": "Obrigado - Lisbon Sintra Tours",
+  "meta_desc": "Obrigado pelo seu pedido. Entraremos em contacto no prazo de um dia útil.",
+  "h1": "Obrigado.",
+  "lede": "Recebemos o seu pedido e entraremos em contacto no prazo de um dia útil, com algumas ideias e uma ou duas recomendações discretas.",
+  "muted": "",
+  "buttons": [
+    [
+      "Ver os nossos passeios",
+      "/pt/passeios/"
+    ],
+    [
+      "Voltar ao início",
+      "/pt/"
+    ]
+  ]
+}

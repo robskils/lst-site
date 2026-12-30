@@ -1,0 +1,38 @@
+{
+  "title": "Sobre Nós - Lisbon Sintra Tours",
+  "meta_desc": "Quase duas décadas a criar viagens privadas e sem pressa por Portugal.",
+  "h1": "Uma pequena casa, um ofício tranquilo.",
+  "lede": "Fundados em Lisboa em 2008 - guias, condutores e contadores de histórias, ao serviço de uma viagem mais lenta e mais pensada.",
+  "alts": {
+    "en": "/about/",
+    "es": "/es/sobre-nosotros/",
+    "fr": "/fr/a-propos/"
+  },
+  "hero": "/images/lisbon-tram.jpg",
+  "story": {
+    "h2": "Um ateliê de viagens.",
+    "paras": [
+      "Começámos como um único guia e um pequeno Mercedes estacionado fora da estação do Rossio. Hoje somos uma pequena equipa de guias, condutores e planeadores de itinerários - mas a forma como trabalhamos não mudou.",
+      "Cada viajante é recebido pelo nome. Cada passeio começa com uma conversa, não com uma lista. E cada viagem é moldada, à mão, em torno das pessoas que a vão viver.",
+      "Somos membros da APAVT, totalmente segurados e orgulhosamente locais. Lisboa é a nossa casa; Portugal é a história que mais amamos contar."
+    ]
+  },
+  "promise": {
+    "h2": "Cinco compromissos silenciosos.",
+    "items": [
+      "Sempre privados. Nunca autocarro, nunca multidão.",
+      "Sempre um guia em cada viatura.",
+      "Sempre pontuais. Porta a porta, na hora certa.",
+      "Sempre preços honestos. Sem taxas ocultas, sem comissões.",
+      "Sempre acessíveis. Uma pessoa real, todos os dias, a qualquer hora durante a sua viagem."
+    ],
+    "img": "/images/transport.jpg"
+  },
+  "band": {
+    "h2": "Começamos com uma conversa?",
+    "btn": [
+      "Fale connosco",
+      "/pt/contacto/"
+    ]
+  }
+}

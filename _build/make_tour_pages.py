@@ -52,14 +52,28 @@ def box(title, inner):
 
 
 def page(t):
-    here = f'/tours/{t["slug"]}/'
-    out = [shell.head(f'{esc(t["title"])} | {NAME}', esc(t['meta_desc']), here, t['hero'],
-                      preload=(t['hero'],), alts=t.get('alts') or {})]
-    out.append(shell.header('/tours/'))
+    loc = t.get('loc', '')
+    base = t.get('base', '/tours/')
+    here = f'{base}{t["slug"]}/'
+    inc_h, not_h, know_h, price_h = t.get(
+        'heads', ["What's included", "What's not included", 'Good to know', 'Pricing'])
+    crumb = {'': ('Tours', '/tours/'), 'pt': ('Passeios', '/pt/passeios/'),
+             'es': ('Tours', '/es/tours/'), 'fr': ('Circuits', '/fr/excursions/')}[loc]
+    back = {'': ('All tours', '/tours/'), 'pt': ('Todos os passeios', '/pt/passeios/'),
+            'es': ('Todos los tours', '/es/tours/'),
+            'fr': ('Tous les circuits', '/fr/excursions/')}[loc]
+
+    page_title = t.get('seo_title') or t['title']
+    if NAME.lower() not in page_title.lower():
+        page_title = f'{page_title} | {NAME}'
+
+    out = [shell.head(esc(page_title), esc(t['meta_desc']), here, t['hero'],
+                      preload=(t['hero'],), alts=t.get('alts') or {}, loc=loc)]
+    out.append(shell.header(base, loc))
     out.append('<main id="main">')
 
     out.append('<section class="page-head"><div class="wrap">'
-               '<p class="crumbs"><a href="/tours/">Tours</a></p>'
+               f'<p class="crumbs"><a href="{crumb[1]}">{esc(crumb[0])}</a></p>'
                '<div class="page-head-grid">'
                f'<h1>{esc(t["title"])}</h1>'
                f'<div class="page-aside"><p class="lede">{esc(t["stand"])}</p></div>'
@@ -77,32 +91,33 @@ def page(t):
     rows = ''.join(f'<div><dt>{esc(k)}</dt><dd>{v}</dd></div>' for k, v in t['good_to_know'])
     out.append('<section class="sect stone"><div class="wrap cols">'
                '<div class="main">'
-               + box("What's included", f'<ul class="ticks">{li(t["included"])}</ul>')
-               + box("What's not included", f'<ul class="ticks">{li(t["not_included"])}</ul>')
+               + box(inc_h, f'<ul class="ticks">{li(t["included"])}</ul>')
+               + box(not_h, f'<ul class="ticks">{li(t["not_included"])}</ul>')
                + '</div><div class="side">'
-               + box('Good to know', f'<dl class="facts">{rows}</dl>')
-               + box('Pricing', f'<div class="prose journal-post">{t["pricing"]}</div>')
+               + box(know_h, f'<dl class="facts">{rows}</dl>')
+               + box(price_h, f'<div class="prose journal-post">{t["pricing"]}</div>')
                + '</div></div></section>')
 
-    out.append('<section class="band sect"><div class="wrap"><div class="plate">'
-               '<div class="band-grid"><h2>Tell us your Portugal - we&#x27;ll compose the journey.</h2>'
-               '<div class="band-body"><p>How many of you, when, and what you would like the day '
-               'to hold. We write back with an outline and a price.</p>'
-               '<div class="actions"><a class="btn btn-light" href="/contact/">Plan your journey</a>'
-               '<a href="/tours/">All tours</a></div></div></div></div></div></section>')
-
+    out.append(shell.band(loc, back))
     out.append('</main>')
-    out.append(shell.footer())
+    out.append(shell.footer(loc))
     return '\n'.join(out)
 
 
 def main():
-    tours = json.load(io.open(STORE, encoding='utf-8'))
-    for t in tours:
-        folder = os.path.join(ROOT, 'tours', t['slug'])
-        os.makedirs(folder, exist_ok=True)
-        io.open(os.path.join(folder, 'index.html'), 'w', encoding='utf-8').write(page(t))
-    print(len(tours), 'tour pages written')
+    n = 0
+    for loc in ('', 'pt', 'es', 'fr'):
+        f = (STORE if not loc
+             else os.path.join(ROOT, '_build', 'l10n', loc, 'tours.json'))
+        if not os.path.exists(f):
+            continue
+        for t in json.load(io.open(f, encoding='utf-8')):
+            folder = os.path.join(ROOT, t.get('base', '/tours/').strip('/'), t['slug'])
+            os.makedirs(folder, exist_ok=True)
+            io.open(os.path.join(folder, 'index.html'), 'w',
+                    encoding='utf-8').write(page(t))
+            n += 1
+    print(n, 'tour pages written')
 
 
 if __name__ == '__main__':

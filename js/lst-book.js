@@ -10,6 +10,11 @@ var T = window.BK_T || {};
    marked data-multistep, so the site-wide single-page handler stands down. */
 (function () {
   var step = 1, chosen = [];
+  /* What the guest sees a tour called, in their own language. chosen holds
+     the English name, because that is what the CRM is sent; shown holds the
+     button's own text, because a French form that answered "Boat trip" was
+     reading back a word the page never used. Same order, same length. */
+  var shown = [];
 
   function $(id) { return document.getElementById(id); }
   function n(id) { var v = parseInt(($(id) || {}).value, 10); return isNaN(v) || v < 0 ? 0 : v; }
@@ -85,7 +90,7 @@ var T = window.BK_T || {};
     if (c.seniors)  bits.push(c.seniors + (c.seniors === 1 ? T.senior : T.seniors));
     if (c.children) bits.push(c.children + (c.children === 1 ? (T.childOne || ' child') : (T.childrenWord || ' children')));
     $('bk-total').innerHTML = c.total
-      ? '<b>' + c.total + (c.total === 1 ? T.guest : T.guests) + '</b> — ' + bits.join(', ')
+      ? '<b>' + c.total + (c.total === 1 ? T.guest : T.guests) + '</b> - ' + bits.join(', ')
       : T.noGuests;
     if (c.total) err('e-party', false);
 
@@ -165,9 +170,9 @@ var T = window.BK_T || {};
         + (aa ? ' (' + (T.agedWord || 'aged') + ' ' + aa + ')' : ''));
     }
     var d = $('f-dates').value, rows = [];
-    if (chosen.length) rows.push([T.sumTours, chosen.join(', ')]);
+    if (chosen.length) rows.push([T.sumTours, (shown.length ? shown : chosen).join(', ')]);
     if (d) rows.push([T.sumDate, new Date(d + 'T12:00:00').toLocaleDateString(T.locale, { day:'numeric', month:'long', year:'numeric' })]);
-    if (c.total) rows.push([T.sumGuests, c.total + ' — ' + bits.join(', ')]);
+    if (c.total) rows.push([T.sumGuests, c.total + ' - ' + bits.join(', ')]);
     var ex = [];
     document.querySelectorAll('[data-extra]').forEach(function (b) {
       if (b.checked) ex.push(b.parentNode.querySelector('b').textContent);
@@ -194,8 +199,15 @@ var T = window.BK_T || {};
       b.addEventListener('click', function () {
         var name = b.getAttribute('data-tour');
         var at = chosen.indexOf(name);
-        if (at === -1) { chosen.push(name); b.classList.add('is-active'); }
-        else { chosen.splice(at, 1); b.classList.remove('is-active'); }
+        if (at === -1) {
+          chosen.push(name);
+          shown.push((b.textContent || name).trim());
+          b.classList.add('is-active');
+        } else {
+          chosen.splice(at, 1);
+          shown.splice(at, 1);
+          b.classList.remove('is-active');
+        }
         $('tour-hidden').value = chosen.join(', ');
         if (chosen.length) err('e-tour', false);
         summary();

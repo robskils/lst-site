@@ -1,0 +1,104 @@
+{
+  "title": "Destinos - Lisbon Sintra Tours",
+  "meta_desc": "Das falésias de Sintra aos vinhedos do Douro: descubra os destinos de que mais gostamos.",
+  "h1": "O Portugal que vale a pena conhecer.",
+  "lede": "Destinos a que voltamos uma e outra vez, cada um com a sua luz e o seu ritmo.",
+  "alts": {
+    "en": "/destinations/",
+    "es": "/es/destinos/",
+    "fr": "/fr/destinations/"
+  },
+  "cards": [
+    [
+      "Sintra",
+      "Palácios na serra",
+      "Património Mundial da UNESCO, feito de palácios, jardins cobertos de musgo e neblina do Atlântico. Esperam-no o Palácio da Pena, a Quinta da Regaleira e Monserrate.",
+      "/images/regaleira.jpg",
+      "/pt/passeios-privados-sintra/"
+    ],
+    [
+      "Lisboa",
+      "A cidade das sete colinas",
+      "Ruelas de calçada, fachadas de azulejo, fado em tabernas à luz das velas. Alfama, Bairro Alto, Belém e os telhados pelo meio.",
+      "/images/lisbon-tram.jpg",
+      "/pt/destinos/lisbon/"
+    ],
+    [
+      "Porto e Douro",
+      "A região vinícola demarcada mais antiga do mundo",
+      "Vinhas em socalcos ao longo de um rio lento, quintas de família e vinho do Porto provado na origem: a paisagem mais romântica de Portugal.",
+      "/images/douro-valley.jpg",
+      "/pt/destinos/porto/"
+    ],
+    [
+      "Fátima",
+      "Peregrinação e história",
+      "O Santuário de Fátima, os mosteiros góticos da Batalha e de Alcobaça e os caminhos de peregrinação que há um século atraem viajantes.",
+      "/images/fatima.jpg",
+      "/pt/destinos/fatima/"
+    ],
+    [
+      "Cabo da Roca",
+      "O extremo da Europa",
+      "Onde o continente acaba e o Atlântico começa: falésias batidas pelo vento, um farol e um sereno poema de Camões.",
+      "/images/cabo-da-roca.jpg",
+      "/pt/destinos/cabo-da-roca/"
+    ],
+    [
+      "Jerónimos e Belém",
+      "A época dos Descobrimentos",
+      "A Torre, o Mosteiro, o Padrão dos Descobrimentos e o pastel de nata mais quentinho que alguma vez vai comer.",
+      "/images/pastel.jpg",
+      "/pt/destinos/jeronimos-monastery/"
+    ],
+    [
+      "Algarve",
+      "Falésias douradas e grutas marinhas",
+      "Falésias calcárias imponentes, grutas escondidas e longas praias de areia que se estendem até à fronteira com Espanha. Lagos, Sagres e a selvagem Costa Vicentina, a sudoeste.",
+      "/images/algarve.jpg",
+      "/pt/destinos/algarve/"
+    ],
+    [
+      "Coimbra",
+      "Uma das universidades mais antigas do mundo",
+      "Um bairro universitário medieval, o melancólico fado de Coimbra e o Mondego a serpentear aos pés de uma cidade feita para o pensamento e a beleza.",
+      "/images/coimbra.jpg",
+      "/pt/destinos/coimbra/"
+    ],
+    [
+      "Óbidos",
+      "Vila medieval muralhada",
+      "Casas caiadas de branco, buganvílias e uma muralha medieval intacta que se pode percorrer a pé, de uma ponta à outra. Uma das vilas mais bem preservadas de Portugal.",
+      "/images/obidos.jpg",
+      "/pt/destinos/obidos/"
+    ],
+    [
+      "Tomar",
+      "Cavaleiros Templários",
+      "O Convento de Cristo coroa uma colina sobre uma cidade encantadora: é o coração espiritual e arquitetónico dos Templários em Portugal.",
+      "/images/tomar.jpg",
+      "/pt/destinos/tomar/"
+    ],
+    [
+      "Nazaré",
+      "Vila piscatória e ondas gigantes",
+      "Uma vila piscatória de tradições bem vivas, sobranceira a um Atlântico famoso pelas maiores ondas alguma vez surfadas. Colorida, crua e diferente de tudo.",
+      "/images/nazare.jpg",
+      "/pt/destinos/nazare/"
+    ],
+    [
+      "Évora",
+      "Alentejo e herança romana",
+      "Um templo romano ao lado de uma catedral gótica, uma Capela dos Ossos e uma vasta planície dourada pelo sol, a perder de vista. A tranquila capital do Alentejo.",
+      "/images/evora.jpg",
+      "/pt/destinos/evora/"
+    ],
+    [
+      "Arrábida",
+      "Parque natural e mar turquesa",
+      "Montanhas calcárias que mergulham numa água transparente como a das Caraíbas, um convento do século XVI agarrado à encosta e praias a que só se chega de barco.",
+      "/images/arrabida.jpg",
+      "/pt/destinos/arrabida/"
+    ]
+  ]
+}

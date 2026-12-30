@@ -1,0 +1,24 @@
+{
+  "title": "Contacto - Lisbon Sintra Tours",
+  "meta_desc": "Comece a planear o seu passeio privado por Portugal. Respondemos num dia útil.",
+  "h1": "Conte-nos sobre o seu Portugal.",
+  "lede": "Alguns detalhes - responderemos num dia útil com ideias, um esboço e uma ou duas recomendações.",
+  "alts": {
+    "en": "/contact/",
+    "es": "/es/contacto/",
+    "fr": "/fr/contact/"
+  },
+  "boxes": [
+    [
+      "Horário de atendimento",
+      "Seg–Sáb, 09:00 – 19:00 WET",
+      ""
+    ],
+    [
+      "Ateliê",
+      "Lisboa, Portugal",
+      ""
+    ]
+  ],
+  "letter": "Algumas viagens começam com uma carta."
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Contact - Lisbon Sintra Tours",
+  "meta_desc": "Commencez à planifier votre circuit privé au Portugal. Contactez notre équipe - nous répondons en un jour ouvrable et personnalisons chaque itinéraire depuis le début.",
+  "h1": "Parlez-nous de votre Portugal.",
+  "lede": "Quelques détails - nous vous répondrons en un jour ouvrable avec des idées, une ébauche et quelques recommandations discrètes.",
+  "alts": {
+    "en": "/contact/",
+    "pt": "/pt/contacto/",
+    "es": "/es/contacto/"
+  },
+  "boxes": [
+    [
+      "Horaires d'ouverture",
+      "Lun-Sam, 09:00 - 19:00 WET",
+      ""
+    ],
+    [
+      "Atelier",
+      "Lisbonne, Portugal",
+      ""
+    ]
+  ],
+  "letter": "Certains voyages commencent par une lettre."
+}

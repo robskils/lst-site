@@ -1,0 +1,82 @@
+{
+  "bk_t": "{\n  datePick: \"Escolha uma data\",\n  locale: \"pt-PT\",\n  thanks: \"/pt/obrigado/\",\n  noGuests: \"Ainda sem pessoas\",\n  guest: \" pessoa\",\n  guests: \" pessoas\",\n  adult: \" adulto\",\n  senior: \" s\\u00e9nior\",\n  youthLabel: \"Jovem\",\n  childLabel: \"Crian\\u00e7a\",\n  childOne: \" crian\\u00e7a\",\n  childrenWord: \" crian\\u00e7as\",\n  agedWord: \"com\",\n  seatBaby: \"cadeirinha de beb\\u00e9\",\n  seatChild: \"cadeira de crian\\u00e7a\",\n  seatBooster: \"assento elevat\\u00f3rio\",\n  seatNone: \"sem cadeira\",\n  agesWord: \" - idades\",\n  youth617: \" jovens (6-17)\",\n  plus65: \" (65+)\",\n  sumTours: \"Passeios\",\n  sumDate: \"Data\",\n  sumGuests: \"Pessoas\",\n  sumGuide: \"Guia\",\n  sumGuideVal: \"Guia dedicado, que entra consigo\",\n  sending: \"A enviar\\u2026\",\n  failed: \"Lamentamos, algo correu mal. Escreva-nos directamente para contact@lisbonsintratours.com\",\n  under6: \" com menos de 6 anos\",\n  adults: \" adultos\",\n  seniors: \" s\\u00e9niores\",\n  youth: \" jovens\",\n  steps: ['A sua viagem', 'Como funciona o dia', 'Os seus dados']\n}",
+  "e-date": "Escolha uma data, por favor.",
+  "e-party": "Diga-nos quem vem, por favor.",
+  "e-tour": "Escolha pelo menos um passeio.",
+  "e-name": "Escreva o seu nome, por favor.",
+  "e-email": "Escreva um email válido, por favor.",
+  "label_f-name": "Nome completo",
+  "label_f-email": "Endereço de email",
+  "label_f-phone": "Telefone (com indicativo do país)",
+  "label_f-pickup": "Onde vai ficar em Lisboa?",
+  "label_f-message": "Mais alguma coisa?",
+  "party": [
+    [
+      "Adultos",
+      "18–64"
+    ],
+    [
+      "Séniores",
+      "65 ou mais"
+    ],
+    [
+      "Crianças",
+      "menos de 18 anos"
+    ]
+  ],
+  "pills": [
+    [
+      "Lisbon",
+      "Lisboa"
+    ],
+    [
+      "Sintra",
+      "Sintra"
+    ],
+    [
+      "Central Portugal",
+      "Centro de Portugal"
+    ],
+    [
+      "Alentejo",
+      "Alentejo"
+    ],
+    [
+      "Boat trip",
+      "Passeio de barco"
+    ]
+  ],
+  "tabs": [
+    "Passeios de um dia",
+    "Vários dias"
+  ],
+  "extras": [
+    [
+      "winery",
+      "Visita a uma quinta",
+      "Uma prova, normalmente na tarde de um dia em Sintra"
+    ],
+    [
+      "photographer",
+      "Fotógrafo",
+      "Alguém para fotografar o dia"
+    ]
+  ],
+  "submit": "Enviar pedido",
+  "whatsapp": "Este número tem WhatsApp",
+  "partner": "Para grupos mais pequenos, um guia parceiro da nossa confiança pode entrar em contacto consigo diretamente sobre o seu passeio. Consulte a nossa política de privacidade.",
+  "pta_btn": "Planear uma viagem mais longa",
+  "pta_hint": "As viagens de mais do que um dia são da Portugal Travel Agency, a nossa empresa irmã. O formulário deles pergunta o que conta numa viagem mais longa - quantos dias, que regiões, que mês.Planear uma viagem mais longa Escolha pelo menos um passeio. Continuar Nome completo *",
+  "hint_tours": "Escolha os que quiser - nós juntamos tudo num só percurso.",
+  "hint_party": "As idades dizem-nos que cadeirinhas temos de levar.",
+  "hint_pickup": "Para sabermos onde o ir buscar - se ainda não reservou, basta a zona.",
+  "hint_message": "Interesses, uma ocasião especial, necessidades de mobilidade - tudo o que nos ajude a planear.",
+  "q_extras": "Quer acrescentar alguma coisa?",
+  "optional": "(opcional)",
+  "also": "Também",
+  "q_date": "Data do passeio",
+  "q_party": "Quem vem?",
+  "q_tours": "Passeios que lhe interessam",
+  "q_details": "Os seus dados",
+  "privacy": "/pt/politica-de-privacidade/"
+}

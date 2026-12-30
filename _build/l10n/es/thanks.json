@@ -1,0 +1,18 @@
+{
+  "path": "/es/gracias/",
+  "title": "Gracias - Lisbon Sintra Tours",
+  "meta_desc": "Gracias por su consulta. Le responderemos en el plazo de un día hábil.",
+  "h1": "Gracias.",
+  "lede": "Hemos recibido su consulta y le responderemos en el plazo de un día hábil con algunas ideas y una discreta recomendación o dos.",
+  "muted": "",
+  "buttons": [
+    [
+      "Explorar nuestros tours",
+      "/es/tours/"
+    ],
+    [
+      "Volver al inicio",
+      "/es/"
+    ]
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "bk_t": "{\n  datePick: \"Choisissez une date\",\n  locale: \"fr-FR\",\n  thanks: \"/fr/merci/\",\n  noGuests: \"Personne pour l&rsquo;instant\",\n  guest: \" personne\",\n  guests: \" personnes\",\n  adult: \" adulte\",\n  senior: \" senior\",\n  youthLabel: \"Jeune\",\n  childLabel: \"Enfant\",\n  childOne: \" enfant\",\n  childrenWord: \" enfants\",\n  agedWord: \"de\",\n  seatBaby: \"si\\u00e8ge b\\u00e9b\\u00e9\",\n  seatChild: \"si\\u00e8ge enfant\",\n  seatBooster: \"rehausseur\",\n  seatNone: \"pas de si\\u00e8ge\",\n  agesWord: \" - \\u00e2ges\",\n  youth617: \" jeunes (6-17)\",\n  plus65: \" (65+)\",\n  sumTours: \"Excursions\",\n  sumDate: \"Date\",\n  sumGuests: \"Personnes\",\n  sumGuide: \"Guide\",\n  sumGuideVal: \"Guide d\\u00e9di\\u00e9, qui entre avec vous\",\n  sending: \"Envoi\\u2026\",\n  failed: \"D\\u00e9sol\\u00e9, une erreur est survenue. \\u00c9crivez-nous directement \\u00e0 contact@lisbonsintratours.com\",\n  under6: \" de moins de 6 ans\",\n  adults: \" adultes\",\n  seniors: \" seniors\",\n  youth: \" jeunes\",\n  steps: ['Votre voyage', 'Le déroulé de la journée', 'Vos coordonnées']\n}",
+  "e-date": "Merci de choisir une date.",
+  "e-party": "Merci de nous dire qui vous accompagne.",
+  "e-tour": "Merci de choisir au moins une excursion.",
+  "e-name": "Merci d’indiquer votre nom.",
+  "e-email": "Merci d’indiquer une adresse valide.",
+  "label_f-name": "Nom complet",
+  "label_f-email": "Adresse e-mail",
+  "label_f-phone": "Téléphone (avec indicatif pays)",
+  "label_f-pickup": "Où logez-vous à Lisbonne ?",
+  "label_f-message": "Autre chose ?",
+  "party": [
+    [
+      "Adultes",
+      "18–64"
+    ],
+    [
+      "Seniors",
+      "65 ans et plus"
+    ],
+    [
+      "Enfants",
+      "moins de 18 ans"
+    ]
+  ],
+  "pills": [
+    [
+      "Lisbon",
+      "Lisbonne"
+    ],
+    [
+      "Sintra",
+      "Sintra"
+    ],
+    [
+      "Central Portugal",
+      "Centre du Portugal"
+    ],
+    [
+      "Alentejo",
+      "Alentejo"
+    ],
+    [
+      "Boat trip",
+      "Sortie en bateau"
+    ]
+  ],
+  "tabs": [
+    "À la journée",
+    "Plusieurs jours"
+  ],
+  "extras": [
+    [
+      "winery",
+      "Visite d’un domaine viticole",
+      "Une dégustation, souvent l’après-midi d’une journée à Sintra"
+    ],
+    [
+      "photographer",
+      "Photographe",
+      "Quelqu’un pour photographier la journée"
+    ]
+  ],
+  "submit": "Envoyer la demande",
+  "whatsapp": "Ce numéro a WhatsApp",
+  "partner": "Pour les petits groupes, un guide partenaire de confiance peut vous contacter directement au sujet de votre visite. Consultez notre politique de confidentialité.",
+  "pta_btn": "Planifier un voyage plus long",
+  "pta_hint": "Les voyages de plus d'une journée sont ceux de Portugal Travel Agency, notre société sœur. Leur formulaire demande ce qui compte pour un voyage plus long - combien de jours, quelles régions, quel mois.Planifier un voyage plus long Merci de choisir au moins une excursion. Continuer Nom complet *",
+  "hint_tours": "Choisissez-en autant que vous voulez - nous en ferons un seul itinéraire.",
+  "hint_party": "Les âges nous indiquent les sièges enfant à prévoir.",
+  "hint_pickup": "Pour savoir où venir vous chercher - le quartier suffit si rien n’est encore réservé.",
+  "hint_message": "Centres d’intérêt, une occasion, des besoins de mobilité - tout ce qui nous aide à préparer.",
+  "q_extras": "Souhaitez-vous ajouter quelque chose ?",
+  "optional": "(facultatif)",
+  "also": "Aussi",
+  "q_date": "Date de l’excursion",
+  "q_party": "Qui vous accompagne ?",
+  "q_tours": "Excursions qui vous intéressent",
+  "q_details": "Vos coordonnées",
+  "privacy": "/fr/politique-de-confidentialite/"
+}

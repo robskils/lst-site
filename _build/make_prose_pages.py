@@ -45,9 +45,10 @@ def page(p):
         page_title = f'{page_title} | {NAME}'
     hero = p.get('hero') or '/images/hero-sintra.jpg'
 
+    loc = p.get('loc', '')
     out = [shell.head(esc(page_title), esc(p['meta_desc']), here, hero,
-                      preload=(hero,), alts=p.get('alts') or {})]
-    out.append(shell.header(p.get('nav', '')))
+                      preload=(hero,), alts=p.get('alts') or {}, loc=loc)]
+    out.append(shell.header(p.get('nav', ''), loc))
     out.append('<main id="main">')
 
     crumb = p.get('crumb')
@@ -67,29 +68,28 @@ def page(p):
 
     if p.get('band', True):
         back = p.get('back')
-        second = f'<a href="{back[1]}">{esc(back[0])}</a>' if back else ''
-        out.append('<section class="band sect"><div class="wrap"><div class="plate">'
-                   '<div class="band-grid"><h2>Tell us your Portugal - we&#x27;ll compose '
-                   'the journey.</h2>'
-                   '<div class="band-body"><p>How many of you, when, and what you would like '
-                   'the day to hold. We write back with an outline and a price.</p>'
-                   '<div class="actions"><a class="btn btn-light" href="/contact/">Plan your '
-                   f'journey</a>{second}</div></div></div></div></div></section>')
+        out.append(shell.band(loc, back and (back[0], back[1])))
 
     out.append('</main>')
-    out.append(shell.footer())
+    out.append(shell.footer(loc))
     return '\n'.join(out)
 
 
 def main():
     n = 0
-    for store in STORES:
-        for p in json.load(io.open(os.path.join(ROOT, '_build', store), encoding='utf-8')):
-            folder = os.path.join(ROOT, p['path'].strip('/'))
-            os.makedirs(folder, exist_ok=True)
-            io.open(os.path.join(folder, 'index.html'), 'w',
-                    encoding='utf-8').write(page(p))
-            n += 1
+    for loc in ('', 'pt', 'es', 'fr'):
+        where = os.path.join(ROOT, '_build') if not loc \
+            else os.path.join(ROOT, '_build', 'l10n', loc)
+        for store in STORES:
+            f = os.path.join(where, store)
+            if not os.path.exists(f):
+                continue
+            for p in json.load(io.open(f, encoding='utf-8')):
+                folder = os.path.join(ROOT, p['path'].strip('/'))
+                os.makedirs(folder, exist_ok=True)
+                io.open(os.path.join(folder, 'index.html'), 'w',
+                        encoding='utf-8').write(page(p))
+                n += 1
     print(n, 'pages written')
 
 

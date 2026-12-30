@@ -1,0 +1,82 @@
+{
+  "bk_t": "{\n  datePick: \"Choose a date\", locale: \"en-GB\", thanks: \"/thank-you/\",\n  noGuests: \"No guests yet\", guest: \" guest\", guests: \" guests\",\n  adult: \" adult\", adults: \" adults\", senior: \" senior\", seniors: \" seniors\",\n  youthLabel: \"Youth\", childLabel: \"Child\", childOne: \" child\", childrenWord: \" children\",\n  agedWord: \"aged\", agesWord: \" ages\",\n  seatBaby: \"baby seat\", seatChild: \"child seat\", seatBooster: \"booster seat\",\n  seatNone: \"no seat needed\",\n  youth617: \" youth (6-17)\", plus65: \" (65+)\", under6: \" under 6\", youth: \" youth\",\n  sumTours: \"Tours\", sumDate: \"Date\", sumGuests: \"Guests\", sumExtras: \"Also\",\n  sumGuide: \"Guide\", sumGuideVal: \"Dedicated guide, coming inside with you\",\n  sending: \"Sending\\\\u2026\",\n  failed: \"Sorry, something went wrong. Please email us directly at contact@lisbonsintratours.com\",\n  steps: ['Your trip', 'How the day works', 'Your details']\n}",
+  "q_date": "Tour date",
+  "q_party": "Who is coming?",
+  "q_tours": "Tours of interest",
+  "q_extras": "Anything to add?",
+  "q_details": "Your details",
+  "hint_party": "Ages tell us which child seats to fit.",
+  "hint_tours": "Choose as many as you like - we will shape them into one journey.",
+  "hint_pickup": "So we know where to collect you - an area is enough if you have not booked yet.",
+  "hint_message": "Special interests, an occasion, mobility needs - anything that helps us plan.",
+  "pta_hint": "Trips of more than one day are Portugal Travel Agency&#x27;s, our sister company. Their form asks what a longer trip turns on - how many days, which regions, which month.",
+  "pta_btn": "Plan a longer trip",
+  "party": [
+    [
+      "Adults",
+      "18–64"
+    ],
+    [
+      "Seniors",
+      "65 and over"
+    ],
+    [
+      "Children",
+      "under 18"
+    ]
+  ],
+  "pills": [
+    [
+      "Lisbon",
+      "Lisbon"
+    ],
+    [
+      "Sintra",
+      "Sintra"
+    ],
+    [
+      "Central Portugal",
+      "Central Portugal"
+    ],
+    [
+      "Alentejo",
+      "Alentejo"
+    ],
+    [
+      "Boat trip",
+      "Boat trip"
+    ]
+  ],
+  "tabs": [
+    "Day tours",
+    "Multi-day"
+  ],
+  "extras": [
+    [
+      "winery",
+      "Winery visit",
+      "A tasting, usually the afternoon of a Sintra day"
+    ],
+    [
+      "photographer",
+      "Photographer",
+      "Someone to photograph the day"
+    ]
+  ],
+  "label_f-name": "Full name",
+  "label_f-email": "Email address",
+  "label_f-phone": "Phone, with the country code",
+  "label_f-pickup": "Where are you staying in Lisbon?",
+  "label_f-message": "Anything else?",
+  "e-date": "Please choose a date.",
+  "e-party": "Please tell us who is coming.",
+  "e-tour": "Please choose at least one tour.",
+  "e-name": "Please enter your name.",
+  "e-email": "Please enter a valid email address.",
+  "whatsapp": "This number has WhatsApp",
+  "submit": "Send enquiry",
+  "optional": "(optional)",
+  "also": "Also",
+  "partner": "For smaller groups, a trusted partner guide may contact you directly about your tour. See our <a href=\"/privacy-policy/\">privacy policy</a>.",
+  "privacy": "/privacy-policy/"
+}

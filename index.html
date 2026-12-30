@@ -23,11 +23,12 @@
 <link rel="apple-touch-icon" href="/favicon-180.png?v=5">
 <link rel="preload" href="/fonts/BodoniModa.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Jost.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="/images/hero-sintra.jpg"><link rel="stylesheet" href="/css/site.css?v=6">
+<link rel="preload" as="image" href="/images/hero-sintra.jpg"><link rel="stylesheet" href="/css/site.css?v=7">
+
 <link rel="alternate" hreflang="en" href="https://lisbonsintratours.com/">
-<link rel="alternate" hreflang="pt" href="https://lisbonsintratours.com/pt/">
 <link rel="alternate" hreflang="es" href="https://lisbonsintratours.com/es/">
 <link rel="alternate" hreflang="fr" href="https://lisbonsintratours.com/fr/">
+<link rel="alternate" hreflang="pt" href="https://lisbonsintratours.com/pt/">
 <link rel="alternate" hreflang="x-default" href="https://lisbonsintratours.com/">
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}if(window.LST_TRACK){var ga=document.createElement("script");ga.async=true;ga.src="https://www.googletagmanager.com/gtag/js?id=G-3T9Z2G3GS1";document.head.appendChild(ga);gtag("js",new Date());gtag("config","G-3T9Z2G3GS1");}</script><script>function init_tracer(){new Tracer({websiteId:"96ad94ee-3304-4122-91a9-7b013c24c493",async:true,debug:false});}if(window.LST_TRACK){var vt=document.createElement("script");vt.async=true;vt.defer=true;vt.src="https://app.visitortracking.com/assets/js/tracer.js";document.head.appendChild(vt);}</script>
 </head>
@@ -123,11 +124,7 @@
 <fieldset>
 <legend>Who is coming?</legend>
 <p class="hint">Ages tell us which child seats to fit.</p>
-<div class="party">
-<div class="prow"><span><b>Adults</b><i>18&ndash;64</i></span><input type="number" min="0" max="60" placeholder="0" id="p-adults" aria-label="Adults"></div>
-<div class="prow"><span><b>Seniors</b><i>65 and over</i></span><input type="number" min="0" max="60" placeholder="0" id="p-seniors" aria-label="Seniors"></div>
-<div class="prow"><span><b>Children</b><i>under 18</i></span><input type="number" min="0" max="20" placeholder="0" id="p-children" aria-label="Children"></div>
-</div>
+<div class="party"><div class="prow"><span><b>Adults</b><i>18–64</i></span><input type="number" min="0" max="60" placeholder="0" id="p-adults" aria-label="Adults"></div><div class="prow"><span><b>Seniors</b><i>65 and over</i></span><input type="number" min="0" max="60" placeholder="0" id="p-seniors" aria-label="Seniors"></div><div class="prow"><span><b>Children</b><i>under 18</i></span><input type="number" min="0" max="20" placeholder="0" id="p-children" aria-label="Children"></div></div>
 <div id="bk-ages"></div>
 <div class="bk-total" id="bk-total"></div>
 <div class="bk-err" id="e-party">Please tell us who is coming.</div>
@@ -223,11 +220,11 @@
   youth617: " youth (6-17)", plus65: " (65+)", under6: " under 6", youth: " youth",
   sumTours: "Tours", sumDate: "Date", sumGuests: "Guests", sumExtras: "Also",
   sumGuide: "Guide", sumGuideVal: "Dedicated guide, coming inside with you",
-  sending: "Sending\u2026",
+  sending: "Sending\\u2026",
   failed: "Sorry, something went wrong. Please email us directly at contact@lisbonsintratours.com",
   steps: ['Your trip', 'How the day works', 'Your details']
 };
 function switchTourTab(t){document.getElementById('tour-group-single').style.display=t==='single'?'flex':'none';document.getElementById('tour-group-multi').style.display=t==='multi'?'block':'none';document.getElementById('tab-single').classList.toggle('is-active',t==='single');document.getElementById('tab-multi').classList.toggle('is-active',t==='multi');}</script>
-<script src="/js/lst-book.js?v=6" defer></script>
+<script src="/js/lst-book.js?v=7" defer></script>
 </body>
 </html>

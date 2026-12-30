@@ -1,0 +1,38 @@
+{
+  "title": "Sobre Lisbon Sintra Tours | Nuestra Historia y Equipo",
+  "meta_desc": "Casi dos décadas diseñando viajes privados y pausados por Portugal. Conoce al equipo de Lisbon Sintra Tours - guías locales, transporte de lujo.",
+  "h1": "Una pequeña casa, un oficio silencioso.",
+  "lede": "Fundada en Lisboa en 2008 - guías, conductores y narradores, al servicio de un viaje más pausado y reflexivo.",
+  "alts": {
+    "en": "/about/",
+    "pt": "/pt/sobre-nos/",
+    "fr": "/fr/a-propos/"
+  },
+  "hero": "/images/lisbon-tram.jpg",
+  "story": {
+    "h2": "Un atelier de viajes.",
+    "paras": [
+      "Empezamos como un solo guía y un pequeño Mercedes aparcado frente a la estación de Rossio. Hoy somos un pequeño equipo de guías, conductores y planificadores de itinerarios - pero nuestra forma de trabajar no ha cambiado.",
+      "Cada viajero es recibido por su nombre. Cada tour comienza con una conversación, no con una lista de verificación. Y cada viaje se diseña, a mano, en torno a las personas que lo vivirán.",
+      "Somos miembros de APAVT, totalmente asegurados y orgullosamente locales. Lisboa es nuestro hogar; Portugal es la historia que más amamos contar."
+    ]
+  },
+  "promise": {
+    "h2": "Cinco compromisos silenciosos.",
+    "items": [
+      "Siempre privado. Nunca un autocar, nunca una multitud.",
+      "Siempre un guía en cada vehículo.",
+      "Siempre puntual. Puerta a puerta, a la hora exacta.",
+      "Siempre precios honestos. Sin costes ocultos, sin comisiones.",
+      "Siempre disponibles. Una persona real, todos los días, las 24 horas durante tu viaje."
+    ],
+    "img": "/images/transport.jpg"
+  },
+  "band": {
+    "h2": "¿Empezamos con una conversación?",
+    "btn": [
+      "Contáctanos",
+      "/es/contacto/"
+    ]
+  }
+}

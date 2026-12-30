@@ -1,0 +1,24 @@
+{
+  "title": "Contact - Lisbon Sintra Tours",
+  "meta_desc": "Begin planning your private tour of Portugal. Get in touch with our team - we reply within one working day and tailor every itinerary from scratch.",
+  "h1": "Tell us about your Portugal.",
+  "lede": "A few details - we'll write back within one working day with thoughts, an outline, and a quiet recommendation or two.",
+  "alts": {
+    "pt": "/pt/contacto/",
+    "es": "/es/contacto/",
+    "fr": "/fr/contact/"
+  },
+  "letter": "Some journeys begin with a letter.",
+  "boxes": [
+    [
+      "Office hours",
+      "Mon–Sat, 09:00 – 19:00 WET",
+      ""
+    ],
+    [
+      "Atelier",
+      "Lisbon, Portugal",
+      ""
+    ]
+  ]
+}

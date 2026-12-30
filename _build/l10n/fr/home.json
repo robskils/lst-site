@@ -1,0 +1,104 @@
+{
+  "h1": "Portugal, au rythme de l'émerveillement.",
+  "hero_img": "/images/regaleira.jpg",
+  "lede": "Des circuits privés et des itinéraires réfléchis à travers Lisbonne, Sintra, le Douro et au-delà - façonnés par des guides qui connaissent chaque pavé.",
+  "buttons": [
+    [
+      "Découvrir les circuits",
+      "/fr/excursions/"
+    ],
+    [
+      "Planifier un voyage privé",
+      "/fr/contact/"
+    ]
+  ],
+  "facts": [
+    "Circuits privés sur mesure",
+    "Guides locaux experts",
+    "Lisbonne · Sintra · Portugal"
+  ],
+  "h2s": [
+    "Un accueil, une invitation.",
+    "Trois façons de tomber amoureux du Portugal.",
+    "Un pays où il fait bon s'attarder.",
+    "Discrètement luxueux, profondément personnel.",
+    "Dites-nous votre Portugal - nous composerons le voyage."
+  ],
+  "paras": [
+    "Lisbon Sintra Tours est une agence basée à Lisbonne qui conçoit des circuits privés sur mesure, des événements et des expériences à travers le Portugal - des palais de Sintra aux vignobles du Douro.",
+    "Nos guides sont des conteurs locaux, nos itinéraires sont façonnés autour de votre rythme et de vos centres d'intérêt, et nos tarifs restent honnêtes sans compromettre la qualité qui nous définit."
+  ],
+  "tours": [
+    [
+      "Sintra Romantique",
+      "Pena Palace, Quinta da Regaleira et les falaises de Cabo da Roca - une journée élégante dans le paysage féerique de Sintra.",
+      "/fr/excursions/romanticist-sintra/"
+    ],
+    [
+      "Lisbonne et Belém",
+      "Des ruelles d'Alfama à la Tour de Belém - les sept collines de la capitale et le pastel de nata le plus savoureux de la ville.",
+      "/fr/excursions/lisbon-and-belem/"
+    ],
+    [
+      "Fátima et le Portugal Central",
+      "Le Sanctuaire de Fátima, la médiévale Óbidos et les monastères gothiques de Batalha et Alcobaça.",
+      "/fr/excursions/fatima-central-portugal/"
+    ]
+  ],
+  "dests": [
+    [
+      "Sintra",
+      "Palais dans la brume",
+      "/images/regaleira.jpg",
+      "/fr/excursions-privees-sintra/"
+    ],
+    [
+      "Lisbonne",
+      "Trams et azulejos",
+      "/images/lisbon-tram.jpg",
+      "/fr/destinations/lisbon/"
+    ],
+    [
+      "Douro Valley",
+      "Vignobles au bord du fleuve",
+      "/images/douro-valley.jpg",
+      "/fr/destinations/"
+    ],
+    [
+      "Cabo da Roca",
+      "Là où la terre prend fin",
+      "/images/cabo-da-roca.jpg",
+      "/fr/destinations/cabo-da-roca/"
+    ],
+    [
+      "Fátima",
+      "Pèlerinage et sérénité",
+      "/images/fatima.jpg",
+      "/fr/destinations/fatima/"
+    ],
+    [
+      "Belém",
+      "Pastéis et monastères",
+      "/images/pastel.jpg",
+      "/fr/destinations/jeronimos-monastery/"
+    ]
+  ],
+  "ticks": [
+    "Guides privés anglophones",
+    "Mercedes V-Class et berlines de direction",
+    "Billets achetés à l'avance pour les sites incontournables",
+    "Restaurants sélectionnés avec soin et dégustations",
+    "Itinéraires entièrement conçus autour de vous"
+  ],
+  "quote": "\"Notre journée à Sintra ressemblait à un chapitre privé d'un roman. Nous avons voyagé partout - et on ne s'est jamais occupés de nous avec une telle discrétion.\"",
+  "more": "Voir tous les circuits →",
+  "card_more": "En savoir plus →",
+  "title": "Lisbon Sintra Tours - Circuits Privés et Voyages Sur Mesure",
+  "meta_desc": "Circuits privés sur mesure à Lisbonne, Sintra et au Portugal. Des itinéraires soignés, sans hâte, avec des guides locaux experts et un transport de luxe.",
+  "alts": {
+    "en": "/",
+    "pt": "/pt/",
+    "es": "/es/"
+  },
+  "quote_by": "Helena & James · London"
+}

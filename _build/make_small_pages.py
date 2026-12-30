@@ -11,7 +11,7 @@ than its look - the script in shell.py's head does the work on arrival, and
 the only thing here is the message and the way back - so its two states are
 both written out and one is hidden, exactly as before.
 """
-import io, os, sys
+import io, json, os, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import shell
@@ -34,19 +34,26 @@ def write(path, html):
     print('  ', path)
 
 
-def thank_you():
+def thank_you(loc=''):
+    """The page an enquiry lands on. Each language keeps its own words: the
+    English one has a line about writing in the meantime and the three
+    translated ones never did, so they still do not."""
+    where = os.path.join(ROOT, '_build') if not loc \
+        else os.path.join(ROOT, '_build', 'l10n', loc)
+    cfg = json.load(io.open(os.path.join(where, 'thanks.json'), encoding='utf-8'))
+    muted = f'<p class="muted">{cfg["muted"]}</p>' if cfg.get('muted') else ''
+    acts = ''.join(
+        f'<a class="btn{"" if i == 0 else " btn-line"}" href="{href}">{label}</a>'
+        for i, (label, href) in enumerate(cfg['buttons']))
     body = card(
-        '<h1 class="thanks-h">Thank you.</h1><span class="orn"></span>'
-        '<p class="lede">We&#x27;ve received your enquiry and will be in touch within one '
-        'working day with some thoughts and a quiet recommendation or two.</p>'
-        '<p class="muted">If anything else comes to mind in the meantime, write to '
-        '<a href="mailto:contact@lisbonsintratours.com">contact@lisbonsintratours.com</a>.</p>'
-        '<div class="actions thanks-actions"><a class="btn" href="/tours/">Browse our tours</a>'
-        '<a class="btn btn-line" href="/">Back to home</a></div>')
-    return (shell.head('Thank you | Lisbon Sintra Tours',
-                       'Your enquiry is with us, and we will be in touch within one working day.',
-                       '/thank-you/', alts={}, noindex=True)
-            + shell.header() + '<main id="main">' + body + '</main>' + shell.footer())
+        f'<h1 class="thanks-h">{cfg["h1"]}</h1><span class="orn"></span>'
+        f'<p class="lede">{cfg["lede"]}</p>{muted}'
+        f'<div class="actions thanks-actions">{acts}</div>')
+    return cfg['path'], (
+        shell.head(cfg['title'], cfg['meta_desc'], cfg['path'], alts={},
+                   noindex=True, loc=loc)
+        + shell.header(loc=loc) + '<main id="main">' + body + '</main>'
+        + shell.footer(loc))
 
 
 def notrack():
@@ -90,8 +97,9 @@ def four_oh_four():
 
 
 def main():
-    print('small pages:')
-    write('thank-you/index.html', thank_you())
+    for loc in ('', 'pt', 'es', 'fr'):
+        path, html = thank_you(loc)
+        write(path.strip('/') + '/index.html', html)
     write('notrack/index.html', notrack())
     write('404.html', four_oh_four())
 

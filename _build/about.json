@@ -1,0 +1,70 @@
+{
+  "title": "About Lisbon Sintra Tours | Large Private Group Tours & Events",
+  "meta_desc": "Lisbon Sintra Tours plans private days out for groups: seven to eighty people, a guide in every vehicle, for corporate days, wedding guests and large private parties across Portugal.",
+  "h1": "Big groups, done properly.",
+  "lede": "Founded in Lisbon in 2008. We plan private days out for groups - seven people or eighty - with a guide in every vehicle.",
+  "alts": {
+    "pt": "/pt/sobre-nos/",
+    "es": "/es/sobre-nosotros/",
+    "fr": "/fr/a-propos/"
+  },
+  "hero": "/images/lisbon-tram.jpg",
+  "hero_alt": "A tram climbing a Lisbon street",
+  "plate": [
+    "Lisbon",
+    "Our home since 2008"
+  ],
+  "story": {
+    "h2": "What we actually do.",
+    "paras": [
+      "We began as a single guide and a small Mercedes parked outside Rossio station. Today the whole of what we do is <strong>large private groups and events</strong> - corporate days out of a Lisbon conference, wedding guests between a hotel and a quinta, family parties of twenty, delegations of eighty.",
+      "That is a deliberate choice, and a recent one. A party of four and a party of forty are not the same job done twice; one is a conversation in a car, the other is vehicles, a guide in each of them, timed palace tickets bought weeks ahead, and a restaurant that can seat everybody at once. Doing both well, at the same time, is how companies end up doing neither.",
+      "So smaller parties now go straight to a trusted independent guide who looks after them directly - no mark-up and no middleman - and we put everything we have into the days that need the planning.",
+      "We are members of APAVT, fully insured, and proudly local. Lisbon is our home; Portugal is the story we love most to tell."
+    ]
+  },
+  "promise": {
+    "h2": "Five quiet commitments.",
+    "items": [
+      "Always private. Your group, your vehicle, nobody else in it.",
+      "Always a guide in every vehicle.",
+      "Always punctual. Door-to-door, on the dot.",
+      "Always honest pricing. Tickets and lunch at cost, and we tell you where the price steps before you commit.",
+      "Always reachable. A real person, every day, around the clock during your trip."
+    ],
+    "img": "/images/coaches-belem.jpg",
+    "img_alt": "Two coaches at Belém Tower, Lisbon"
+  },
+  "steps": {
+    "h2": "How a group day works, written out.",
+    "items": [
+      [
+        "/large-group-tours-lisbon/",
+        "Large group tours",
+        "Seven to eighty, and what changes above a dozen people."
+      ],
+      [
+        "/group-tour-prices/",
+        "What a group day costs",
+        "Where the price steps, with worked examples."
+      ],
+      [
+        "/corporate-day-trips-lisbon/",
+        "Corporate day trips",
+        "Delegate days, incentives and one invoice at the end."
+      ],
+      [
+        "/wedding-guest-transport-lisbon-sintra/",
+        "Wedding guest transport",
+        "Shuttles, a guest day out, and the late run home."
+      ]
+    ]
+  },
+  "band": {
+    "h2": "Shall we start with a conversation?",
+    "btn": [
+      "Get in touch",
+      "/contact/"
+    ]
+  }
+}

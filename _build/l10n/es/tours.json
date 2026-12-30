@@ -1,0 +1,659 @@
+[
+  {
+    "slug": "evora-and-alentejo",
+    "loc": "es",
+    "base": "/es/tours/",
+    "title": "Évora y el Alentejo",
+    "seo_title": "Évora y el Alentejo | Tour Privado de un Día desde Lisboa",
+    "stand": "Un día privado por el corazón de Portugal - la ciudad amurallada de Évora, el antiguo Templo Romano, la enigmática Capilla de los Huesos y los viñedos y dehesas del Alentejo.",
+    "meta_desc": "Tour privado desde Lisboa a Évora, ciudad Patrimonio Mundial de la UNESCO, con el Templo Romano, la Capilla de los Huesos y las llanuras del Alentejo. Guía experto y transporte de lujo incluidos.",
+    "hero": "/images/evora.jpg",
+    "alts": {
+      "en": "/tours/evora-and-alentejo/",
+      "pt": "/pt/passeios/evora-and-alentejo/",
+      "fr": "/fr/excursions/evora-and-alentejo/"
+    },
+    "heads": [
+      "Qué incluye",
+      "Qué no incluye",
+      "Información práctica",
+      "Precios"
+    ],
+    "intro": "<p>El Alentejo se extiende al sur de Lisboa en largas y tranquilas llanuras de alcornoques y olivos, donde la luz es distinta a la de la costa y el ritmo de vida apenas ha cambiado en siglos. Évora se asienta en su corazón, una ciudad amurallada de capas romanas y moriscas que el Comité del <a href=\"https://whc.unesco.org/es/list/361/\" target=\"_blank\" rel=\"noopener\">Patrimonio Mundial</a> reconoció en 1986, y cuyas calles más silenciosas siguen recompensando al visitante sin prisas.</p>\n<p>El Templo Romano de Évora data del siglo primero; sus columnas corintias se alzan al aire libre en el centro de la ciudad, ordenadas por el tiempo e impasibles ante él. Cerca, la <a href=\"https://igrejadesaofrancisco.pt/\" target=\"_blank\" rel=\"noopener\">Capilla de los Huesos</a> de la Igreja de São Francisco confronta a los visitantes con una reflexión típicamente portuguesa sobre la mortalidad - sus paredes y techo revestidos con los huesos de unos cinco mil monjes. La catedral de la Sé es la más antigua de Portugal, su nave una obra de granito y caliza que se desvela lentamente a quienes la recorren con atención. Más allá de la ciudad, el Alentejo ofrece sus propias maravillas: el círculo megalítico del Cromeleque dos Almendres es anterior a Stonehenge, y el pueblo medieval encaramado de Monsaraz contempla el vasto embalse de Alqueva en un silencio casi teatral.</p>\n<p>El almuerzo, si se elige tomarlo en Évora, combinará probablemente pan, aceite de oliva y los vinos del Alentejo, entre los mejores de Portugal - intensos, oscuros y hechos para acompañar esta tierra.</p>",
+    "included": [
+      "Guía y conductor privados",
+      "Vehículo privado durante todo el recorrido",
+      "Recogida y regreso al hotel en Lisboa, Cascais o Sintra"
+    ],
+    "not_included": [
+      "Las entradas a los palacios y museos. Para un grupo compramos las entradas con hora asignada y las detallamos en el presupuesto, porque los palacios de Sintra se agotan.",
+      "El almuerzo y las demás comidas. Con mucho gusto reservamos la mesa y, para un grupo grande, un menú acordado de antemano es lo único que aceptan la mayoría de los restaurantes.",
+      "Las propinas, bienvenidas y enteramente a su criterio.",
+      "La recogida fuera de Lisboa, Sintra y Cascais, que presupuestamos con mucho gusto."
+    ],
+    "good_to_know": [
+      [
+        "Duración",
+        "aproximadamente 9 horas"
+      ],
+      [
+        "Salida",
+        "flexible - normalmente a las 8:30 h"
+      ],
+      [
+        "Tamaño del grupo",
+        "privado - solo su grupo"
+      ],
+      [
+        "Idiomas",
+        "inglés, portugués, español, francés, italiano"
+      ],
+      [
+        "Nota",
+        "las entradas a los monumentos no están incluidas; podemos ayudar con las compras anticipadas"
+      ]
+    ],
+    "pricing": "<p>Todos nuestros tours se cotizan según el tamaño del grupo y el vehículo necesario. <a href=\"/es/contacto/\">Envíenos una consulta</a> y le responderemos con una propuesta.</p>"
+  },
+  {
+    "slug": "fatima-central-portugal",
+    "loc": "es",
+    "base": "/es/tours/",
+    "title": "Fátima y el Centro de Portugal",
+    "seo_title": "Fátima, Batalha & Alcobaça | Tour Privado desde Lisboa",
+    "stand": "Descubra el corazón espiritual de Portugal con nuestro *Tour de Fátima y el Centro de Portugal desde Lisboa*. Visite el célebre Santuario de Fátima, uno de los lugares de peregrinación más famosos del mundo, y explore encantadoras ciudades medievales como Batalha, Alcobaça y Óbidos. Admire impresionantes monasterios, paisajes exuberantes y cautivadoras vistas costeras. Perfecto para amantes de la historia, entusiastas de la cultura y viajeros espirituales.",
+    "meta_desc": "Tour privado desde Lisboa que cubre Fátima, el monasterio de Batalha, Alcobaça y la ciudad amurallada de Óbidos. Guía experto y transporte de lujo incluidos.",
+    "hero": "/images/fatima.jpg",
+    "alts": {
+      "en": "/tours/fatima-central-portugal/",
+      "pt": "/pt/passeios/fatima-central-portugal/",
+      "fr": "/fr/excursions/fatima-central-portugal/"
+    },
+    "heads": [
+      "Qué incluye",
+      "Qué no incluye",
+      "Información práctica",
+      "Precios"
+    ],
+    "intro": "<p>El centro de Portugal es una región de monasterios y ciudades medievales - lugares construidos con convicción, en piedra que ha sobrevivido a los reinos que los encargaron. Esta jornada enlaza cuatro de los más destacados: Fátima, Batalha, Alcobaça y <a href=\"https://obidos.pt/\" target=\"_blank\" rel=\"noopener\">Óbidos</a>.</p>\n<p>Fátima no necesita presentación. El Santuario atrae a millones de peregrinos cada año, pero la plaza de la basílica posee una grandeza que trasciende las confesiones - vasta, serena y profundamente conmovedora. El monasterio de Batalha es una obra maestra del gótico manuelino, con sus capillas inacabadas abiertas al cielo como si aún esperaran su tejado. Alcobaça alberga los sepulcros de los primeros reyes y reinas de Portugal, esculpidos en piedra con una delicadeza que aún asombra. Óbidos pone el broche de oro al día: una villa medieval amurallada donde la calle principal está flanqueada de casas blancas y buganvillas, y el licor de cereza local se sirve en una copa de chocolate.</p>\n<p>La ruta recorre la espina dorsal del centro de Portugal, a través de paisajes que se abren y cierran mientras las colinas se suceden.</p>",
+    "included": [
+      "Guía y conductor privados",
+      "Vehículo privado durante todo el recorrido",
+      "Recogida y regreso al hotel en Lisboa, Cascais o Sintra"
+    ],
+    "not_included": [
+      "Las entradas a los palacios y museos. Para un grupo compramos las entradas con hora asignada y las detallamos en el presupuesto, porque los palacios de Sintra se agotan.",
+      "El almuerzo y las demás comidas. Con mucho gusto reservamos la mesa y, para un grupo grande, un menú acordado de antemano es lo único que aceptan la mayoría de los restaurantes.",
+      "Las propinas, bienvenidas y enteramente a su criterio.",
+      "La recogida fuera de Lisboa, Sintra y Cascais, que presupuestamos con mucho gusto."
+    ],
+    "good_to_know": [
+      [
+        "Duración",
+        "aproximadamente 8 horas"
+      ],
+      [
+        "Salida",
+        "flexible - normalmente a las 9h"
+      ],
+      [
+        "Tamaño del grupo",
+        "privado - solo su grupo"
+      ],
+      [
+        "Idiomas",
+        "inglés, portugués, español, francés, italiano"
+      ],
+      [
+        "Nota",
+        "las entradas a los monumentos no están incluidas; podemos ayudar con la compra anticipada"
+      ]
+    ],
+    "pricing": "<p>Todos nuestros tours se presupuestan según el tamaño del grupo y el vehículo necesario. <a href=\"/es/contacto/\">Envíenos una consulta</a> y le responderemos con una propuesta.</p>"
+  },
+  {
+    "slug": "lisbon-and-belem",
+    "loc": "es",
+    "base": "/es/tours/",
+    "title": "Lisboa y Belém",
+    "seo_title": "Lisboa y Belém | Tour Privado de un Día",
+    "stand": "Descubra lo mejor de Lisboa y Belém en un tour de un día. Explore los barrios históricos de Lisboa como Alfama y Baixa, admire monumentos como la Praça do Comércio y el Castillo de São Jorge, y disfrute de vistas impresionantes. En Belém, visite lugares emblemáticos como el Monasterio de los Jerónimos y la Torre de Belém. No se pierda la degustación de los famosos *pastéis de Belém*. Una combinación perfecta de historia, cultura y delicias gastronómicas le aguarda en este día inolvidable.",
+    "meta_desc": "Un tour privado de un día por la antigua Lisboa - Alfama, las grandes plazas de Baixa, y hacia el oeste a lo largo del Tajo hasta Belém, donde el Monasterio de los Jerónimos, la Torre de Belém y los auténticos pastéis de nata le esperan.",
+    "hero": "/images/lisbon-tram.jpg",
+    "alts": {
+      "en": "/tours/lisbon-and-belem/",
+      "pt": "/pt/passeios/lisbon-and-belem/",
+      "fr": "/fr/excursions/lisbon-and-belem/"
+    },
+    "heads": [
+      "Qué incluye",
+      "Qué no incluye",
+      "Información práctica",
+      "Precios"
+    ],
+    "intro": "<p>Lisboa invita a quienes la recorren despacio. Este día hace exactamente eso - comenzando en el antiguo barrio morisco de Alfama, donde las calles se estrechan hasta el ancho de un carro y la ciudad se abre abajo en vistas inesperadas, descendiendo luego por las grandes plazas de Baixa antes de dirigirse hacia el oeste a lo largo del río hasta Belém.</p>\n<p>Belém es donde se inició la Era de los Descubrimientos. El <a href=\"https://www.museusemonumentos.pt/en/museus-e-monumentos/jeronimos-monastery\" target=\"_blank\" rel=\"noopener\">Monasterio de los Jerónimos</a> fue construido para celebrar el regreso de Vasco da Gama de la India; la <a href=\"https://www.museusemonumentos.pt/en/museus-e-monumentos/belem-tower\" target=\"_blank\" rel=\"noopener\">Torre de Belém</a> fue lo último que vieron los marineros al partir, y lo primero que divisaron al regresar. El <a href=\"https://padraodosdescobrimentos.pt/en/\" target=\"_blank\" rel=\"noopener\">Monumento a los Descubrimientos</a> recorre los rostros de quienes hicieron posibles aquellas travesías. Es un barrio compacto pero extraordinariamente rico - y el pastel de nata en la histórica pastelería Pastéis de Belém, tomado con canela y azúcar glas, es razón más que suficiente para emprender el viaje.</p>\n<p>El día está estructurado pero sin prisa, con tiempo reservado para los momentos que no pueden planificarse - el mirador que le detiene, el café que le invita a entrar.</p>",
+    "included": [
+      "Guía y conductor privados",
+      "Vehículo privado durante todo el recorrido",
+      "Recogida y retorno al hotel en Lisboa, Cascais o Sintra"
+    ],
+    "not_included": [
+      "Las entradas a los palacios y museos. Para un grupo compramos las entradas con hora asignada y las detallamos en el presupuesto, porque los palacios de Sintra se agotan.",
+      "El almuerzo y las demás comidas. Con mucho gusto reservamos la mesa y, para un grupo grande, un menú acordado de antemano es lo único que aceptan la mayoría de los restaurantes.",
+      "Las propinas, bienvenidas y enteramente a su criterio.",
+      "La recogida fuera de Lisboa, Sintra y Cascais, que presupuestamos con mucho gusto."
+    ],
+    "good_to_know": [
+      [
+        "Duración",
+        "aproximadamente 8 horas"
+      ],
+      [
+        "Salida",
+        "flexible - habitualmente a las 9h"
+      ],
+      [
+        "Tamaño del grupo",
+        "privado - solo su grupo"
+      ],
+      [
+        "Idiomas",
+        "inglés, portugués, español, francés, italiano"
+      ]
+    ],
+    "pricing": "<p>Todos nuestros tours se cotizan según el tamaño del grupo y el vehículo necesario. <a href=\"/es/contacto/\">Envíenos una consulta</a> y le responderemos con una propuesta.</p>"
+  },
+  {
+    "slug": "lisbon-sunset-cruise",
+    "loc": "es",
+    "base": "/es/tours/",
+    "title": "Crucero al Atardecer en Lisboa",
+    "seo_title": "Crucero al Atardecer en Lisboa | Navegación Privada en el Río Tajo",
+    "stand": "El Tajo a la hora dorada - Belém resplandeciendo desde el agua, el Puente 25 de Abril ardiendo en cobre, la ciudad en silenciosa magnificencia desde el río que la forjó.",
+    "meta_desc": "Una experiencia de navegación privada en el Río Tajo a la hora dorada. Cuatro horas sin prisas solo para tu grupo - junto a la Torre de Belém, el Puente 25 de Abril y el frente fluvial de Lisboa en su momento más espléndido.",
+    "hero": "/images/lisbon-sailing-cruise.jpg",
+    "alts": {
+      "en": "/tours/lisbon-sunset-cruise/",
+      "pt": "/pt/passeios/lisbon-sunset-cruise/",
+      "fr": "/fr/excursions/lisbon-sunset-cruise/"
+    },
+    "heads": [
+      "Qué incluye",
+      "Qué no incluye",
+      "Información práctica",
+      "Precios"
+    ],
+    "intro": "<p>Hay una calidad singular en Lisboa vista desde el agua al caer la tarde. La luz se vuelve ámbar, las colinas se suavizan, y la ciudad - que en tierra puede sentirse tan viva y frenética - se transforma en algo más silencioso y esencial. El Crucero al Atardecer nació para ese momento.</p>\n<p>Durante cuatro horas sin prisas, navegamos el Tajo en un barco privado - solo tu grupo, sin desconocidos. La ruta te lleva junto a los grandes monumentos del frente fluvial: la <a href=\"https://www.museusemonumentos.pt/en/museus-e-monumentos/belem-tower\" target=\"_blank\" rel=\"noopener\">Torre de Belém</a> emergiendo del agua, el <a href=\"https://padraodosdescobrimentos.pt/en/\" target=\"_blank\" rel=\"noopener\">Monumento a los Descubrimientos</a> atrapando los últimos rayos de luz, el Puente 25 de Abril ardiendo en cobre contra el cielo. No hay comentario que seguir ni itinerario fijo al que ceñirse. Solo el río, el vino y la ciudad en su momento más bello.</p>\n<p>El capitán se encarga de la navegación. Pero si deseas tomar el timón por un trecho - y la mayoría de nuestros huéspedes lo hacen - eso es totalmente posible.</p>",
+    "included": [
+      "Barco privado, exclusivo para tu grupo",
+      "Bebidas a bordo durante todo el crucero",
+      "Recogida y regreso al hotel en Lisboa",
+      "Anfitrión hispanohablante a bordo",
+      "Posibilidad de tomar el timón"
+    ],
+    "not_included": [
+      "El almuerzo y las demás comidas. Con mucho gusto reservamos la mesa y, para un grupo grande, un menú acordado de antemano es lo único que aceptan la mayoría de los restaurantes.",
+      "Las propinas, bienvenidas y enteramente a su criterio."
+    ],
+    "good_to_know": [
+      [
+        "Duración",
+        "aproximadamente 4 horas"
+      ],
+      [
+        "Salida",
+        "flexible - habitualmente al inicio de la tarde para coincidir con el atardecer"
+      ],
+      [
+        "Tamaño del grupo",
+        "privado - solo tu grupo"
+      ],
+      [
+        "Idiomas",
+        "inglés, portugués, español, francés, italiano"
+      ],
+      [
+        "Recogida",
+        "te recogemos en tu hotel o alojamiento en Lisboa"
+      ]
+    ],
+    "pricing": "<p>Cada crucero se cotiza según el tamaño del grupo y la embarcación necesaria. <a href=\"/es/contacto/\">Envíanos una consulta</a> y te responderemos con una propuesta.</p>"
+  },
+  {
+    "slug": "porto-and-aveiro",
+    "loc": "es",
+    "base": "/es/tours/",
+    "title": "Porto y Aveiro",
+    "seo_title": "Porto y Aveiro | Excursión Privada de Dos Días desde Lisboa",
+    "stand": "Una excursión privada de dos días que combina la grandeza de Porto con la delicadeza de Aveiro. La capital del norte con su barrio declarado Patrimonio de la UNESCO, las grandes bodegas del vino de Oporto en Vila Nova de Gaia y los serenos canales de Aveiro, la llamada Venecia portuguesa.",
+    "meta_desc": "Una excursión privada de dos días desde Lisboa a Porto y Aveiro - el barrio medieval de la Ribeira declarado Patrimonio de la UNESCO, las bodegas de Vila Nova de Gaia y los tranquilos canales de Aveiro.",
+    "hero": "/images/douro-valley.jpg",
+    "alts": {
+      "en": "/tours/porto-and-aveiro/",
+      "pt": "/pt/passeios/porto-and-aveiro/",
+      "fr": "/fr/excursions/porto-and-aveiro/"
+    },
+    "heads": [
+      "Qué incluye",
+      "Qué no incluye",
+      "Información práctica",
+      "Precios"
+    ],
+    "intro": "<p>Porto sorprende a quien la visita por primera vez. Uno espera algo austero y encuentra algo grandioso: un barrio medieval colgado sobre el Duero y declarado Patrimonio de la <a href=\"https://whc.unesco.org/es/list/755/\" target=\"_blank\" rel=\"noopener\">UNESCO</a>, una estación de tren cuyas paredes están cubiertas de cuarenta mil azulejos, una librería que vende libros desde 1906, bodegas donde el vino de Oporto envejece en silencio en los mismos almacenes oscuros desde hace siglos.</p>\n<p>Esta excursión privada de dos días desde Lisboa da a cada ciudad el espacio que merece. El trayecto al norte dura unas tres horas; la ruta es clara y el paisaje va cambiando - alcornoques, viñedos, eucaliptos - mientras Portugal discurre al otro lado de las ventanillas. La primera jornada pertenece a Porto: la Ribeira, el Puente Dom Luís I, las bodegas de Vila Nova de Gaia, la Torre dos Clérigos recortada sobre los tejados, la <a href=\"https://livrarialello.pt/en/\" target=\"_blank\" rel=\"noopener\">Livraria Lello</a>, la estación de São Bento donde incluso llegar parece un acontecimiento.</p>\n<p>La segunda jornada conduce hasta Aveiro. La ciudad vive de otra manera: los moliceiros pintados deslizan por los canales de la Ria, los frentes de las casas están cubiertos de azulejos art nouveau, Costa Nova muestra sus casas de colores a rayas junto al mar. El regreso a Lisboa se produce durante la tarde.</p>",
+    "included": [
+      "Guía y conductor privados",
+      "Vehículo privado durante todo el recorrido",
+      "Recogida y regreso al hotel en Lisboa, Cascais o Sintra",
+      "WiFi a bordo"
+    ],
+    "not_included": [
+      "Las entradas a los palacios y museos. Para un grupo compramos las entradas con hora asignada y las detallamos en el presupuesto, porque los palacios de Sintra se agotan.",
+      "El almuerzo y las demás comidas. Con mucho gusto reservamos la mesa y, para un grupo grande, un menú acordado de antemano es lo único que aceptan la mayoría de los restaurantes.",
+      "Las propinas, bienvenidas y enteramente a su criterio.",
+      "La recogida fuera de Lisboa, Sintra y Cascais, que presupuestamos con mucho gusto."
+    ],
+    "good_to_know": [
+      [
+        "Duración",
+        "2 días"
+      ],
+      [
+        "Salida",
+        "flexible - normalmente a las 9h del primer día"
+      ],
+      [
+        "Tamaño del grupo",
+        "privado - solo su grupo"
+      ],
+      [
+        "Idiomas",
+        "inglés, portugués, español, francés, italiano"
+      ],
+      [
+        "Nota",
+        "el alojamiento en Porto no está incluido; podemos orientarle sobre dónde hospedarse"
+      ]
+    ],
+    "pricing": "<p>Todos nuestros tours se presupuestan seg&#250;n el tama&#241;o del grupo y el veh&#237;culo necesario. Los viajes de m&#225;s de un d&#237;a los organiza nuestra empresa hermana, <a href=\"https://portugaltravelagency.com/enquire/\">Portugal Travel Agency</a>, cuyo formulario pregunta lo que importa en un viaje m&#225;s largo: cu&#225;ntos d&#237;as, qu&#233; regiones, qu&#233; mes.</p>"
+  },
+  {
+    "slug": "porto-city",
+    "loc": "es",
+    "base": "/es/tours/",
+    "title": "Porto City",
+    "seo_title": "Porto City | Visita Privada de Dos Días desde Lisboa",
+    "stand": "Disfruta de una lujosa visita privada en coche a Porto desde Lisboa, combinando comodidad con aventura. Viaja con estilo junto a un guía personal, con paradas en lugares emblemáticos como el barrio de Ribeira, la Torre dos Clérigos y el Puente Dom Luís I. Explora joyas ocultas a tu propio ritmo y saborea catas de vino de Oporto. Perfecto para quienes buscan un viaje íntimo y flexible para descubrir el encanto de Porto antes de regresar cómodamente a Lisboa.",
+    "meta_desc": "Una visita privada de dos días desde Lisboa a Porto - el barrio de Ribeira declarado Patrimonio de la Humanidad, la estación de São Bento, la Torre dos Clérigos, las bodegas de vino de Oporto en Vila Nova de Gaia y la Livraria Lello.",
+    "hero": "/images/douro-valley.jpg",
+    "alts": {
+      "en": "/tours/porto-city/",
+      "pt": "/pt/passeios/porto-city/",
+      "fr": "/fr/excursions/porto-city/"
+    },
+    "heads": [
+      "Qué incluye",
+      "Qué no incluye",
+      "Información práctica",
+      "Precios"
+    ],
+    "intro": "<p>Porto es el tipo de ciudad que sorprende a quienes la visitan. Esperan algo provincial y encuentran algo grandioso - un barrio medieval declarado Patrimonio de la Humanidad que se asoma al Douro, una estación de tren cuyas paredes están cubiertas de cuarenta mil azulejos, una librería que lleva vendiendo libros desde 1906, bodegas que envejecen vino de Oporto en los mismos almacenes oscuros desde hace siglos.</p>\n<p>Esta visita privada de dos días desde Lisboa le rinde el homenaje que merece a la ciudad. El trayecto hacia el norte dura aproximadamente tres horas; la ruta es sencilla y el paisaje cambia - alcornoques, viñedos, eucaliptos - mientras Portugal desfila ante las ventanas. Al llegar a Porto, el día comienza al ritmo que mejor le convenga a tu grupo. El barrio de Ribeira. El Puente Dom Luís I. Las bodegas de Vila Nova de Gaia. La Torre dos Clérigos dominando los tejados. La <a href=\"https://livrarialello.pt/en/\" target=\"_blank\" rel=\"noopener\">Livraria Lello</a>. La estación de São Bento, donde incluso llegar resulta toda una experiencia.</p>\n<p>El segundo día es tuyo - quizás la Foz do Douro en la desembocadura del río, o Matosinhos para almorzar junto al mar, o simplemente más tiempo callejeando. El regreso a Lisboa tiene lugar por la tarde.</p>",
+    "included": [
+      "Guía y conductor privados",
+      "Vehículo privado durante todo el recorrido",
+      "Recogida y regreso al hotel en Lisboa, Cascais o Sintra",
+      "WiFi a bordo"
+    ],
+    "not_included": [
+      "Las entradas a los palacios y museos. Para un grupo compramos las entradas con hora asignada y las detallamos en el presupuesto, porque los palacios de Sintra se agotan.",
+      "El almuerzo y las demás comidas. Con mucho gusto reservamos la mesa y, para un grupo grande, un menú acordado de antemano es lo único que aceptan la mayoría de los restaurantes.",
+      "Las propinas, bienvenidas y enteramente a su criterio.",
+      "La recogida fuera de Lisboa, Sintra y Cascais, que presupuestamos con mucho gusto."
+    ],
+    "good_to_know": [
+      [
+        "Duración",
+        "2 días"
+      ],
+      [
+        "Salida",
+        "flexible - normalmente a las 9h del primer día"
+      ],
+      [
+        "Tamaño del grupo",
+        "privado - solo tu grupo"
+      ],
+      [
+        "Idiomas",
+        "inglés, portugués, español, francés, italiano"
+      ],
+      [
+        "Nota",
+        "el alojamiento en Porto no está incluido; podemos asesorarte sobre dónde hospedarte"
+      ]
+    ],
+    "pricing": "<p>Todos nuestros tours se presupuestan seg&#250;n el tama&#241;o del grupo y el veh&#237;culo necesario. Los viajes de m&#225;s de un d&#237;a los organiza nuestra empresa hermana, <a href=\"https://portugaltravelagency.com/enquire/\">Portugal Travel Agency</a>, cuyo formulario pregunta lo que importa en un viaje m&#225;s largo: cu&#225;ntos d&#237;as, qu&#233; regiones, qu&#233; mes.</p>"
+  },
+  {
+    "slug": "portuguese-riviera",
+    "loc": "es",
+    "base": "/es/tours/",
+    "title": "La Riviera Portuguesa",
+    "seo_title": "La Riviera Portuguesa | Sintra, Cabo da Roca y Cascais",
+    "stand": "Descubre elegancia y encanto en el Tour por la Riviera Portuguesa. Explora el glamuroso Cascais, con sus hermosas playas y animada marina, y pasea por las encantadoras calles de Sintra, hogar de palacios de cuento y exuberantes jardines. Visita Cabo da Roca, el punto más occidental de Europa, para disfrutar de impresionantes vistas al océano. Este tour combina belleza natural, tesoros históricos y sofisticación costera, ofreciendo un viaje memorable a lo largo de la deslumbrante Riviera de Portugal.",
+    "meta_desc": "Una excursión privada de un día por la Riviera Portuguesa - los palacios de Sintra, Cabo da Roca en el extremo de Europa y Cascais antes de regresar por la carretera costera a Lisboa.",
+    "hero": "/images/cabo-da-roca.jpg",
+    "alts": {
+      "en": "/tours/portuguese-riviera/",
+      "pt": "/pt/passeios/portuguese-riviera/",
+      "fr": "/fr/excursions/portuguese-riviera/"
+    },
+    "heads": [
+      "Qué incluye",
+      "Qué no incluye",
+      "Información práctica",
+      "Precios"
+    ],
+    "intro": "<p>Los treinta kilómetros entre Lisboa y <a href=\"https://www.parquesdesintra.pt/en/parks-monuments/cabo-da-roca-lighthouse/\" target=\"_blank\" rel=\"noopener\">Cabo da Roca</a> - el punto más occidental de la Europa continental - encierran más belleza de la que la mayoría de las regiones acumulan en cien. Este recorrido traza la costa a través de Sintra, hasta el cabo, y de regreso por la línea de Estoril a través de <a href=\"https://www.visitcascais.com/en\" target=\"_blank\" rel=\"noopener\">Cascais</a>: tres lugares completamente distintos, unidos por la luz del Atlántico.</p>\n<p>Sintra es la pieza central. Las colinas sobre el pueblo están repletas de palacios - el Pena con sus fantásticos colores, el Regaleira con su pozo en espiral que desciende hacia las profundidades de la tierra, el <a href=\"https://www.parquesdesintra.pt/en/parks-monuments/national-palace-of-sintra/\" target=\"_blank\" rel=\"noopener\">Palacio Nacional de Sintra</a> en la plaza del pueblo con sus dos grandes chimeneas cónicas. Luego la carretera hacia el oeste entre los pinos hasta Cabo da Roca, donde los acantilados caen al mar y la próxima tierra son las Américas.</p>\n<p>Cascais se siente como un remanso de paz después de tanto esplendor - una ciudad costera que fue el retiro de verano de la familia real portuguesa y que todavía conserva ese aire de elegancia serena. La marina, Boca do Inferno, las calles detrás de la plaza principal. La carretera costera de regreso a Lisboa sigue la línea de ferrocarril en todo momento, con el mar siempre cerca de la vista.</p>",
+    "included": [
+      "Guía y conductor privados",
+      "Vehículo privado durante todo el recorrido",
+      "Recogida y regreso al hotel en Lisboa, Cascais o Sintra"
+    ],
+    "not_included": [
+      "Las entradas a los palacios y museos. Para un grupo compramos las entradas con hora asignada y las detallamos en el presupuesto, porque los palacios de Sintra se agotan.",
+      "El almuerzo y las demás comidas. Con mucho gusto reservamos la mesa y, para un grupo grande, un menú acordado de antemano es lo único que aceptan la mayoría de los restaurantes.",
+      "Las propinas, bienvenidas y enteramente a su criterio.",
+      "La recogida fuera de Lisboa, Sintra y Cascais, que presupuestamos con mucho gusto."
+    ],
+    "good_to_know": [
+      [
+        "Duración",
+        "aproximadamente 8 horas"
+      ],
+      [
+        "Salida",
+        "flexible - generalmente a las 9h"
+      ],
+      [
+        "Grupo",
+        "privado - solo tu grupo"
+      ],
+      [
+        "Idiomas",
+        "inglés, portugués, español, francés, italiano"
+      ]
+    ],
+    "pricing": "<p>Todos nuestros tours se cotizan según el tamaño del grupo y el vehículo necesario. <a href=\"/es/contacto/\">Envíanos una consulta</a> y te responderemos con una propuesta.</p>"
+  },
+  {
+    "slug": "relaxing-algarve",
+    "loc": "es",
+    "base": "/es/tours/",
+    "title": "Algarve Tranquilo",
+    "seo_title": "El Algarve | Tour Privado de Tres Días desde Lisboa",
+    "stand": "Escápese al Algarve para un retiro relajante de 3 días. Descanse en playas doradas, pasee por encantadores pueblos costeros y saboree el marisco más fresco. Pase tardes tranquilas explorando calas escondidas, disfrutando de suaves paseos en barca o descansando junto a la piscina. Disfrute de atardeceres serenos y del apacible ritmo de vida. Perfecto para quienes buscan una escapada sin prisas - pura relajación y la belleza de la impresionante costa sur de Portugal.",
+    "meta_desc": "Tres días en la costa sur de Portugal - playas y cuevas marinas, los acantilados de Sagres, Benagil, la laguna de Ria Formosa y la gastronomía del Algarve, a un ritmo tranquilo.",
+    "hero": "/images/cabo-da-roca.jpg",
+    "alts": {
+      "en": "/tours/relaxing-algarve/",
+      "pt": "/pt/passeios/relaxing-algarve/",
+      "fr": "/fr/excursions/relaxing-algarve/"
+    },
+    "heads": [
+      "Qué incluye",
+      "Qué no incluye",
+      "Información práctica",
+      "Precios"
+    ],
+    "intro": "<p>El Algarve se disfruta mejor despacio. Tres días de costa atlántica, pueblos pesqueros encalados y una gastronomía que sabe a mar - este itinerario está diseñado para quienes desean moverse a su propio ritmo, dejando que el paisaje haga el trabajo.</p>\n<p>El primer día es de llegada: instalarse en el alojamiento en Lagos, Albufeira o Vilamoura, encontrar la playa, recordar lo que significa la calma. El segundo día abre la costa - las dramáticas cuevas marinas y las rocas en forma de catedral entre Lagos y Ponta da Piedade, quizás un paseo en barca para llegar a la cueva de Benagil desde el mar. La <a href=\"https://www.museusemonumentos.pt/en/museus-e-monumentos/sagres-fortress\" target=\"_blank\" rel=\"noopener\">Fortaleza de Sagres</a>, erguida en su propio promontorio en el extremo de Europa. Cena de cataplana o pescado a la brasa donde la pesca siempre es fresca.</p>\n<p>La mañana del tercer día es para la Ria Formosa - la larga y tranquila laguna que se extiende a lo largo del Algarve oriental - o una última playa, un último café en una plaza portuaria. El regreso a Lisboa discurre por una Portugal diferente: interior, agrícola, más lenta.</p>",
+    "included": [
+      "Guía y conductor privados",
+      "Vehículo privado durante todo el viaje",
+      "Recogida y traslado en hotel en Lisboa, Cascais o Sintra",
+      "WiFi a bordo"
+    ],
+    "not_included": [
+      "Las entradas a los palacios y museos. Para un grupo compramos las entradas con hora asignada y las detallamos en el presupuesto, porque los palacios de Sintra se agotan.",
+      "El almuerzo y las demás comidas. Con mucho gusto reservamos la mesa y, para un grupo grande, un menú acordado de antemano es lo único que aceptan la mayoría de los restaurantes.",
+      "Las propinas, bienvenidas y enteramente a su criterio.",
+      "La recogida fuera de Lisboa, Sintra y Cascais, que presupuestamos con mucho gusto."
+    ],
+    "good_to_know": [
+      [
+        "Duración",
+        "3 días"
+      ],
+      [
+        "Salida",
+        "flexible - generalmente a las 9h el primer día"
+      ],
+      [
+        "Tamaño del grupo",
+        "privado - solo su grupo"
+      ],
+      [
+        "Idiomas",
+        "inglés, portugués, español, francés, italiano"
+      ],
+      [
+        "Nota",
+        "el alojamiento no está incluido; podemos asesorarle sobre dónde hospedarse"
+      ]
+    ],
+    "pricing": "<p>Todos nuestros tours se presupuestan seg&#250;n el tama&#241;o del grupo y el veh&#237;culo necesario. Los viajes de m&#225;s de un d&#237;a los organiza nuestra empresa hermana, <a href=\"https://portugaltravelagency.com/enquire/\">Portugal Travel Agency</a>, cuyo formulario pregunta lo que importa en un viaje m&#225;s largo: cu&#225;ntos d&#237;as, qu&#233; regiones, qu&#233; mes.</p>"
+  },
+  {
+    "slug": "relaxing-portugal",
+    "loc": "es",
+    "base": "/es/tours/",
+    "title": "Portugal sin prisa",
+    "seo_title": "Portugal sin prisa | Un tour privado de tres días",
+    "stand": "Descubra lo mejor de Portugal con este relajado tour de 3 días diseñado para viajeros que disfrutan de un ritmo tranquilo. Explore los lugares históricos de Lisboa, disfrute del encanto de cuento de hadas de Sintra y Cascais, y visite el sereno Santuario de Fátima. Descubra la belleza medieval de Óbidos y saboree la cocina portuguesa tradicional. Con un ritmo cómodo y los mejores destinos cuidadosamente seleccionados, este viaje ofrece una perfecta combinación de cultura, historia y relajación.",
+    "meta_desc": "Un cómodo tour privado de tres días por los lugares más destacados de Portugal - Lisboa y Belém, Sintra y Cascais, Fátima y Óbidos - a un ritmo que deja espacio para el almuerzo, la pausa y los momentos imprevistos.",
+    "hero": "/images/cabo-da-roca.jpg",
+    "alts": {
+      "en": "/tours/relaxing-portugal/",
+      "pt": "/pt/passeios/relaxing-portugal/",
+      "fr": "/fr/excursions/relaxing-portugal/"
+    },
+    "heads": [
+      "Qué incluye",
+      "Qué no incluye",
+      "Información práctica",
+      "Precios"
+    ],
+    "intro": "<p>Este tour de tres días fue diseñado pensando en la comodidad - para quienes desean descubrir los lugares más bellos de Portugal sin ser apresurados. El ritmo es pausado, las distancias son manejables y el itinerario ha sido elegido por su equilibrio entre lo extraordinario y lo reposado.</p>\n<p>El primer día transcurre cerca de Lisboa - el <a href=\"https://www.museusemonumentos.pt/en/museus-e-monumentos/jeronimos-monastery\" target=\"_blank\" rel=\"noopener\">Monasterio de los Jerónimos</a> y la <a href=\"https://www.museusemonumentos.pt/en/museus-e-monumentos/belem-tower\" target=\"_blank\" rel=\"noopener\">Torre de Belém</a>, el largo paseo por el Parque Eduardo VII hasta el mirador sobre la ciudad, una cena junto al río al caer la tarde. El segundo día nos lleva a Sintra, donde los palacios son genuinamente fantásticos en el sentido original del término - el <a href=\"https://www.parquesdesintra.pt/en/parks-monuments/park-and-national-palace-of-pena/\" target=\"_blank\" rel=\"noopener\">Palacio da Pena</a> encaramado sobre las nubes, los jardines de la Quinta da Regaleira ocultando sus secretos - antes de descender hasta el mar en Cascais por la tarde. El tercer día toma una dirección completamente diferente: hacia el norte, hasta Fátima, donde la plaza de la basílica tiene una quietud especial, y luego al pueblo medieval de Óbidos, con sus paredes blancas y calles empedradas inalteradas durante siglos.</p>\n<p>Cada día tiene espacio incorporado - para el almuerzo, para contemplar algo con calma, para sentarse en una plaza con un vaso de algo fresco.</p>",
+    "included": [
+      "Guía privado y conductor",
+      "Vehículo privado durante todo el recorrido",
+      "Recogida y regreso al hotel en Lisboa, Cascais o Sintra",
+      "WiFi a bordo"
+    ],
+    "not_included": [
+      "Las entradas a los palacios y museos. Para un grupo compramos las entradas con hora asignada y las detallamos en el presupuesto, porque los palacios de Sintra se agotan.",
+      "El almuerzo y las demás comidas. Con mucho gusto reservamos la mesa y, para un grupo grande, un menú acordado de antemano es lo único que aceptan la mayoría de los restaurantes.",
+      "Las propinas, bienvenidas y enteramente a su criterio.",
+      "La recogida fuera de Lisboa, Sintra y Cascais, que presupuestamos con mucho gusto."
+    ],
+    "good_to_know": [
+      [
+        "Duración",
+        "3 días"
+      ],
+      [
+        "Salida",
+        "flexible - generalmente a las 9h el primer día"
+      ],
+      [
+        "Tamaño del grupo",
+        "privado - solo su grupo"
+      ],
+      [
+        "Idiomas",
+        "inglés, portugués, español, francés, italiano"
+      ],
+      [
+        "Ritmo",
+        "diseñado para una experiencia cómoda y sin prisas"
+      ]
+    ],
+    "pricing": "<p>Todos nuestros tours se presupuestan seg&#250;n el tama&#241;o del grupo y el veh&#237;culo necesario. Los viajes de m&#225;s de un d&#237;a los organiza nuestra empresa hermana, <a href=\"https://portugaltravelagency.com/enquire/\">Portugal Travel Agency</a>, cuyo formulario pregunta lo que importa en un viaje m&#225;s largo: cu&#225;ntos d&#237;as, qu&#233; regiones, qu&#233; mes.</p>"
+  },
+  {
+    "slug": "romanticist-sintra",
+    "loc": "es",
+    "base": "/es/tours/",
+    "title": "Sintra Romántica",
+    "seo_title": "Sintra Romántica | Palacio de la Pena, Regaleira y Cabo da Roca",
+    "stand": "El Palacio de la Pena, Quinta da Regaleira y los acantilados de Cabo da Roca - una jornada elegante en el paisaje de cuento de hadas de Sintra, declarado Patrimonio Mundial de la UNESCO. Las colinas de Sintra fueron en el siglo XIX el escenario favorito del movimiento romántico europeo, y sus grandes fincas y palacios siguen siendo hoy los más evocadores de Portugal.",
+    "meta_desc": "Una jornada privada en el paisaje de cuento de Sintra - el Palacio de la Pena, Quinta da Regaleira y los acantilados de Cabo da Roca.",
+    "hero": "/images/regaleira.jpg",
+    "alts": {
+      "en": "/tours/romanticist-sintra/",
+      "pt": "/pt/passeios/romanticist-sintra/",
+      "fr": "/fr/excursions/romanticist-sintra/"
+    },
+    "heads": [
+      "Qué incluye",
+      "Qué no incluye",
+      "Información práctica",
+      "Precios"
+    ],
+    "intro": "<p>El movimiento romántico encontró en Sintra su expresión más plena. En el siglo XIX, poetas, príncipes y visionarios descendieron sobre estas colinas envueltas en niebla, convencidos de que habían hallado un lugar donde la naturaleza y la fantasía se daban la mano. Lo que construyeron entonces sigue siendo la mayor concentración de arquitectura romántica de Europa.</p>\n<p>El <a href=\"https://www.parquesdesintra.pt/en/parks-monuments/park-and-national-palace-of-pena/\" target=\"_blank\" rel=\"noopener\">Palacio de la Pena</a> corona las alturas: una explosión de color, torretas y atrevimiento arquitectónico que fue concebida como un sueño hecho piedra. Más abajo, <a href=\"https://www.regaleira.pt/es/\" target=\"_blank\" rel=\"noopener\">Quinta da Regaleira</a> despliega un mundo propio - jardines laberínticos, capillas, lagos y el célebre Pozo Iniciático, una torre invertida que desciende en espiral hacia la tierra, cargada de simbolismo masónico y rosacruz. El día termina en <a href=\"https://www.parquesdesintra.pt/en/parks-monuments/cabo-da-roca-lighthouse/\" target=\"_blank\" rel=\"noopener\">Cabo da Roca</a>, el punto más occidental de la Europa continental, donde los acantilados caen al Atlántico y el horizonte no tiene límites. De regreso, la costa de Cascais ofrece un remate sereno: una ciudad balnearia de aires reales donde el viaje se despide con elegancia.</p>\n<p>Es un día que reúne lo asombroso y lo íntimo a partes iguales, guiado a un ritmo que permite detenerse donde la curiosidad lo pida.</p>",
+    "included": [
+      "Guía y conductor privados",
+      "Vehículo privado durante todo el recorrido",
+      "Recogida y regreso al hotel en Lisboa, Cascais o Sintra"
+    ],
+    "not_included": [
+      "Las entradas a los palacios y museos. Para un grupo compramos las entradas con hora asignada y las detallamos en el presupuesto, porque los palacios de Sintra se agotan.",
+      "El almuerzo y las demás comidas. Con mucho gusto reservamos la mesa y, para un grupo grande, un menú acordado de antemano es lo único que aceptan la mayoría de los restaurantes.",
+      "Las propinas, bienvenidas y enteramente a su criterio.",
+      "La recogida fuera de Lisboa, Sintra y Cascais, que presupuestamos con mucho gusto."
+    ],
+    "good_to_know": [
+      [
+        "Duración",
+        "aproximadamente 8 horas"
+      ],
+      [
+        "Salida",
+        "flexible - normalmente a las 9h"
+      ],
+      [
+        "Tamaño del grupo",
+        "privado - solo su grupo"
+      ],
+      [
+        "Idiomas",
+        "inglés, portugués, español, francés, italiano"
+      ]
+    ],
+    "pricing": "<p>Todos nuestros tours tienen un precio según el tamaño del grupo y el vehículo requerido. <a href=\"/es/contacto/\">Escríbanos</a> y le responderemos con una propuesta.</p>"
+  },
+  {
+    "slug": "royal-sintra",
+    "loc": "es",
+    "base": "/es/tours/",
+    "title": "El Tour Royal Sintra",
+    "seo_title": "Royal Sintra | Queluz, Mafra, Sintra y Pena Palace",
+    "stand": "Descubra el patrimonio real de Portugal en el Royal Sintra Tour. Visite el elegante **Palacio de Queluz**, conocido como el \"Versalles portugués\", y el grandioso **Palacio de Mafra**, una obra maestra barroca. Explore el encantador **Palacio Nacional de Sintra** en el centro histórico de la ciudad, y ascienda hasta el impresionante **Palacio de Pena**, encaramado sobre las exuberantes colinas de Sintra. Sumérjase en la historia, la arquitectura y los paisajes deslumbrantes en este viaje inolvidable.",
+    "meta_desc": "Un tour privado de día completo que incluye el Palacio de Queluz, el vasto Convento de Mafra y los románticos palacios de Sintra. Guía experto y transporte de lujo incluidos.",
+    "hero": "/images/regaleira.jpg",
+    "alts": {
+      "en": "/tours/royal-sintra/",
+      "pt": "/pt/passeios/royal-sintra/",
+      "fr": "/fr/excursions/royal-sintra/"
+    },
+    "heads": [
+      "Qué incluye",
+      "Qué no incluye",
+      "Información práctica",
+      "Precios"
+    ],
+    "intro": "<p>La monarquía portuguesa pasó cuatro siglos construyendo en los alrededores de las colinas de Sintra, y la magnitud de su ambición sigue siendo visible hoy. Este día recorre esa tradición desde su expresión más festiva -<a href=\"https://www.parquesdesintra.pt/en/parks-monuments/national-palace-and-gardens-of-queluz/\" target=\"_blank\" rel=\"noopener\">Queluz</a>, el rosado palacio barroco que sirvió de retiro estival a la familia real- hasta la más monumental.</p>\n<p>Queluz llega primero, con sus jardines trazados a la francesa y sus fuentes jugando en la quietud de la mañana. Luego al norte, hacia Mafra, donde el rey João V levantó un complejo de palacio-monasterio-basílica para rivalizar con cualquier obra de Europa, completándolo con una mano de obra de cincuenta mil personas. La <a href=\"https://www.museusemonumentos.pt/en/museus-e-monumentos/national-palace-of-mafra\" target=\"_blank\" rel=\"noopener\">Biblioteca de Mafra</a> por sí sola -dos pisos de madera de cerezo tallada, treinta y seis mil volúmenes raros- merece el viaje. La tarde trae Sintra: el <a href=\"https://www.parquesdesintra.pt/en/parks-monuments/national-palace-of-sintra/\" target=\"_blank\" rel=\"noopener\">Palacio Nacional de Sintra</a> en la plaza del pueblo, medieval y complejo, con sus dos chimeneas que se alzan sobre los tejados; y el <a href=\"https://www.parquesdesintra.pt/en/parks-monuments/park-and-national-palace-of-pena/\" target=\"_blank\" rel=\"noopener\">Palacio de Pena</a> sobre todo ello, el edificio más exuberante de Portugal.</p>\n<p>El tour es largo pero las paradas están bien repartidas, y cada lugar es tan distinto del anterior que el día nunca resulta repetitivo.</p>",
+    "included": [
+      "Guía y conductor privados",
+      "Vehículo privado en todo momento",
+      "Recogida y regreso al hotel en Lisboa, Cascais o Sintra"
+    ],
+    "not_included": [
+      "Las entradas a los palacios y museos. Para un grupo compramos las entradas con hora asignada y las detallamos en el presupuesto, porque los palacios de Sintra se agotan.",
+      "El almuerzo y las demás comidas. Con mucho gusto reservamos la mesa y, para un grupo grande, un menú acordado de antemano es lo único que aceptan la mayoría de los restaurantes.",
+      "Las propinas, bienvenidas y enteramente a su criterio.",
+      "La recogida fuera de Lisboa, Sintra y Cascais, que presupuestamos con mucho gusto."
+    ],
+    "good_to_know": [
+      [
+        "Duración",
+        "aproximadamente 8 horas"
+      ],
+      [
+        "Salida",
+        "flexible - normalmente a las 9h"
+      ],
+      [
+        "Grupo",
+        "privado - solo su grupo"
+      ],
+      [
+        "Idiomas",
+        "inglés, portugués, español, francés, italiano"
+      ]
+    ],
+    "pricing": "<p>Todos nuestros tours tienen un precio según el tamaño del grupo y el vehículo necesario. <a href=\"/es/contacto/\">Envíenos una consulta</a> y le responderemos con una propuesta.</p>"
+  },
+  {
+    "slug": "templar-portugal",
+    "loc": "es",
+    "base": "/es/tours/",
+    "title": "Portugal Templario",
+    "seo_title": "Portugal Templario | Tomar, Almourol y la Orden de Cristo",
+    "stand": "Descubre los secretos de los Caballeros Templarios en un fascinante tour privado de un dia por el Portugal templario. Visita el Convento de Cristo en Tomar, Patrimonio Mundial de la UNESCO y baluarte templario. Explora el medieval Castillo de Almourol, encaramado en una isla fluvial, y adentrate en la apasionante historia de los Templarios. Pasea por las calles historicas de Tomar y descubre el legado de una de las ordenes medievales mas enigmaticas de Europa.",
+    "meta_desc": "Un tour privado de un dia siguiendo a los Caballeros Templarios por Portugal - el Convento de Cristo en Tomar, su extraordinaria ventana manuelina y la Charola Templaria, y el castillo isleo de Almourol en el Tajo.",
+    "hero": "/images/fatima.jpg",
+    "alts": {
+      "en": "/tours/templar-portugal/",
+      "pt": "/pt/passeios/templar-portugal/",
+      "fr": "/fr/excursions/templar-portugal/"
+    },
+    "heads": [
+      "Qué incluye",
+      "Qué no incluye",
+      "Información práctica",
+      "Precios"
+    ],
+    "intro": "<p>Los Caballeros Templarios llegaron a Portugal en el siglo XII y nunca se marcharon del todo. La Orden fue disuelta en el resto de Europa, pero en Portugal simplemente cambio de nombre -convirtiendose en la Orden de Cristo- y mantuvo su sede en Tomar, donde continuo moldeando el pais durante otros trescientos anos. Este dia sigue ese hilo.</p>\n<p>Tomar se articula en torno al <a href=\"https://www.museusemonumentos.pt/en/museus-e-monumentos/convent-of-christ\" target=\"_blank\" rel=\"noopener\">Convento de Cristo</a>, <a href=\"https://whc.unesco.org/es/list/265/\" target=\"_blank\" rel=\"noopener\">Patrimonio Mundial de la UNESCO</a> que alberga nueve siglos de historia portuguesa en un unico conjunto. La Charola Templaria -la rotonda octogonal en su centro, inspirada en la iglesia del Santo Sepulcro- permanece en pie. La ventana manuelina de la sala capitular es una de las tallas mas extraordinarias de Portugal: piedra trabajada hasta el punto de parecer que se disuelve en cuerdas, corales y esferas armilares. Desde Tomar, la ruta desciende hasta el Tajo en Almourol, donde un castillo templario ocupa su propia isla en medio del rio -accesible solo en barca, y tanto mas evocador por ello.</p>\n<p>El regreso atraviesa las tranquilas localidades del Ribatejo, el paisaje llano y abierto, el rio ancho junto a la carretera.</p>",
+    "included": [
+      "Guia y conductor privado",
+      "Vehiculo privado durante toda la jornada",
+      "Recogida y regreso al hotel en Lisboa, Cascais o Sintra",
+      "WiFi a bordo"
+    ],
+    "not_included": [
+      "Las entradas a los palacios y museos. Para un grupo compramos las entradas con hora asignada y las detallamos en el presupuesto, porque los palacios de Sintra se agotan.",
+      "El almuerzo y las demás comidas. Con mucho gusto reservamos la mesa y, para un grupo grande, un menú acordado de antemano es lo único que aceptan la mayoría de los restaurantes.",
+      "Las propinas, bienvenidas y enteramente a su criterio.",
+      "La recogida fuera de Lisboa, Sintra y Cascais, que presupuestamos con mucho gusto."
+    ],
+    "good_to_know": [
+      [
+        "Duracion",
+        "aproximadamente 8 horas"
+      ],
+      [
+        "Salida",
+        "flexible - normalmente a las 9h"
+      ],
+      [
+        "Grupo",
+        "privado - solo vuestro grupo"
+      ],
+      [
+        "Idiomas",
+        "ingles, portugues, espanol, frances, italiano"
+      ]
+    ],
+    "pricing": "<p>Todos nuestros tours se presupuestan segun el tamano del grupo y el vehiculo necesario. <a href=\"/es/contacto/\">Envianos una consulta</a> y te haremos llegar una propuesta.</p>"
+  }
+]

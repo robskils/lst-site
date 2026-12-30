@@ -1,0 +1,191 @@
+{
+  "title": "Excursões - Lisbon Sintra Tours",
+  "meta_desc": "Tours privados de um dia e viagens de vários dias por Lisboa, Sintra, o Vale do Douro, Fátima e muito mais.",
+  "h1": "Viagens feitas para si.",
+  "lede": "Cada itinerário é um ponto de partida - cada detalhe adaptável ao seu ritmo, aos seus gostos, ao seu tempo.",
+  "alts": {
+    "en": "/tours/",
+    "es": "/es/tours/",
+    "fr": "/fr/excursions/"
+  },
+  "cards": [
+    [
+      "/pt/passeios/romanticist-sintra/",
+      "Sintra Romântica",
+      "Dia completo · 8h",
+      "O Palácio da Pena, a Quinta da Regaleira e as quintas da época romântica que tornaram Sintra Património Mundial da UNESCO.",
+      [
+        "Palácio da Pena",
+        "Quinta da Regaleira",
+        "Cabo da Roca",
+        "Cascais"
+      ],
+      "/images/regaleira.jpg",
+      "/pt/contacto/"
+    ],
+    [
+      "/pt/passeios/lisbon-and-belem/",
+      "Lisboa e Belém",
+      "Dia completo · 8h",
+      "A capital de Alfama a Belém - miradouros, azulejos, a Torre, o Mosteiro e pastéis acabados de sair do forno.",
+      [
+        "Alfama",
+        "Torre de Belém",
+        "Mosteiro dos Jerónimos",
+        "Pastéis de Belém"
+      ],
+      "/images/pastel.jpg",
+      "/pt/contacto/"
+    ],
+    [
+      "/pt/passeios/fatima-central-portugal/",
+      "Fátima e Portugal Central",
+      "Dia completo · 8h",
+      "O Santuário de Fátima a par de Óbidos medieval, dos mosteiros góticos da Batalha e de Alcobaça, e da Nazaré.",
+      [
+        "Santuário de Fátima",
+        "Óbidos",
+        "Mosteiro da Batalha",
+        "Nazaré"
+      ],
+      "/images/fatima.jpg",
+      "/pt/contacto/"
+    ],
+    [
+      "/pt/passeios/portuguese-riviera/",
+      "A Riviera Portuguesa",
+      "Dia completo · 8h",
+      "Estoril, Cascais, Guincho e Cabo da Roca - a elegante costa a oeste de Lisboa.",
+      [
+        "Cabo da Roca",
+        "Cascais",
+        "Praia do Guincho",
+        "Boca do Inferno"
+      ],
+      "/images/cabo-da-roca.jpg",
+      "/pt/contacto/"
+    ],
+    [
+      "/pt/passeios/evora-and-alentejo/",
+      "Évora e Alentejo",
+      "Dia completo · 8h",
+      "Templos romanos, aldeias caiadas, sobreiros e um longo almoço alentejano com vinhos da região.",
+      [
+        "Centro histórico de Évora",
+        "Templo Romano",
+        "Capela dos Ossos",
+        "Prova de vinhos"
+      ],
+      "/images/douro-valley.jpg",
+      "/pt/contacto/"
+    ],
+    [
+      "/pt/passeios/royal-sintra/",
+      "Sintra Real",
+      "Dia completo · 8h",
+      "Um dia régio entre as residências reais de Sintra - o Palácio Nacional, a Pena e Monserrate.",
+      [
+        "Palácio Nacional",
+        "Palácio da Pena",
+        "Monserrate",
+        "Jardins de Seteais"
+      ],
+      "/images/hero-sintra.jpg",
+      "/pt/contacto/"
+    ],
+    [
+      "/pt/passeios/templar-portugal/",
+      "Portugal Templário",
+      "Dia completo · 8h",
+      "Na rota dos Cavaleiros Templários - o Convento de Cristo em Tomar, o Castelo de Almourol e Constância.",
+      [
+        "Convento de Cristo",
+        "Castelo de Almourol",
+        "Tomar",
+        "Constância"
+      ],
+      "/images/fatima.jpg",
+      "/pt/contacto/"
+    ],
+    [
+      "/pt/passeios/lisbon-sunset-cruise/",
+      "Cruzeiro ao Pôr do Sol em Lisboa",
+      "Meio dia · 4h",
+      "Navegue no Tejo à hora dourada - Belém, a Ponte 25 de Abril e a cidade radiante vista da água.",
+      [
+        "Barco privado",
+        "Pôr do sol sobre o Tejo",
+        "Bebidas a bordo",
+        "Belém visto da água"
+      ],
+      "/images/lisbon-tram.jpg",
+      "/pt/contacto/"
+    ],
+    [
+      "/pt/passeios/porto-and-aveiro/",
+      "Porto e Aveiro",
+      "Vários dias · 2 dias",
+      "A capital do Norte e a sua cidade da ria - as caves do vinho do Porto em Vila Nova de Gaia, a ribeira do Douro e os canais de Aveiro.",
+      [
+        "Centro histórico de Porto",
+        "Caves de vinho do Porto",
+        "Canais de Aveiro",
+        "Costa Nova"
+      ],
+      "/images/douro-valley.jpg",
+      "https://portugaltravelagency.com/enquire/"
+    ],
+    [
+      "/pt/passeios/porto-city/",
+      "Porto Cidade",
+      "Vários dias · 2 dias",
+      "Dois dias de imersão no Porto - Ribeira, Livraria Lello, Clérigos e as grandes casas de vinho do Porto.",
+      [
+        "Ribeira",
+        "Livraria Lello",
+        "Torre dos Clérigos",
+        "Prova de vinho do Porto"
+      ],
+      "/images/douro-valley.jpg",
+      "https://portugaltravelagency.com/enquire/"
+    ],
+    [
+      "/pt/passeios/relaxing-portugal/",
+      "Portugal Relaxante",
+      "Vários dias · 3 dias",
+      "Três dias tranquilos pelos cantos mais sossegados do país - campo, costa e almoços demorados.",
+      [
+        "Coordenação hoteleira",
+        "Guia-motorista privado",
+        "Provas selecionadas",
+        "Ritmo flexível"
+      ],
+      "/images/douro-valley.jpg",
+      "https://portugaltravelagency.com/enquire/"
+    ],
+    [
+      "/pt/passeios/relaxing-algarve/",
+      "Algarve Relaxante",
+      "Vários dias · 3 dias",
+      "Rumo a sul, até ao Algarve - falésias douradas, enseadas escondidas, marisco à beira do porto e aldeias caiadas.",
+      [
+        "Lagos e Ponta da Piedade",
+        "Gruta de Benagil",
+        "Sagres",
+        "Tavira"
+      ],
+      "/images/cabo-da-roca.jpg",
+      "https://portugaltravelagency.com/enquire/"
+    ]
+  ],
+  "pta_btn": "Saber mais",
+  "pta": {
+    "h2": "Mais do que um dia é da nossa empresa irmã.",
+    "p": "A Portugal Travel Agency organiza as viagens de vários dias. O formulário deles pergunta o que conta numa viagem mais longa: quantos dias, que regiões, que mês.",
+    "btn": "Planear uma viagem mais longa"
+  },
+  "labels": {
+    "read": "Ler mais",
+    "enquire": "Saber mais"
+  }
+}

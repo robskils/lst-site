@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-form.py - the enquiry form, in one place.
+form.py - the enquiry form, in one place, in four languages.
 
 It is on /contact/ and at the foot of the homepage, as PTA's is, and two
 copies of it in two files would drift apart on the first edit. Robin,
@@ -8,6 +8,21 @@ copies of it in two files would drift apart on the first edit. Robin,
 ... Basically PTA has the right idea!"
 
 Only ONE copy may be rendered per page: js/lst-book.js finds its fields by id.
+
+EVERY WORD IS ROBIN'S. The English strings are the ones off the old contact
+page; the Portuguese, Spanish and French ones are lifted off /pt/contacto/,
+/es/contacto/ and /fr/contact/, which already carried this whole form
+translated, window.BK_T and all. They live in _build/form.json and
+_build/l10n/<loc>/form.json.
+
+Three words were not on any page and are mine, because the alternative was
+English in a translated form:
+  - the marker on an optional field, "(opcional)" and "(facultatif)". The old
+    translated pages marked the required ones with a gold asterisk instead.
+  - the summary's label for the extras, "Tambem" / "Tambien" / "Aussi".
+    js/lst-book.js prints T.sumExtras || 'Also', and no translated page set
+    it, so all three summaries said "Also" in English.
+Robin to overrule either if he would rather have other words.
 
 WHAT LST-BOOK.JS NEEDS, AND MUST KEEP WORKING
   ids       lst-book f-dates f-name f-email f-phone f-whatsapp f-pickup
@@ -17,138 +32,149 @@ WHAT LST-BOOK.JS NEEDS, AND MUST KEEP WORKING
   classes   .tour-pill-btn (with data-tour), [data-extra] checkboxes whose
             label contains a <b>, .bk-err, button[type=submit]
   other     data-multistep on the form, and window.BK_T before the script.
+  data-tour CARRIES THE ENGLISH TOUR NAME IN EVERY LANGUAGE. It is what the
+            CRM is sent; only the button's text is translated.
 """
-import os, sys
+import io, json, os, re, sys
+
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import shell
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PTA = 'https://portugaltravelagency.com/enquire/'
 
-TOURS  = ['Lisbon', 'Sintra', 'Central Portugal', 'Alentejo', 'Boat trip']
-EXTRAS = [('winery', 'Winery visit', 'A tasting, usually the afternoon of a Sintra day'),
-          ('photographer', 'Photographer', 'Someone to photograph the day')]
 
-BK_T = """{
-  datePick: "Choose a date", locale: "en-GB", thanks: "/thank-you/",
-  noGuests: "No guests yet", guest: " guest", guests: " guests",
-  adult: " adult", adults: " adults", senior: " senior", seniors: " seniors",
-  youthLabel: "Youth", childLabel: "Child", childOne: " child", childrenWord: " children",
-  agedWord: "aged", agesWord: " ages",
-  seatBaby: "baby seat", seatChild: "child seat", seatBooster: "booster seat",
-  seatNone: "no seat needed",
-  youth617: " youth (6-17)", plus65: " (65+)", under6: " under 6", youth: " youth",
-  sumTours: "Tours", sumDate: "Date", sumGuests: "Guests", sumExtras: "Also",
-  sumGuide: "Guide", sumGuideVal: "Dedicated guide, coming inside with you",
-  sending: "Sending\\u2026",
-  failed: "Sorry, something went wrong. Please email us directly at contact@lisbonsintratours.com",
-  steps: ['Your trip', 'How the day works', 'Your details']
-}"""
+def strings(loc=''):
+    where = os.path.join(ROOT, '_build') if not loc \
+        else os.path.join(ROOT, '_build', 'l10n', loc)
+    t = json.load(io.open(os.path.join(where, 'form.json'), encoding='utf-8'))
+    if 'sumExtras' not in t['bk_t']:
+        t['bk_t'] = t['bk_t'].replace('{', '{\n  sumExtras: "%s",' % t['also'], 1)
+    return t
 
 
-def pills():
-    return ''.join(f'<button type="button" class="tour-pill-btn" data-tour="{t}">{t}</button>'
-                   for t in TOURS)
+def pills(t):
+    return ''.join(f'<button type="button" class="tour-pill-btn" data-tour="{value}">'
+                   f'{label}</button>' for value, label in t['pills'])
 
 
-def extras():
-    out = []
-    for key, name, note in EXTRAS:
-        out.append(f'<label class="choice"><input type="checkbox" data-extra="{key}">'
-                   f'<span><b>{name}</b><i>{note}</i></span></label>')
-    return ''.join(out)
+def extras(t):
+    return ''.join(f'<label class="choice"><input type="checkbox" data-extra="{key}">'
+                   f'<span><b>{name}</b><i>{note}</i></span></label>'
+                   for key, name, note in t['extras'])
 
 
-FORM = f"""<form class="enquiry" id="lst-book" data-multistep novalidate>
+def party(t):
+    ids = (('p-adults', 60), ('p-seniors', 60), ('p-children', 20))
+    rows = ''
+    for (name, note), (pid, cap) in zip(t['party'], ids):
+        rows += (f'<div class="prow"><span><b>{name}</b><i>{note}</i></span>'
+                 f'<input type="number" min="0" max="{cap}" placeholder="0" '
+                 f'id="{pid}" aria-label="{name}"></div>')
+    return rows
+
+
+def form(loc=''):
+    t = strings(loc)
+    opt = f'<span class="opt">{t["optional"]}</span>'
+    partner = t['partner']
+    if '<a ' not in partner:
+        # The translated pages wrote the privacy link into the sentence; the
+        # extractor kept the words and the href apart, so put them back.
+        for word in ('política de privacidade', 'política de privacidad',
+                     'politique de confidentialité', 'privacy policy'):
+            if word in partner:
+                partner = partner.replace(
+                    word, f'<a href="{t["privacy"]}">{word}</a>', 1)
+                break
+    return f"""<form class="enquiry" id="lst-book" data-multistep novalidate>
 <span id="bk-stepname" hidden></span>
 
 <fieldset>
-<legend>Tour date</legend>
+<legend>{t['q_date']}</legend>
 <div class="fields"><div class="field full">
-<input id="f-dates" type="date" name="dates" aria-label="Tour date">
+<input id="f-dates" type="date" name="dates" aria-label="{t['q_date']}">
 <div class="bk-datesaid" id="date-said"></div>
-<div class="bk-err" id="e-date">Please choose a date.</div>
+<div class="bk-err" id="e-date">{t['e-date']}</div>
 </div></div>
 </fieldset>
 
 <fieldset>
-<legend>Who is coming?</legend>
-<p class="hint">Ages tell us which child seats to fit.</p>
-<div class="party">
-<div class="prow"><span><b>Adults</b><i>18&ndash;64</i></span><input type="number" min="0" max="60" placeholder="0" id="p-adults" aria-label="Adults"></div>
-<div class="prow"><span><b>Seniors</b><i>65 and over</i></span><input type="number" min="0" max="60" placeholder="0" id="p-seniors" aria-label="Seniors"></div>
-<div class="prow"><span><b>Children</b><i>under 18</i></span><input type="number" min="0" max="20" placeholder="0" id="p-children" aria-label="Children"></div>
-</div>
+<legend>{t['q_party']}</legend>
+<p class="hint">{t['hint_party']}</p>
+<div class="party">{party(t)}</div>
 <div id="bk-ages"></div>
 <div class="bk-total" id="bk-total"></div>
-<div class="bk-err" id="e-party">Please tell us who is coming.</div>
+<div class="bk-err" id="e-party">{t['e-party']}</div>
 </fieldset>
 
 <fieldset>
-<legend>Tours of interest</legend>
-<p class="hint">Choose as many as you like - we will shape them into one journey.</p>
+<legend>{t['q_tours']}</legend>
+<p class="hint">{t['hint_tours']}</p>
 <div class="tour-type-toggle">
-<button type="button" class="tour-type-tab is-active" id="tab-single" onclick="switchTourTab('single')">Day tours</button>
-<button type="button" class="tour-type-tab" id="tab-multi" onclick="switchTourTab('multi')">Multi-day</button>
+<button type="button" class="tour-type-tab is-active" id="tab-single" onclick="switchTourTab('single')">{t['tabs'][0]}</button>
+<button type="button" class="tour-type-tab" id="tab-multi" onclick="switchTourTab('multi')">{t['tabs'][1]}</button>
 </div>
-<div class="choices pills" id="tour-group-single">{pills()}</div>
+<div class="choices pills" id="tour-group-single">{pills(t)}</div>
 <div id="tour-group-multi" style="display:none">
-<p class="hint">Trips of more than one day are Portugal Travel Agency&#x27;s, our sister company. Their form asks what a longer trip turns on - how many days, which regions, which month.</p>
-<a class="btn" href="{PTA}">Plan a longer trip</a>
+<p class="hint">{t['pta_hint']}</p>
+<a class="btn" href="{PTA}">{t['pta_btn']}</a>
 </div>
 <input type="hidden" name="tour" id="tour-hidden">
-<div class="bk-err" id="e-tour">Please choose at least one tour.</div>
+<div class="bk-err" id="e-tour">{t['e-tour']}</div>
 </fieldset>
 
 <fieldset>
-<legend>Anything to add?</legend>
-<div class="choices">{extras()}</div>
+<legend>{t['q_extras']}</legend>
+<div class="choices">{extras(t)}</div>
 </fieldset>
 
 <fieldset>
-<legend>Your details</legend>
+<legend>{t['q_details']}</legend>
 <div class="fields">
 <div class="field full">
-<label for="f-name">Full name</label>
+<label for="f-name">{t['label_f-name']}</label>
 <input id="f-name" type="text" name="name" autocomplete="name">
-<div class="bk-err" id="e-name">Please enter your name.</div>
+<div class="bk-err" id="e-name">{t['e-name']}</div>
 </div>
 <div class="field full">
-<label for="f-email">Email address</label>
+<label for="f-email">{t['label_f-email']}</label>
 <input id="f-email" type="email" name="email" autocomplete="email">
-<div class="bk-err" id="e-email">Please enter a valid email address.</div>
+<div class="bk-err" id="e-email">{t['e-email']}</div>
 </div>
 <div class="field full">
-<label for="f-phone">Phone, with the country code <span class="opt">(optional)</span></label>
+<label for="f-phone">{t['label_f-phone']} {opt}</label>
 <input id="f-phone" type="tel" name="phone" autocomplete="tel">
-<label class="tick"><input type="checkbox" id="f-whatsapp"><span>This number has WhatsApp</span></label>
+<label class="tick"><input type="checkbox" id="f-whatsapp"><span>{t['whatsapp']}</span></label>
 </div>
 <div class="field full">
-<label for="f-pickup">Where are you staying in Lisbon? <span class="opt">(optional)</span></label>
-<p class="hint">So we know where to collect you - an area is enough if you have not booked yet.</p>
+<label for="f-pickup">{t['label_f-pickup']} {opt}</label>
+<p class="hint">{t['hint_pickup']}</p>
 <input id="f-pickup" type="text" name="pickup">
 </div>
 <div class="field full">
-<label for="f-message">Anything else? <span class="opt">(optional)</span></label>
-<p class="hint">Special interests, an occasion, mobility needs - anything that helps us plan.</p>
+<label for="f-message">{t['label_f-message']} {opt}</label>
+<p class="hint">{t['hint_message']}</p>
 <textarea id="f-message" name="message" rows="4"></textarea>
 </div>
 </div>
 </fieldset>
 
 <div class="bk-summary" id="bk-summary"></div>
-<div class="form-foot"><button type="submit" class="btn">Send enquiry</button></div>
-<p id="bk-partner-note" class="hint" style="display:none">For smaller groups, a trusted partner guide may contact you directly about your tour. See our <a href="/privacy-policy/">privacy policy</a>.</p>
+<div class="form-foot"><button type="submit" class="btn">{t['submit']}</button></div>
+<p id="bk-partner-note" class="hint" style="display:none">{partner}</p>
 </form>"""
 
 
-SCRIPTS = f"""<script>window.BK_T = {BK_T};
+def scripts(loc=''):
+    t = strings(loc)
+    return f"""<script>window.BK_T = {t['bk_t']};
 function switchTourTab(t){{document.getElementById('tour-group-single').style.display=t==='single'?'flex':'none';document.getElementById('tour-group-multi').style.display=t==='multi'?'block':'none';document.getElementById('tab-single').classList.toggle('is-active',t==='single');document.getElementById('tab-multi').classList.toggle('is-active',t==='multi');}}</script>
 <script src="/js/lst-book.js?v={shell.CSS_V}" defer></script>
 """
 
 
-
-SCRIPTS = f"""<script>window.BK_T = {BK_T};
-function switchTourTab(t){{document.getElementById('tour-group-single').style.display=t==='single'?'flex':'none';document.getElementById('tour-group-multi').style.display=t==='multi'?'block':'none';document.getElementById('tab-single').classList.toggle('is-active',t==='single');document.getElementById('tab-multi').classList.toggle('is-active',t==='multi');}}</script>
-<script src="/js/lst-book.js?v={shell.CSS_V}" defer></script>
-"""
+# The English page's form and scripts, so that make_home.py and anything else
+# written before this file spoke four languages keeps working unchanged.
+FORM = form()
+SCRIPTS = scripts()

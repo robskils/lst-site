@@ -1,0 +1,104 @@
+{
+  "title": "Destinos - Lisbon Sintra Tours",
+  "meta_desc": "Desde los palacios de Sintra hasta los viñedos del Douro - descubre los destinos que mejor conocemos y los tours privados que ofrecemos por Portugal.",
+  "h1": "El Portugal que merece conocerse.",
+  "lede": "Destinos a los que volvemos una y otra vez - cada uno con su propia luz, su propio ritmo.",
+  "alts": {
+    "en": "/destinations/",
+    "pt": "/pt/destinos/",
+    "fr": "/fr/destinations/"
+  },
+  "cards": [
+    [
+      "Sintra",
+      "Palacios de la montaña",
+      "Patrimonio Mundial de la UNESCO de palacios, jardines cubiertos de musgo y niebla atlántica. El Palacio de Pena, la Quinta da Regaleira y Monserrate te esperan.",
+      "/images/regaleira.jpg",
+      "/es/tours-privados-sintra/"
+    ],
+    [
+      "Lisboa",
+      "La ciudad de las siete colinas",
+      "Callejones empedrados, fachadas de azulejos, fado en tabernas a la luz de las velas. Alfama, Bairro Alto, Belém, y las azoteas que hay entre ellos.",
+      "/images/lisbon-tram.jpg",
+      "/es/destinos/lisbon/"
+    ],
+    [
+      "Porto & Douro",
+      "La región vinícola más antigua del mundo",
+      "Viñedos en terrazas junto a un río tranquilo, quintas familiares, oportos catados en su origen - el paisaje más romántico de Portugal.",
+      "/images/douro-valley.jpg",
+      "/es/destinos/porto/"
+    ],
+    [
+      "Fátima",
+      "Peregrinación e historia",
+      "El Santuario de Fátima, los monasterios góticos de Batalha y Alcobaça, y las rutas de peregrinación que han atraído a viajeros durante un siglo.",
+      "/images/fatima.jpg",
+      "/es/destinos/fatima/"
+    ],
+    [
+      "Cabo da Roca",
+      "El extremo de Europa",
+      "Donde termina el continente y comienza el Atlántico - acantilados azotados por el viento, un faro y un poema silencioso de Camões.",
+      "/images/cabo-da-roca.jpg",
+      "/es/destinos/cabo-da-roca/"
+    ],
+    [
+      "Jerónimos & Belém",
+      "La era de los descubrimientos",
+      "La Torre, el Monasterio, el Monumento a los Descubrimientos - y el pastel de nata más cálido que habrás probado jamás.",
+      "/images/pastel.jpg",
+      "/es/destinos/jeronimos-monastery/"
+    ],
+    [
+      "El Algarve",
+      "Acantilados dorados y cuevas marinas",
+      "Espectaculares acantilados de caliza, grutas escondidas y largas playas de arena que se extienden hasta la frontera española. Lagos, Sagres, y la salvaje costa suroeste de Vicentina.",
+      "/images/algarve.jpg",
+      "/es/destinos/algarve/"
+    ],
+    [
+      "Coimbra",
+      "Una de las universidades más antiguas del mundo",
+      "Barrios universitarios medievales, el emotivo fado de Coimbra, y el río Mondego serpenteando bajo una ciudad construida para el pensamiento y la belleza.",
+      "/images/coimbra.jpg",
+      "/es/destinos/coimbra/"
+    ],
+    [
+      "Óbidos",
+      "Villa medieval amurallada",
+      "Casas encaladas, buganvillas y una muralla medieval intacta que puedes recorrer en su totalidad. Uno de los pueblos mejor conservados de Portugal.",
+      "/images/obidos.jpg",
+      "/es/destinos/obidos/"
+    ],
+    [
+      "Tomar",
+      "Los Caballeros Templarios",
+      "El Convento de Cristo corona una colina sobre un encantador pueblo de mercado - el corazón espiritual y arquitectónico de los Caballeros Templarios en Portugal.",
+      "/images/tomar.jpg",
+      "/es/destinos/tomar/"
+    ],
+    [
+      "Nazaré",
+      "Pueblo pesquero y olas gigantes",
+      "Un pueblo pesquero de vívidas tradiciones encaramado sobre un Atlántico famoso por las olas surfeadas más grandes del mundo. Colorido, salvaje, y distinto a cualquier otro lugar.",
+      "/images/nazare.jpg",
+      "/es/destinos/nazare/"
+    ],
+    [
+      "Évora",
+      "El Alentejo y el patrimonio romano",
+      "Un templo romano junto a una catedral gótica, una Capilla de los Huesos, y una vasta llanura dorada por el sol que se extiende hasta el horizonte. La tranquila capital del Alentejo.",
+      "/images/evora.jpg",
+      "/es/destinos/evora/"
+    ],
+    [
+      "Arrábida",
+      "Parque natural y mar turquesa",
+      "Montañas de caliza que se precipitan en aguas de un azul caribeño, un convento del siglo XVI aferrado al acantilado, y playas a las que sólo se puede llegar en barco.",
+      "/images/arrabida.jpg",
+      "/es/destinos/arrabida/"
+    ]
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "path": "/fr/merci/",
+  "title": "Merci - Lisbon Sintra Tours",
+  "meta_desc": "Merci pour votre demande. Nous vous répondrons dans un délai d'un jour ouvrable.",
+  "h1": "Merci.",
+  "lede": "Nous avons bien reçu votre demande et vous répondrons dans un délai d'un jour ouvrable avec quelques idées et une ou deux recommandations discrètes.",
+  "muted": "",
+  "buttons": [
+    [
+      "Découvrir nos tours",
+      "/fr/excursions/"
+    ],
+    [
+      "Retour à l'accueil",
+      "/fr/"
+    ]
+  ]
+}

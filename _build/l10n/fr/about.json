@@ -1,0 +1,38 @@
+{
+  "title": "À propos de Lisbon Sintra Tours | Notre Histoire et Notre Équipe",
+  "meta_desc": "Près de deux décennies à concevoir des voyages privés et sans hâte à travers le Portugal. Rencontrez l'équipe de Lisbon Sintra Tours - guides locaux, transport de luxe.",
+  "h1": "Une petite maison, un art discret.",
+  "lede": "Fondée à Lisbonne en 2008 - guides, chauffeurs et conteurs, au service d'un voyage plus lent et plus réfléchi.",
+  "alts": {
+    "en": "/about/",
+    "pt": "/pt/sobre-nos/",
+    "es": "/es/sobre-nosotros/"
+  },
+  "hero": "/images/lisbon-tram.jpg",
+  "story": {
+    "h2": "Un atelier de voyages.",
+    "paras": [
+      "Nous avons commencé avec un seul guide et une petite Mercedes garée devant la gare de Rossio. Aujourd'hui, nous sommes une petite équipe de guides, de chauffeurs et de planificateurs d'itinéraires - mais notre façon de travailler n'a pas changé.",
+      "Chaque voyageur est accueilli par son nom. Chaque excursion commence par une conversation, pas par une liste de contrôle. Et chaque voyage est façonné, à la main, autour des personnes qui le vivront.",
+      "Nous sommes membres de l'APAVT, entièrement assurés et fièrement locaux. Lisbonne est notre maison ; le Portugal est l'histoire que nous aimons le plus raconter."
+    ]
+  },
+  "promise": {
+    "h2": "Cinq engagements discrets.",
+    "items": [
+      "Toujours privé. Jamais un car, jamais une foule.",
+      "Toujours un guide dans chaque véhicule.",
+      "Toujours ponctuel. Porte-à-porte, à l'heure exacte.",
+      "Toujours des prix honnêtes. Sans frais cachés, sans commissions.",
+      "Toujours joignable. Une vraie personne, chaque jour, vingt-quatre heures sur vingt-quatre pendant votre voyage."
+    ],
+    "img": "/images/transport.jpg"
+  },
+  "band": {
+    "h2": "Et si nous commencions par une conversation ?",
+    "btn": [
+      "Nous contacter",
+      "/fr/contact/"
+    ]
+  }
+}

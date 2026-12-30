@@ -1,0 +1,104 @@
+{
+  "title": "Destinations - Lisbon Sintra Tours",
+  "meta_desc": "From the palaces of Sintra to the vineyards of the Douro - explore the destinations we know best and the private tours we offer across Portugal.",
+  "h1": "The Portugal worth knowing.",
+  "lede": "Destinations we return to again and again - each with its own light, its own rhythm.",
+  "alts": {
+    "pt": "/pt/destinos/",
+    "es": "/es/destinos/",
+    "fr": "/fr/destinations/"
+  },
+  "cards": [
+    [
+      "Sintra",
+      "Mountain palaces",
+      "A UNESCO World Heritage site of palaces, mossy gardens and Atlantic mist. Pena Palace, Quinta da Regaleira and Monserrate await.",
+      "/images/regaleira.jpg",
+      "/private-tours-sintra/"
+    ],
+    [
+      "Lisbon",
+      "City of seven hills",
+      "Cobblestone alleys, azulejo facades, fado in candle-lit taverns. Alfama, Bairro Alto, Belém, and the rooftops between.",
+      "/images/lisbon-tram.jpg",
+      "/destinations/lisbon/"
+    ],
+    [
+      "Porto & Douro",
+      "World's oldest wine region",
+      "Terraced vineyards along a slow river, family quintas, ports tasted at the source - Portugal's most romantic landscape.",
+      "/images/douro-valley.jpg",
+      "/destinations/porto/"
+    ],
+    [
+      "Fátima",
+      "Pilgrimage & history",
+      "The Sanctuary of Fátima, the Gothic monasteries of Batalha and Alcobaça, and the pilgrimage routes that have drawn travellers for a century.",
+      "/images/fatima.jpg",
+      "/destinations/fatima/"
+    ],
+    [
+      "Cabo da Roca",
+      "Edge of Europe",
+      "Where the continent ends and the Atlantic begins - windswept cliffs, a lighthouse, and a quiet poem by Camões.",
+      "/images/cabo-da-roca.jpg",
+      "/destinations/cabo-da-roca/"
+    ],
+    [
+      "Jerónimos & Belém",
+      "Age of discoveries",
+      "The Tower, the Monastery, the Monument to the Discoveries - and the warmest pastel de nata you'll ever eat.",
+      "/images/pastel.jpg",
+      "/destinations/jeronimos-monastery/"
+    ],
+    [
+      "The Algarve",
+      "Golden cliffs & sea caves",
+      "Dramatic limestone cliffs, hidden grottoes and long sandy beaches stretching to the Spanish border. Lagos, Sagres, and the wild southwest coast of Vicentina.",
+      "/images/algarve.jpg",
+      "/destinations/algarve/"
+    ],
+    [
+      "Coimbra",
+      "One of the world's oldest universities",
+      "Medieval university quarters, the haunting fado de Coimbra, and the River Mondego curling below a city built for thought and beauty.",
+      "/images/coimbra.jpg",
+      "/destinations/coimbra/"
+    ],
+    [
+      "Óbidos",
+      "Medieval walled town",
+      "White-washed houses, bougainvillea, and an intact mediaeval wall you can walk in its entirety. One of Portugal's most perfectly preserved villages.",
+      "/images/obidos.jpg",
+      "/destinations/obidos/"
+    ],
+    [
+      "Tomar",
+      "Knights Templar",
+      "The Convent of Christ crowns a hilltop above a charming market town - the spiritual and architectural heart of the Knights Templar in Portugal.",
+      "/images/tomar.jpg",
+      "/destinations/tomar/"
+    ],
+    [
+      "Nazaré",
+      "Fishing village & giant waves",
+      "A fishing village of vivid traditions perched above an Atlantic famous for the largest surfed waves on earth. Colourful, raw, and unlike anywhere else.",
+      "/images/nazare.jpg",
+      "/destinations/nazare/"
+    ],
+    [
+      "Évora",
+      "Alentejo & Roman heritage",
+      "A Roman temple beside a Gothic cathedral, a Chapel of Bones, and a vast sun-gilded plain stretching to the horizon. The quiet capital of the Alentejo.",
+      "/images/evora.jpg",
+      "/destinations/evora/"
+    ],
+    [
+      "Arrábida",
+      "Natural park & turquoise sea",
+      "Limestone mountains plunging into Caribbean-clear water, a 16th-century convent clinging to the cliffside, and beaches reachable only by boat.",
+      "/images/arrabida.jpg",
+      "/destinations/arrabida/"
+    ]
+  ]
+}

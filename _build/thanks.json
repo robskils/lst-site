@@ -1,0 +1,18 @@
+{
+  "path": "/thank-you/",
+  "title": "Thank you | Lisbon Sintra Tours",
+  "meta_desc": "Your enquiry is with us, and we will be in touch within one working day.",
+  "h1": "Thank you.",
+  "lede": "We've received your enquiry and will be in touch within one working day with some thoughts and a quiet recommendation or two.",
+  "muted": "If anything else comes to mind in the meantime, write to <a href=\"mailto:contact@lisbonsintratours.com\">contact@lisbonsintratours.com</a>.",
+  "buttons": [
+    [
+      "Browse our tours",
+      "/tours/"
+    ],
+    [
+      "Back to home",
+      "/"
+    ]
+  ]
+}

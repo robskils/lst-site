@@ -1,0 +1,190 @@
+{
+  "title": "Tours - Lisbon Sintra Tours",
+  "meta_desc": "Private, curated day tours and multi-day journeys across Lisbon, Sintra, the Douro Valley, Fátima and beyond.",
+  "h1": "Curated tours, composed for you.",
+  "lede": "Each itinerary is a starting point - every detail tunable to your pace, your tastes, your time.",
+  "alts": {
+    "pt": "/pt/passeios/",
+    "es": "/es/tours/",
+    "fr": "/fr/excursions/"
+  },
+  "cards": [
+    [
+      "/tours/romanticist-sintra/",
+      "Romanticist Sintra",
+      "Full day · 8h",
+      "Pena Palace, Quinta da Regaleira and the Romantic-era estates that made Sintra a UNESCO World Heritage Site.",
+      [
+        "Pena Palace",
+        "Quinta da Regaleira",
+        "Cabo da Roca",
+        "Cascais"
+      ],
+      "/images/regaleira.jpg",
+      "/contact/"
+    ],
+    [
+      "/tours/lisbon-and-belem/",
+      "Lisbon & Belém",
+      "Full day · 8h",
+      "The capital from Alfama to Belém - miradouros, azulejos, the Tower, the Monastery and pastéis straight from the oven.",
+      [
+        "Alfama",
+        "Belém Tower",
+        "Jerónimos Monastery",
+        "Pastéis de Belém"
+      ],
+      "/images/pastel.jpg",
+      "/contact/"
+    ],
+    [
+      "/tours/fatima-central-portugal/",
+      "Fátima & Central Portugal",
+      "Full day · 8h",
+      "The Sanctuary of Fátima paired with medieval Óbidos, the gothic monasteries of Batalha and Alcobaça, and Nazaré.",
+      [
+        "Sanctuary of Fátima",
+        "Óbidos",
+        "Batalha Monastery",
+        "Nazaré"
+      ],
+      "/images/fatima.jpg",
+      "/contact/"
+    ],
+    [
+      "/tours/portuguese-riviera/",
+      "The Portuguese Riviera",
+      "Full day · 8h",
+      "Estoril, Cascais, Guincho and Cabo da Roca - the elegant coastline west of Lisbon.",
+      [
+        "Cabo da Roca",
+        "Cascais",
+        "Guincho beach",
+        "Boca do Inferno"
+      ],
+      "/images/cabo-da-roca.jpg",
+      "/contact/"
+    ],
+    [
+      "/tours/evora-and-alentejo/",
+      "Évora & Alentejo",
+      "Full day · 8h",
+      "Roman temples, whitewashed villages, cork oaks and a long Alentejano lunch with regional wines.",
+      [
+        "Évora old town",
+        "Roman Temple",
+        "Chapel of Bones",
+        "Wine tasting"
+      ],
+      "/images/evora.jpg",
+      "/contact/"
+    ],
+    [
+      "/tours/royal-sintra/",
+      "Royal Sintra",
+      "Full day · 8h",
+      "A regal day among Sintra's royal residences - the National Palace, Pena and Monserrate.",
+      [
+        "National Palace",
+        "Pena Palace",
+        "Monserrate",
+        "Seteais gardens"
+      ],
+      "/images/sintra-national-palace.jpg",
+      "/contact/"
+    ],
+    [
+      "/tours/templar-portugal/",
+      "Templar Portugal",
+      "Full day · 8h",
+      "On the trail of the Knights Templar - Tomar's Convent of Christ, Almourol Castle and Constância.",
+      [
+        "Convent of Christ",
+        "Almourol Castle",
+        "Tomar",
+        "Constância"
+      ],
+      "/images/tomar.jpg",
+      "/contact/"
+    ],
+    [
+      "/tours/lisbon-sunset-cruise/",
+      "Lisbon Sunset Cruise",
+      "Half day · 4h",
+      "Sail the Tagus at golden hour - Belém, the 25 de Abril bridge and the city glowing from the water.",
+      [
+        "Private boat",
+        "Sunset over the Tagus",
+        "Drinks on board",
+        "Belém from the water"
+      ],
+      "/images/lisbon-sailing-cruise.jpg",
+      "/contact/"
+    ],
+    [
+      "/tours/porto-and-aveiro/",
+      "Porto & Aveiro",
+      "Multi-day · 2 days",
+      "The northern capital and its lagoon city - port cellars in Vila Nova de Gaia, the Douro riverfront and Aveiro's canals.",
+      [
+        "Porto historic centre",
+        "Port wine cellars",
+        "Aveiro canals",
+        "Costa Nova"
+      ],
+      "/images/douro-valley.jpg",
+      "https://portugaltravelagency.com/enquire/"
+    ],
+    [
+      "/tours/porto-city/",
+      "Porto City",
+      "Multi-day · 2 days",
+      "An immersive two days in Porto - Ribeira, Livraria Lello, Clérigos and the great port houses.",
+      [
+        "Ribeira",
+        "Livraria Lello",
+        "Clérigos Tower",
+        "Port tastings"
+      ],
+      "/images/douro-valley.jpg",
+      "https://portugaltravelagency.com/enquire/"
+    ],
+    [
+      "/tours/relaxing-portugal/",
+      "Relaxing Portugal",
+      "Multi-day · 3 days",
+      "An unhurried three days through the country's quieter corners - countryside, coast and slow lunches.",
+      [
+        "Hotel coordination",
+        "Private driver-guide",
+        "Curated tastings",
+        "Flexible pace"
+      ],
+      "/images/arrabida.jpg",
+      "https://portugaltravelagency.com/enquire/"
+    ],
+    [
+      "/tours/relaxing-algarve/",
+      "Relaxing Algarve",
+      "Multi-day · 3 days",
+      "South to the Algarve - golden cliffs, hidden coves, seafood by the harbour and whitewashed villages.",
+      [
+        "Lagos & Ponta da Piedade",
+        "Benagil cave",
+        "Sagres",
+        "Tavira"
+      ],
+      "/images/algarve.jpg",
+      "https://portugaltravelagency.com/enquire/"
+    ]
+  ],
+  "labels": {
+    "read": "Read more",
+    "enquire": "Enquire"
+  },
+  "pta": {
+    "h2": "More than a day is our sister company's.",
+    "p": "Portugal Travel Agency plans the journeys that run over several days. Their enquiry form asks the things a longer trip turns on: how many days, which regions, which month.",
+    "btn": "Plan a longer trip"
+  }
+}

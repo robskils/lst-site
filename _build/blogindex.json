@@ -1,0 +1,59 @@
+{
+  "title": "Travel Journal - Lisbon Sintra Tours",
+  "meta_desc": "Stories, guides and insider notes from Lisbon, Sintra and across Portugal. Hotels, restaurants, hidden gems and travel tips from our local team.",
+  "h1": "Stories from Portugal.",
+  "lede": "A growing collection of guides, recommendations and quiet observations from our team on the ground.",
+  "alts": {
+    "pt": "/pt/blog/",
+    "es": "/es/blog/",
+    "fr": "/fr/blog/"
+  },
+  "where_h": "Where we go.",
+  "where": [
+    [
+      "Sintra",
+      "A UNESCO World Heritage Site of fairy-tale palaces, ancient castles, and enchanting gardens set among misty hills - the most magical day trip from Lisbon.",
+      "/destinations/the-castles-and-palaces-of-sintra/"
+    ],
+    [
+      "Cabo da Roca",
+      "Cabo da Roca, the most westerly point of mainland Europe, is more than just a box to tick. The views are stunning and it is well worth a visit.",
+      "/destinations/cabo-da-roca/"
+    ],
+    [
+      "Jerónimos Monastery",
+      "The Jerónimos Monastery in Lisbon, a UNESCO World Heritage Site, is a prime example of Manueline architecture. Built in the 16th century, it honors Portugal’s maritime heritage and the Age of Discovery. The monastery houses significant monuments, including the tombs of Vasco da Gama and King Manuel I, making it a must-visit.",
+      "/destinations/jeronimos-monastery/"
+    ],
+    [
+      "The Portuguese Riviera",
+      "The Portuguese Riviera, stretching from Cascais to Estoril, is known for its stunning coastline, luxurious resorts, and cultural landmarks. This scenic area offers sandy beaches, elegant palaces, and vibrant seaside towns. It’s ideal for surfing, exploring historic sites, and savouring local cuisine, making it a favourite for both relaxation and adventure.",
+      "/destinations/the-portuguese-riviera/"
+    ],
+    [
+      "Porto City Guide",
+      "Explore Porto, Portugal’s charming northern city, with our ultimate guide. Discover historic landmarks, vibrant neighbourhoods, Port wine cellars, and the best local experiences in this UNESCO World Heritage destination.",
+      "/destinations/porto/"
+    ],
+    [
+      "Évora City Guide",
+      "Explore Évora, Portugal: a UNESCO World Heritage city brimming with history, stunning architecture, and Alentejo’s rich culture. Discover top attractions, local cuisine, and travel tips in this comprehensive guide.",
+      "/destinations/evora/"
+    ],
+    [
+      "Fátima, the Catholic Pilgrimage Site",
+      "Fátima, a renowned Catholic pilgrimage site in Portugal, is famous for the 1917 apparitions of the Virgin Mary. Visitors flock to the Sanctuary of Our Lady of Fátima, home to significant religious buildings like the Basilica of Our Lady of the Rosary. The site continues to attract millions seeking spiritual renewal.",
+      "/destinations/fatima/"
+    ],
+    [
+      "Lisbon City Guide",
+      "Discover Lisbon, Portugal’s vibrant capital, blending rich history, stunning architecture, and culinary delights. Explore top landmarks, hidden gems, and local tips.",
+      "/destinations/lisbon/"
+    ],
+    [
+      "Tomar and the Knights Templar",
+      "Tomar, a historic city in central Portugal, is famous for its association with the Knights Templar. Founded in the 12th century, the Templars established their headquarters here, building the stunning Convent of Christ. The city played a key role in Portugal’s military history and remains a significant cultural site.",
+      "/destinations/tomar-and-the-knights-templar/"
+    ]
+  ]
+}

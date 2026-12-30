@@ -1,0 +1,191 @@
+{
+  "title": "Excursions - Lisbon Sintra Tours",
+  "meta_desc": "Excursions privées d'une journée et voyages de plusieurs jours à Lisbonne, Sintra, la Vallée du Douro, Fátima et bien au-delà.",
+  "h1": "Des circuits curatés, composés pour vous.",
+  "lede": "Chaque itinéraire est un point de départ - chaque détail modulable à votre rythme, vos goûts, votre temps.",
+  "alts": {
+    "en": "/tours/",
+    "pt": "/pt/passeios/",
+    "es": "/es/tours/"
+  },
+  "cards": [
+    [
+      "/fr/excursions/romanticist-sintra/",
+      "Sintra Romantique",
+      "Journée complète · 8h",
+      "Le Palais de Pena, Quinta da Regaleira et les domaines de l'ère romantique qui ont fait de Sintra un site du Patrimoine mondial de l'UNESCO.",
+      [
+        "Palais de Pena",
+        "Quinta da Regaleira",
+        "Cabo da Roca",
+        "Cascais"
+      ],
+      "/images/regaleira.jpg",
+      "/fr/contact/"
+    ],
+    [
+      "/fr/excursions/lisbon-and-belem/",
+      "Lisbonne et Belém",
+      "Journée complète · 8h",
+      "La capitale d'Alfama à Belém - miradouros, azulejos, la Tour, le Monastère et des pastéis tout juste sortis du four.",
+      [
+        "Alfama",
+        "Tour de Belém",
+        "Monastère des Hiéronymites",
+        "Pastéis de Belém"
+      ],
+      "/images/pastel.jpg",
+      "/fr/contact/"
+    ],
+    [
+      "/fr/excursions/fatima-central-portugal/",
+      "Fátima et le Portugal Central",
+      "Journée complète · 8h",
+      "Le Sanctuaire de Fátima associé au médiéval Óbidos, aux monastères gothiques de Batalha et d'Alcobaça, et à Nazaré.",
+      [
+        "Sanctuaire de Fátima",
+        "Óbidos",
+        "Monastère de Batalha",
+        "Nazaré"
+      ],
+      "/images/fatima.jpg",
+      "/fr/contact/"
+    ],
+    [
+      "/fr/excursions/portuguese-riviera/",
+      "La Riviera Portugaise",
+      "Journée complète · 8h",
+      "Estoril, Cascais, Guincho et Cabo da Roca - l'élégant littoral à l'ouest de Lisbonne.",
+      [
+        "Cabo da Roca",
+        "Cascais",
+        "Plage de Guincho",
+        "Boca do Inferno"
+      ],
+      "/images/cabo-da-roca.jpg",
+      "/fr/contact/"
+    ],
+    [
+      "/fr/excursions/evora-and-alentejo/",
+      "Évora et l'Alentejo",
+      "Journée complète · 8h",
+      "Temples romains, villages blanchis à la chaux, chênes-lièges et un long déjeuner alentejano accompagné de vins régionaux.",
+      [
+        "Vieille ville d'Évora",
+        "Temple Romain",
+        "Chapelle des Os",
+        "Dégustation de vins"
+      ],
+      "/images/douro-valley.jpg",
+      "/fr/contact/"
+    ],
+    [
+      "/fr/excursions/royal-sintra/",
+      "Sintra Royale",
+      "Journée complète · 8h",
+      "Une journée royale parmi les résidences royales de Sintra - le Palais National, Pena et Monserrate.",
+      [
+        "Palais National",
+        "Palais de Pena",
+        "Monserrate",
+        "Jardins de Seteais"
+      ],
+      "/images/hero-sintra.jpg",
+      "/fr/contact/"
+    ],
+    [
+      "/fr/excursions/templar-portugal/",
+      "Portugal Templier",
+      "Journée complète · 8h",
+      "Sur les traces des Chevaliers Templiers - le Couvent du Christ à Tomar, le Château d'Almourol et Constância.",
+      [
+        "Couvent du Christ",
+        "Château d'Almourol",
+        "Tomar",
+        "Constância"
+      ],
+      "/images/fatima.jpg",
+      "/fr/contact/"
+    ],
+    [
+      "/fr/excursions/lisbon-sunset-cruise/",
+      "Croisière au Coucher de Soleil à Lisbonne",
+      "Demi-journée · 4h",
+      "Naviguez sur le Tage à l'heure dorée - Belém, le pont 25 de Abril et la ville resplendissante depuis l'eau.",
+      [
+        "Bateau privé",
+        "Coucher de soleil sur le Tage",
+        "Boissons à bord",
+        "Belém depuis l'eau"
+      ],
+      "/images/lisbon-tram.jpg",
+      "/fr/contact/"
+    ],
+    [
+      "/fr/excursions/porto-and-aveiro/",
+      "Porto et Aveiro",
+      "Multi-jours · 2 jours",
+      "La capitale du nord et sa cité lagunaire - caves de porto à Vila Nova de Gaia, les quais du Douro et les canaux d'Aveiro.",
+      [
+        "Centre historique de Porto",
+        "Caves de vin de Porto",
+        "Canaux d'Aveiro",
+        "Costa Nova"
+      ],
+      "/images/douro-valley.jpg",
+      "https://portugaltravelagency.com/enquire/"
+    ],
+    [
+      "/fr/excursions/porto-city/",
+      "Porto Ville",
+      "Multi-jours · 2 jours",
+      "Deux jours d'immersion à Porto - Ribeira, Livraria Lello, Clérigos et les grandes maisons de porto.",
+      [
+        "Ribeira",
+        "Livraria Lello",
+        "Tour dos Clérigos",
+        "Dégustations de porto"
+      ],
+      "/images/douro-valley.jpg",
+      "https://portugaltravelagency.com/enquire/"
+    ],
+    [
+      "/fr/excursions/relaxing-portugal/",
+      "Portugal Paisible",
+      "Multi-jours · 3 jours",
+      "Trois jours sans hâte à travers les recoins les plus sereins du pays - campagne, côte et déjeuners tranquilles.",
+      [
+        "Coordination hôtelière",
+        "Chauffeur-guide privé",
+        "Dégustations sélectionnées",
+        "Rythme flexible"
+      ],
+      "/images/douro-valley.jpg",
+      "https://portugaltravelagency.com/enquire/"
+    ],
+    [
+      "/fr/excursions/relaxing-algarve/",
+      "Algarve Paisible",
+      "Multi-jours · 3 jours",
+      "Cap au sud, vers l'Algarve - falaises dorées, criques cachées, fruits de mer au bord du port et villages blanchis à la chaux.",
+      [
+        "Lagos et Ponta da Piedade",
+        "Grotte de Benagil",
+        "Sagres",
+        "Tavira"
+      ],
+      "/images/cabo-da-roca.jpg",
+      "https://portugaltravelagency.com/enquire/"
+    ]
+  ],
+  "pta_btn": "Demande d'info",
+  "pta": {
+    "h2": "Au-delà d'une journée, c'est notre société sœur.",
+    "p": "Portugal Travel Agency organise les voyages de plusieurs jours. Leur formulaire demande ce qui compte pour un voyage plus long : combien de jours, quelles régions, quel mois.",
+    "btn": "Planifier un voyage plus long"
+  },
+  "labels": {
+    "read": "En savoir plus",
+    "enquire": "Demande d'info"
+  }
+}

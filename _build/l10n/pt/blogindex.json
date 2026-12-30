@@ -1,0 +1,54 @@
+{
+  "title": "Diário de Viagem - Lisbon Sintra Tours",
+  "meta_desc": "Histórias, guias e notas de quem conhece Lisboa, Sintra e todo o Portugal, escritas pelos nossos guias locais.",
+  "h1": "Histórias de Portugal.",
+  "lede": "Uma coleção sempre a crescer de guias, recomendações e observações serenas da nossa equipa no terreno.",
+  "alts": {
+    "en": "/blog/",
+    "es": "/es/blog/",
+    "fr": "/fr/blog/"
+  },
+  "where_h": "Por onde andamos.",
+  "where": [
+    [
+      "Cabo da Roca",
+      "O Cabo da Roca, o ponto mais ocidental da Europa continental, é muito mais do que um lugar para riscar da lista. As vistas são deslumbrantes e merece bem uma visita.",
+      "/pt/destinos/cabo-da-roca/"
+    ],
+    [
+      "Mosteiro dos Jerónimos",
+      "O Mosteiro dos Jerónimos, em Lisboa, Património Mundial da UNESCO, é um exemplo maior da arquitetura manuelina. Construído no século XVI, homenageia o património marítimo de Portugal e os Descobrimentos. Guarda monumentos importantes, entre os quais os túmulos de Vasco da Gama e de D. Manuel I, e é uma visita obrigatória.",
+      "/pt/destinos/jeronimos-monastery/"
+    ],
+    [
+      "A Riviera Portuguesa",
+      "A Riviera Portuguesa, que se estende de Cascais ao Estoril, é conhecida pela costa deslumbrante, pelos hotéis de luxo e pelos marcos culturais. Esta bela região tem praias de areia, palácios elegantes e vilas costeiras cheias de vida. É ideal para fazer surf, explorar locais históricos e saborear a cozinha local, o que a torna uma das preferidas tanto para descansar como para a aventura.",
+      "/pt/destinos/the-portuguese-riviera/"
+    ],
+    [
+      "Guia da Cidade do Porto",
+      "Descubra o Porto, a encantadora cidade do norte de Portugal, com o nosso guia completo. Monumentos históricos, bairros cheios de vida, caves de vinho do Porto e as melhores experiências locais neste destino Património Mundial da UNESCO.",
+      "/pt/destinos/porto/"
+    ],
+    [
+      "Évora",
+      "Descubra Évora num passeio privado a partir de Lisboa: uma cidade Património Mundial da UNESCO, com um templo romano, a Capela dos Ossos e os melhores vinhos do Alentejo.",
+      "/pt/destinos/evora/"
+    ],
+    [
+      "Fátima, o local de peregrinação católica",
+      "Fátima, conhecido local de peregrinação católica em Portugal, é famosa pelas aparições da Virgem Maria em 1917. Os visitantes acorrem ao Santuário de Nossa Senhora de Fátima, onde se encontram edifícios religiosos importantes, como a Basílica de Nossa Senhora do Rosário. O local continua a atrair milhões de pessoas em busca de renovação espiritual.",
+      "/pt/destinos/fatima/"
+    ],
+    [
+      "Guia da Cidade de Lisboa",
+      "Descubra Lisboa, a vibrante capital de Portugal, onde se juntam uma história rica, uma arquitetura deslumbrante e as delícias da cozinha. Conheça os principais monumentos, recantos escondidos e conselhos locais.",
+      "/pt/destinos/lisbon/"
+    ],
+    [
+      "Tomar e os Cavaleiros Templários",
+      "Tomar, cidade histórica do centro de Portugal, é famosa pela sua ligação aos Templários. A Ordem, fundada no século XII, estabeleceu aqui a sua sede e construiu o deslumbrante Convento de Cristo. A cidade teve um papel fundamental na história militar de Portugal e continua a ser um importante local de cultura.",
+      "/pt/destinos/tomar-and-the-knights-templar/"
+    ]
+  ]
+}

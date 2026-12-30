@@ -1,0 +1,104 @@
+{
+  "title": "Destinations - Lisbon Sintra Tours",
+  "meta_desc": "Des palais de Sintra aux vignobles du Douro - découvrez les destinations que nous connaissons le mieux et les tours privés que nous proposons à travers le Portugal.",
+  "h1": "Le Portugal qui mérite d'être découvert.",
+  "lede": "Des destinations où nous revenons encore et encore - chacune avec sa propre lumière, son propre rythme.",
+  "alts": {
+    "en": "/destinations/",
+    "pt": "/pt/destinos/",
+    "es": "/es/destinos/"
+  },
+  "cards": [
+    [
+      "Sintra",
+      "Palais de montagne",
+      "Un site classé au patrimoine mondial de l'UNESCO entre palais, jardins moussus et brume atlantique. Le Palais de Pena, la Quinta da Regaleira et Monserrate vous attendent.",
+      "/images/regaleira.jpg",
+      "/fr/excursions-privees-sintra/"
+    ],
+    [
+      "Lisbonne",
+      "La ville aux sept collines",
+      "Ruelles pavées, façades d'azulejos, fado dans des tavernes à la bougie. Alfama, Bairro Alto, Belém, et les toits qui les séparent.",
+      "/images/lisbon-tram.jpg",
+      "/fr/destinations/lisbon/"
+    ],
+    [
+      "Porto & Douro",
+      "La plus ancienne région viticole du monde",
+      "Des vignobles en terrasses le long d'un fleuve paisible, des quintas familiales, des portos dégustés à la source - le paysage le plus romantique du Portugal.",
+      "/images/douro-valley.jpg",
+      "/fr/destinations/porto/"
+    ],
+    [
+      "Fátima",
+      "Pèlerinage et histoire",
+      "Le Sanctuaire de Fátima, les monastères gothiques de Batalha et Alcobaça, et les routes de pèlerinage qui attirent des voyageurs depuis un siècle.",
+      "/images/fatima.jpg",
+      "/fr/destinations/fatima/"
+    ],
+    [
+      "Cabo da Roca",
+      "Le bout de l'Europe",
+      "Là où le continent s'achève et l'Atlantique commence - des falaises battues par les vents, un phare, et un poème silencieux de Camões.",
+      "/images/cabo-da-roca.jpg",
+      "/fr/destinations/cabo-da-roca/"
+    ],
+    [
+      "Jerónimos & Belém",
+      "L'ère des découvertes",
+      "La Tour, le Monastère, le Monument des Découvertes - et le pastel de nata le plus savoureux que vous aurez jamais goûté.",
+      "/images/pastel.jpg",
+      "/fr/destinations/jeronimos-monastery/"
+    ],
+    [
+      "L'Algarve",
+      "Falaises dorées et grottes marines",
+      "Des falaises calcaires spectaculaires, des grottes cachées et de longues plages de sable s'étendant jusqu'à la frontière espagnole. Lagos, Sagres, et la sauvage côte sud-ouest de Vicentina.",
+      "/images/algarve.jpg",
+      "/fr/destinations/algarve/"
+    ],
+    [
+      "Coimbra",
+      "L'une des plus anciennes universités du monde",
+      "Des quartiers universitaires médiévaux, le fado envoûtant de Coimbra, et le fleuve Mondego qui serpente sous une ville construite pour la pensée et la beauté.",
+      "/images/coimbra.jpg",
+      "/fr/destinations/coimbra/"
+    ],
+    [
+      "Óbidos",
+      "Village médiéval fortifié",
+      "Des maisons blanchies à la chaux, de la bougainvillée, et un rempart médiéval intact que vous pouvez parcourir en entier. L'un des villages les mieux conservés du Portugal.",
+      "/images/obidos.jpg",
+      "/fr/destinations/obidos/"
+    ],
+    [
+      "Tomar",
+      "Les Chevaliers du Temple",
+      "Le Couvent du Christ domine une colline au-dessus d'une charmante ville de marché - le coeur spirituel et architectural des Chevaliers du Temple au Portugal.",
+      "/images/tomar.jpg",
+      "/fr/destinations/tomar/"
+    ],
+    [
+      "Nazaré",
+      "Village de pêcheurs et vagues géantes",
+      "Un village de pêcheurs aux traditions vivaces perché au-dessus d'un Atlantique célèbre pour les plus grandes vagues surfées au monde. Coloré, brut, et comme nulle part ailleurs.",
+      "/images/nazare.jpg",
+      "/fr/destinations/nazare/"
+    ],
+    [
+      "Évora",
+      "L'Alentejo et le patrimoine romain",
+      "Un temple romain aux côtés d'une cathédrale gothique, une Chapelle des Os, et une vaste plaine dorée par le soleil s'étendant jusqu'à l'horizon. La tranquille capitale de l'Alentejo.",
+      "/images/evora.jpg",
+      "/fr/destinations/evora/"
+    ],
+    [
+      "Arrábida",
+      "Parc naturel et mer turquoise",
+      "Des montagnes calcaires plongeant dans des eaux limpides aux reflets caribéens, un couvent du XVIe siècle accroché à la falaise, et des plages accessibles uniquement par bateau.",
+      "/images/arrabida.jpg",
+      "/fr/destinations/arrabida/"
+    ]
+  ]
+}
