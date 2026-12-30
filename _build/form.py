@@ -85,14 +85,14 @@ FORM = f"""<form class="enquiry" id="lst-book" data-multistep novalidate>
 
 <fieldset>
 <legend>Tours of interest</legend>
-<p class="hint">Choose as many as you like &mdash; we will shape them into one journey.</p>
+<p class="hint">Choose as many as you like - we will shape them into one journey.</p>
 <div class="tour-type-toggle">
 <button type="button" class="tour-type-tab is-active" id="tab-single" onclick="switchTourTab('single')">Day tours</button>
 <button type="button" class="tour-type-tab" id="tab-multi" onclick="switchTourTab('multi')">Multi-day</button>
 </div>
 <div class="choices pills" id="tour-group-single">{pills()}</div>
 <div id="tour-group-multi" style="display:none">
-<p class="hint">Trips of more than one day are Portugal Travel Agency&#x27;s, our sister company. Their form asks what a longer trip turns on &mdash; how many days, which regions, which month.</p>
+<p class="hint">Trips of more than one day are Portugal Travel Agency&#x27;s, our sister company. Their form asks what a longer trip turns on - how many days, which regions, which month.</p>
 <a class="btn" href="{PTA}">Plan a longer trip</a>
 </div>
 <input type="hidden" name="tour" id="tour-hidden">
@@ -124,12 +124,12 @@ FORM = f"""<form class="enquiry" id="lst-book" data-multistep novalidate>
 </div>
 <div class="field full">
 <label for="f-pickup">Where are you staying in Lisbon? <span class="opt">(optional)</span></label>
-<p class="hint">So we know where to collect you &mdash; an area is enough if you have not booked yet.</p>
+<p class="hint">So we know where to collect you - an area is enough if you have not booked yet.</p>
 <input id="f-pickup" type="text" name="pickup">
 </div>
 <div class="field full">
 <label for="f-message">Anything else? <span class="opt">(optional)</span></label>
-<p class="hint">Special interests, an occasion, mobility needs &mdash; anything that helps us plan.</p>
+<p class="hint">Special interests, an occasion, mobility needs - anything that helps us plan.</p>
 <textarea id="f-message" name="message" rows="4"></textarea>
 </div>
 </div>

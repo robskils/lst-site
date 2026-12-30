@@ -43,8 +43,21 @@ GA = (
   'document.head.appendChild(vt);}</script>'
 )
 
-def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=()):
+# THE TRANSLATED PAGES ARE NOT ALL AT /pt/. Every page on the old system
+# named its own Portuguese, Spanish and French twin - /pt/sobre-nos/ for the
+# About page, and so on - and the first two pages on this shell quietly
+# replaced all three with the locale homepages, because that is what was
+# hard-coded here. Three alternates pointing at the wrong page is worse than
+# none: it tells Google the Portuguese for this page is the Portuguese home.
+# So a page passes its own, and only a page that genuinely has no translation
+# falls back to the homepages.
+ALTS_HOME = {'pt': '/pt/', 'es': '/es/', 'fr': '/fr/'}
+
+
+def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=(),
+         alts=None):
     url = SITE + path
+    alt = alts or ALTS_HOME
     pre = ''.join(f'<link rel="preload" as="image" href="{p}">' for p in preload)
     return f"""<!doctype html>
 <html lang="en-GB">
@@ -73,9 +86,9 @@ def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=()):
 <link rel="preload" href="/fonts/Jost.woff2" as="font" type="font/woff2" crossorigin>
 {pre}<link rel="stylesheet" href="/css/site.css?v={CSS_V}">
 <link rel="alternate" hreflang="en" href="{SITE}{path}">
-<link rel="alternate" hreflang="pt" href="{SITE}/pt/">
-<link rel="alternate" hreflang="es" href="{SITE}/es/">
-<link rel="alternate" hreflang="fr" href="{SITE}/fr/">
+<link rel="alternate" hreflang="pt" href="{SITE}{alt['pt']}">
+<link rel="alternate" hreflang="es" href="{SITE}{alt['es']}">
+<link rel="alternate" hreflang="fr" href="{SITE}{alt['fr']}">
 <link rel="alternate" hreflang="x-default" href="{SITE}{path}">
 {GA}
 </head>

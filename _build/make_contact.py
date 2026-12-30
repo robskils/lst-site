@@ -35,15 +35,16 @@ import shell
 import form
 
 PAGE = f"""{shell.head(
-  'Contact &mdash; Lisbon Sintra Tours',
+  'Contact - Lisbon Sintra Tours',
   'Begin planning your private tour of Portugal. Get in touch with our team '
-  '&mdash; we reply within one working day and tailor every itinerary from scratch.',
-  '/contact/')}
+  '- we reply within one working day and tailor every itinerary from scratch.',
+  '/contact/',
+  alts={'pt': '/pt/contacto/', 'es': '/es/contacto/', 'fr': '/fr/contact/'})}
 {shell.header('/contact/')}
 <main id="main">
 <section class="page-head"><div class="wrap"><div class="page-head-grid">
 <h1>Tell us about your Portugal.</h1>
-<div class="page-aside"><p class="lede">A few details &mdash; we&#x27;ll write back within one working day with thoughts, an outline, and a quiet recommendation or two.</p></div>
+<div class="page-aside"><p class="lede">A few details - we&#x27;ll write back within one working day with thoughts, an outline, and a quiet recommendation or two.</p></div>
 </div></div></section>
 
 <section class="sect-tight" style="padding-top:0"><div class="wrap cols">
