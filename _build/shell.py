@@ -55,7 +55,7 @@ ALTS_HOME = {'pt': '/pt/', 'es': '/es/', 'fr': '/fr/'}
 
 
 def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=(),
-         alts=None, og_type='website'):
+         alts=None, og_type='website', noindex=False):
     url = SITE + path
     # alts=None means the three locale homepages; a dict names this page's own
     # twins; an EMPTY dict means the page has none, which the English-only
@@ -65,6 +65,9 @@ def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=(),
     alines = ''.join(f'\n<link rel="alternate" hreflang="{k}" href="{SITE}{v}">'
                      for k, v in alt.items())
     pre = ''.join(f'<link rel="preload" as="image" href="{p}">' for p in preload)
+    # The thank-you page, the counting switch and the 404 are for people who
+    # are already here. None of them should be a search result.
+    robots = '<meta name="robots" content="noindex">' if noindex else ''
     return f"""<!doctype html>
 <html lang="en-GB">
 <head>
@@ -83,7 +86,7 @@ def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=(),
 <meta property="og:image" content="{SITE}{og_image}">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="{PAPER}">
+<meta name="theme-color" content="{PAPER}">{robots}
 <link rel="icon" href="/favicon.ico?v=5" sizes="48x48">
 <link rel="icon" href="/favicon.svg?v=5" type="image/svg+xml">
 <link rel="icon" href="/favicon-192.png?v=5" type="image/png" sizes="192x192">
