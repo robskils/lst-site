@@ -55,7 +55,7 @@ ALTS_HOME = {'pt': '/pt/', 'es': '/es/', 'fr': '/fr/'}
 
 
 def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=(),
-         alts=None):
+         alts=None, og_type='website'):
     url = SITE + path
     # alts=None means the three locale homepages; a dict names this page's own
     # twins; an EMPTY dict means the page has none, which the English-only
@@ -75,7 +75,7 @@ def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=(),
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
 <meta name="author" content="Lisbon Sintra Tours">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="Lisbon Sintra Tours">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
