@@ -22,11 +22,13 @@ Tailwind set, for a different reason. Check the sheet before inventing a class.
 import os
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import langmenu
 import locales
 
 SITE = 'https://lisbonsintratours.com'
 EMAIL = 'contact@lisbonsintratours.com'
-CSS_V = '7'
+CSS_V = '8'
+JS_V = '2'
 
 # The three sites differ by one token. Ours is the forest green LST already wore.
 FOREST = '#182f20'
@@ -60,6 +62,22 @@ GA = (
 ALTS_HOME = {'pt': '/pt/', 'es': '/es/', 'fr': '/fr/'}
 
 
+# head() is told this page's twins and header() is not, though the language
+# menu in the header needs them. head() always runs first, so it leaves them here.
+_TWINS = {}
+CLOSE = {'': 'Close', 'pt': 'Fechar', 'es': 'Cerrar', 'fr': 'Fermer'}
+
+
+def twins(here='', loc=''):
+    """This page in every language, in menu order. Where a language has no
+    version of it, its journal if this is a journal page, and otherwise its
+    home page: a real address either way."""
+    journal = here.startswith((f'/{loc}/blog/' if loc else '/blog/'))
+    base = {'en': '/', 'pt': '/pt/', 'es': '/es/', 'fr': '/fr/'}
+    return {k: _TWINS.get(k) or (home + 'blog/' if journal else home)
+            for k, home in base.items()}
+
+
 def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=(),
          alts=None, og_type='website', noindex=False, loc=''):
     t = locales.of(loc)
@@ -75,6 +93,8 @@ def head(title, desc, path='/', og_image='/images/hero-sintra.jpg', preload=(),
     # point at /about/, and before the shell knew about languages there was
     # no way for it to say so.
     alt[loc or 'en'] = path
+    _TWINS.clear()
+    _TWINS.update(alt)
     alines = ''.join(f'\n<link rel="alternate" hreflang="{k}" href="{SITE}{v}">'
                      for k, v in sorted(alt.items()))
     xdefault = alt.get('en', path)
@@ -128,8 +148,8 @@ BRAND = brand()
 def header(here='', loc=''):
     """The same header in four languages. A menu only ever names pages that
     exist in the language it is written in - the group pages are English
-    only, which is why they are not in the Portuguese one - and a translated
-    header carries EN, the way the old ones did."""
+    only, which is why they are not in the Portuguese one. The language menu
+    beside it goes to this page's own twins (see twins())."""
     t = locales.of(loc)
 
     def a(href, label, cls=''):
@@ -139,16 +159,17 @@ def header(here='', loc=''):
 
     left = ''.join(a(h, l) for h, l in t['nav_l'])
     right = ''.join(a(h, l) for h, l in t['nav_r'])
-    if t['switch']:
-        right += a(t['switch'][0], t['switch'][1], 'lang-switch')
     right += f'<li><a class="btn btn-small" href="{t["cta"][0]}">{t["cta"][1]}</a></li>'
     menu = ''.join(a(h, l) for h, l in t['m_nav'])
     return f"""<header class="site-head">
   <div class="wrap head-inner">
     <nav class="site-nav" aria-label="Main"><ul class="nav-l">{left}</ul></nav>
     {brand(loc)}
-    <nav class="site-nav" aria-label="More"><ul class="nav-r">{right}</ul></nav>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="m-nav">{t['menu']}</button>
+    <div class="head-end">
+      <nav class="site-nav" aria-label="More"><ul class="nav-r">{right}</ul></nav>
+      {langmenu.dropdown(loc or 'en', twins(here, loc))}
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="m-nav" data-close="{CLOSE[loc]}">{t['menu']}</button>
+    </div>
   </div>
   <nav id="m-nav" class="m-nav" aria-label="Menu"><ul>{menu}</ul><p class="muted">{t['m_write']} <a href="mailto:{EMAIL}">{EMAIL}</a></p></nav>
 </header>"""
@@ -195,7 +216,7 @@ def footer(loc=''):
     </div>
   </div>
 </footer>
-<script src="/js/site.js?v=1" defer></script>
+<script src="/js/site.js?v={JS_V}" defer></script>
 </body>
 </html>"""
 
