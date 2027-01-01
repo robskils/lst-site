@@ -87,7 +87,7 @@ def form(loc=''):
                 partner = partner.replace(
                     word, f'<a href="{t["privacy"]}">{word}</a>', 1)
                 break
-    return f"""<form class="enquiry" id="lst-book" data-multistep novalidate>
+    return f"""<form data-check="0x4AAAAAAHNAIOnWI3KN-M_L" data-check-action="enquiry" class="enquiry" id="lst-book" data-multistep novalidate>
 <span id="bk-stepname" hidden></span>
 
 <fieldset>
@@ -170,7 +170,8 @@ def scripts(loc=''):
     t = strings(loc)
     return f"""<script>window.BK_T = {t['bk_t']};
 function switchTourTab(t){{document.getElementById('tour-group-single').style.display=t==='single'?'flex':'none';document.getElementById('tour-group-multi').style.display=t==='multi'?'block':'none';document.getElementById('tab-single').classList.toggle('is-active',t==='single');document.getElementById('tab-multi').classList.toggle('is-active',t==='multi');}}</script>
-<script src="/js/lst-book.js?v={shell.CSS_V}" defer></script>
+<script src="/js/form-check.js?v=1" defer></script>
+<script src="/js/lst-book.js?v=9" defer></script>
 """
 
 

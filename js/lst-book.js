@@ -513,6 +513,7 @@ var T = window.BK_T || {};
         ticketsRequired: 0,
         stayingAt:      $('f-pickup').value || null,
         additional:     $('f-message').value || null,
+        'cf-turnstile-response': window.formCheck.token($('lst-book')),   // bot check, js/form-check.js
       };
 
       fetch('https://enquiries.lisbonsintratours.com/api/enquiry', {
