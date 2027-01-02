@@ -219,7 +219,7 @@ COMMON_TRANSLATIONS = [
     ('>About</', '>Sobre</'),
     ('>Contact</', '>Contacto</'),
     # Footer year
-    ('© 2026 Lisbon Sintra Tours. All rights reserved.', '© 2026 Lisbon Sintra Tours. Todos os direitos reservados.'),
+    ('© 2027 Lisbon Sintra Tours. All rights reserved.', '© 2027 Lisbon Sintra Tours. Todos os direitos reservados.'),
     # btn-ink plan your journey (already covered by Plan your journey above but may appear in article)
     ('"Plan your journey"', '"Planear a sua viagem"'),
     # Send enquiry button
